@@ -1,0 +1,193 @@
+[
+  {
+    "id": "v-train-out",
+    "date": "2025-10-17",
+    "from": "riverside-station",
+    "to": "union",
+    "mode": "train",
+    "service": "Metrolink · 91/Perris Valley Line",
+    "note": "",
+    "status": "confirmed",
+    "inferred": false
+  },
+  {
+    "id": "v-flyaway-out",
+    "date": "2025-10-17",
+    "from": "union",
+    "to": "lax",
+    "mode": "bus",
+    "service": "FlyAway",
+    "note": "从联合车站转乘机场巴士，抵达 LAX。",
+    "status": "confirmed"
+  },
+  {
+    "flight": "v-as1093",
+    "from": "lax",
+    "to": "sea"
+  },
+  {
+    "flight": "v-as2100",
+    "from": "sea",
+    "to": "yvr"
+  },
+  {
+    "id": "v-yvr-king-edward",
+    "date": "2025-10-18",
+    "mode": "train",
+    "service": "Canada Line",
+    "note": "",
+    "inferred": false,
+    "from": "yvr",
+    "to": "king-edward"
+  },
+  {
+    "id": "v-king-edward-olympic",
+    "date": "2025-10-18",
+    "mode": "train",
+    "service": "Canada Line",
+    "note": "",
+    "inferred": false,
+    "from": "king-edward",
+    "to": "olympic-village"
+  },
+  {
+    "id": "v-hornby-granville",
+    "date": "2025-10-18",
+    "mode": "ferry",
+    "service": "Aquabus",
+    "note": "",
+    "inferred": false,
+    "from": "hornby-aquabus",
+    "to": "granville"
+  },
+  {
+    "id": "v-granville-lookout",
+    "date": "2025-10-18",
+    "mode": "bus",
+    "service": "50 路",
+    "note": "",
+    "inferred": false,
+    "from": "granville-anderson",
+    "to": "waterfront-50"
+  },
+  {
+    "id": "v-richmond-city-centre",
+    "date": "2025-10-19",
+    "mode": "train",
+    "service": "Canada Line",
+    "note": "",
+    "inferred": false,
+    "from": "richmond-brighouse",
+    "to": "city-centre"
+  },
+  {
+    "id": "v-246-out",
+    "date": "2025-10-19",
+    "mode": "bus",
+    "service": "246 路",
+    "note": "",
+    "inferred": false,
+    "from": "georgia-denman",
+    "to": "capilano-ridgewood"
+  },
+  {
+    "id": "v-capilano-walk",
+    "date": "2025-10-19",
+    "mode": "walk",
+    "service": "步行",
+    "note": "",
+    "inferred": false,
+    "from": "capilano-ridgewood",
+    "to": "capilano"
+  },
+  {
+    "id": "v-246-back",
+    "date": "2025-10-19",
+    "mode": "bus",
+    "service": "246 路",
+    "note": "",
+    "inferred": false,
+    "from": "capilano-ridgewood",
+    "to": "georgia-denman"
+  },
+  {
+    "id": "v-240-out",
+    "date": "2025-10-19",
+    "mode": "bus",
+    "service": "240 路",
+    "note": "",
+    "inferred": false,
+    "from": "georgia-denman",
+    "to": "marine-fell"
+  },
+  {
+    "id": "v-r2-lonsdale",
+    "date": "2025-10-19",
+    "mode": "bus",
+    "service": "R2",
+    "note": "",
+    "inferred": true,
+    "from": "marine-bewicke",
+    "to": "lonsdale"
+  },
+  {
+    "id": "v-seabus-back",
+    "date": "2025-10-19",
+    "mode": "ferry",
+    "service": "SeaBus",
+    "note": "",
+    "inferred": false,
+    "from": "lonsdale",
+    "to": "waterfront"
+  },
+  {
+    "id": "v-langara-yvr",
+    "date": "2025-10-20",
+    "mode": "train",
+    "service": "Canada Line",
+    "note": "",
+    "inferred": false,
+    "from": "langara-49",
+    "to": "yvr"
+  },
+  {
+    "flight": "v-as2030",
+    "from": "yvr",
+    "to": "sea"
+  },
+  {
+    "flight": "v-as1224",
+    "from": "sea",
+    "to": "lax"
+  },
+  {
+    "id": "v-spotting",
+    "date": "2025-10-21",
+    "from": "lax",
+    "to": "lax-spotting",
+    "mode": "activity",
+    "service": "机场周边观机",
+    "note": "早上至中午留在 LAX 周边拍飞机。",
+    "status": "confirmed"
+  },
+  {
+    "id": "v-flyaway-back",
+    "date": "2025-10-21",
+    "from": "lax",
+    "to": "union",
+    "mode": "bus",
+    "service": "FlyAway",
+    "note": "观机结束后，乘机场巴士到联合车站。",
+    "status": "confirmed"
+  },
+  {
+    "id": "v-train-back",
+    "date": "2025-10-21",
+    "from": "union",
+    "to": "riverside-station",
+    "mode": "train",
+    "service": "Metrolink · Riverside Line",
+    "note": "16:13 经过 Industry，与联合车站时刻表上的 410 次相符。",
+    "status": "confirmed"
+  }
+]

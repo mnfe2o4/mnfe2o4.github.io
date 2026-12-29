@@ -1,0 +1,298 @@
+{
+  "title": "拉斯维加斯与大峡谷",
+  "english": "LAS VEGAS & GRAND CANYON",
+  "country": "美国",
+  "dateStart": "2025-11-14",
+  "dateEnd": "2025-11-16",
+  "intro": "长街的夜色、大峡谷南缘的开阔地貌，以及66号公路沿线的塞利格曼。",
+  "id": "las-vegas-grand-canyon",
+  "timeZone": "America/Los_Angeles",
+  "region": "美国",
+  "transportLabel": "航班 · 旅行团巴士 · 公交 · Uber · 铁路",
+  "quote": "长街的夜色、大峡谷南缘的开阔地貌，以及66号公路沿线的塞利格曼。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "las",
+      "name": "拉斯维加斯机场",
+      "english": "Harry Reid International Airport",
+      "coordinates": [
+        36.085,
+        -115.152
+      ],
+      "note": ""
+    },
+    {
+      "id": "south-strip",
+      "name": "拉斯维加斯大道南段",
+      "english": "South Las Vegas Strip",
+      "coordinates": [
+        36.103,
+        -115.173
+      ],
+      "note": ""
+    },
+    {
+      "id": "bellagio",
+      "name": "百乐宫与大道中段",
+      "english": "Bellagio and Central Strip",
+      "coordinates": [
+        36.112,
+        -115.175
+      ],
+      "note": ""
+    },
+    {
+      "id": "caesars",
+      "name": "凯撒宫一带",
+      "english": "Caesars Palace",
+      "coordinates": [
+        36.117,
+        -115.175
+      ],
+      "note": ""
+    },
+    {
+      "id": "strat",
+      "name": "平流层塔一带",
+      "english": "The STRAT",
+      "coordinates": [
+        36.148,
+        -115.156
+      ],
+      "note": ""
+    },
+    {
+      "id": "boulder-road",
+      "name": "南行公路沿线",
+      "english": "Boulder City area",
+      "coordinates": [
+        35.935,
+        -114.862
+      ],
+      "note": ""
+    },
+    {
+      "id": "grand-canyon",
+      "name": "大峡谷南缘",
+      "english": "Grand Canyon South Rim",
+      "coordinates": [
+        36.058,
+        -112.138
+      ],
+      "note": ""
+    },
+    {
+      "id": "hopi",
+      "name": "霍皮屋与南缘村落",
+      "english": "Hopi House",
+      "coordinates": [
+        36.058,
+        -112.137
+      ],
+      "note": ""
+    },
+    {
+      "id": "seligman",
+      "name": "塞利格曼与66号公路",
+      "english": "Seligman Route 66",
+      "coordinates": [
+        35.327,
+        -112.876
+      ],
+      "note": ""
+    },
+    {
+      "id": "lax",
+      "name": "洛杉矶机场",
+      "english": "Los Angeles International Airport",
+      "coordinates": [
+        33.943,
+        -118.408
+      ],
+      "note": ""
+    },
+    {
+      "id": "little-tokyo",
+      "name": "洛杉矶小东京",
+      "english": "Little Tokyo Los Angeles",
+      "coordinates": [
+        34.05,
+        -118.24
+      ],
+      "note": ""
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "english": "Riverside",
+      "coordinates": [
+        33.981,
+        -117.376
+      ],
+      "note": ""
+    },
+    {
+      "id": "lax-transit",
+      "name": "LAX / Metro Transit Center",
+      "english": "LAX / Metro Transit Center",
+      "coordinates": [
+        33.9506,
+        -118.3782
+      ],
+      "note": ""
+    },
+    {
+      "id": "union",
+      "name": "洛杉矶联合车站",
+      "english": "洛杉矶联合车站",
+      "coordinates": [
+        34.0561,
+        -118.2365
+      ],
+      "note": ""
+    },
+    {
+      "id": "aviation-imperial",
+      "name": "Aviation / Imperial",
+      "english": "Aviation / Imperial",
+      "coordinates": [
+        33.9296,
+        -118.3775
+      ],
+      "note": ""
+    },
+    {
+      "id": "harbor-freeway",
+      "name": "Harbor Freeway",
+      "english": "Harbor Freeway",
+      "coordinates": [
+        33.9287,
+        -118.2802
+      ],
+      "note": ""
+    },
+    {
+      "id": "south-rim-mather",
+      "name": "马瑟观景点一带",
+      "english": "Mather Point",
+      "coordinates": [
+        36.062,
+        -112.108
+      ],
+      "note": ""
+    },
+    {
+      "id": "south-rim-yavapai",
+      "name": "亚瓦派观景点一带",
+      "english": "Yavapai Point",
+      "coordinates": [
+        36.066,
+        -112.118
+      ],
+      "note": ""
+    },
+    {
+      "id": "vegas-strip-dinner",
+      "name": "拉斯维加斯大道晚餐街区",
+      "english": "Las Vegas Strip",
+      "coordinates": [
+        36.132,
+        -115.165
+      ],
+      "note": ""
+    },
+    {
+      "id": "riverside-station",
+      "name": "Riverside–Downtown 站",
+      "english": "Riverside–Downtown 站",
+      "coordinates": [
+        33.975552,
+        -117.369888
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-11-14",
+      "title": "拉斯维加斯大道",
+      "summary": "抵达拉斯维加斯，沿大道走过城堡、纽约街景、百乐宫和凯撒宫一带，夜间前往平流层塔附近。",
+      "stops": [
+        "lax",
+        "las",
+        "south-strip",
+        "bellagio",
+        "caesars",
+        "strat"
+      ],
+      "transport": "航班＋Uber＋Deuce 巴士＋步行"
+    },
+    {
+      "date": "2025-11-15",
+      "title": "大峡谷南缘 · 66号公路",
+      "summary": "乘旅行团巴士从拉斯维加斯出发，经博尔德城一带前往大峡谷南缘。从马瑟观景点一带沿南缘向西，经过亚瓦派观景点附近，到达大峡谷村的霍皮屋。返程停留塞利格曼，晚上回到拉斯维加斯大道。",
+      "stops": [
+        "strat",
+        "boulder-road",
+        "south-rim-mather",
+        "south-rim-yavapai",
+        "hopi",
+        "grand-canyon",
+        "seligman",
+        "vegas-strip-dinner"
+      ],
+      "transport": "旅行团巴士＋步行"
+    },
+    {
+      "date": "2025-11-16",
+      "title": "大道晨景 · 洛杉矶",
+      "summary": "清晨再走过拉斯维加斯大道，随后前往机场。飞回洛杉矶后，搭接驳巴士和 Metro C 线，经 Harbor Freeway 到小东京。最后从联合车站乘 Metrolink 回 Riverside。",
+      "stops": [
+        "bellagio",
+        "las",
+        "lax",
+        "lax-transit",
+        "aviation-imperial",
+        "harbor-freeway",
+        "little-tokyo",
+        "union",
+        "riverside-station",
+        "riverside"
+      ],
+      "transport": "公交＋航班＋Metro＋Metrolink"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NPS · Hopi House",
+      "url": "https://home.nps.gov/places/000/hopi-house.htm"
+    },
+    {
+      "title": "美国国家公园管理局 · 南缘步道与亚瓦派观景点",
+      "url": "https://www.nps.gov/tours/view.htm?id=7131C6F7-A78C-017F-E3297A202B83518A"
+    },
+    {
+      "title": "美国国家公园管理局 · Mather Point / Visitor Center",
+      "url": "https://home.nps.gov/grca/learn/nature/upload/grca-idsp-application.pdf#page=25"
+    }
+  ],
+  "offlineRegion": "offline-map",
+  "coverPhoto": "20251114-las-vegas-grand-canyon-0095",
+  "overviewCoordinates": [
+    36.169,
+    -115.14
+  ],
+  "dateLabel": "2025.11.14 — 11.16",
+  "mapFocus": [
+    [
+      33.936,
+      -118.398
+    ],
+    [
+      36.163000000000004,
+      -112.117
+    ]
+  ],
+  "mapTransportLabel": "交通路线"
+}

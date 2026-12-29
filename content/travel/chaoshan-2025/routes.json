@@ -1,0 +1,368 @@
+[
+  {
+    "id": "flight-2025-08-26-fm9293",
+    "scope": "transfer",
+    "status": "flight-connection",
+    "coordinates": [
+      [31.1981, 121.3343],
+      [30.98813, 121.19041],
+      [30.77799, 121.04716],
+      [30.5677, 120.90453],
+      [30.35726, 120.76252],
+      [30.14666, 120.62111],
+      [29.93591, 120.48031],
+      [29.72501, 120.34011],
+      [29.51397, 120.20049],
+      [29.30278, 120.06146],
+      [29.09144, 119.923],
+      [28.87997, 119.7851],
+      [28.66835, 119.64777],
+      [28.4566, 119.51099],
+      [28.24471, 119.37476],
+      [28.03269, 119.23907],
+      [27.82053, 119.10391],
+      [27.60824, 118.96928],
+      [27.39583, 118.83517],
+      [27.18328, 118.70158],
+      [26.97061, 118.56849],
+      [26.75782, 118.4359],
+      [26.5449, 118.30381],
+      [26.33186, 118.17222],
+      [26.1187, 118.0411],
+      [25.90542, 117.91046],
+      [25.69203, 117.78029],
+      [25.47852, 117.65059],
+      [25.2649, 117.52135],
+      [25.05116, 117.39257],
+      [24.83732, 117.26423],
+      [24.62336, 117.13633],
+      [24.4093, 117.00887],
+      [24.19513, 116.88185],
+      [23.98086, 116.75525],
+      [23.76648, 116.62906],
+      [23.552, 116.5033]
+    ],
+    "flight": "2025-08-26-fm9293"
+  },
+  {
+    "id": "flight-2025-08-29-fm9294",
+    "scope": "transfer",
+    "status": "flight-connection",
+    "coordinates": [
+      [23.552, 116.5033],
+      [23.76648, 116.62906],
+      [23.98086, 116.75525],
+      [24.19513, 116.88185],
+      [24.4093, 117.00887],
+      [24.62336, 117.13633],
+      [24.83732, 117.26423],
+      [25.05116, 117.39257],
+      [25.2649, 117.52135],
+      [25.47852, 117.65059],
+      [25.69203, 117.78029],
+      [25.90542, 117.91046],
+      [26.1187, 118.0411],
+      [26.33186, 118.17222],
+      [26.5449, 118.30381],
+      [26.75782, 118.4359],
+      [26.97061, 118.56849],
+      [27.18328, 118.70158],
+      [27.39583, 118.83517],
+      [27.60824, 118.96928],
+      [27.82053, 119.10391],
+      [28.03269, 119.23907],
+      [28.24471, 119.37476],
+      [28.4566, 119.51099],
+      [28.66835, 119.64777],
+      [28.87997, 119.7851],
+      [29.09144, 119.923],
+      [29.30278, 120.06146],
+      [29.51397, 120.20049],
+      [29.72501, 120.34011],
+      [29.93591, 120.48031],
+      [30.14666, 120.62111],
+      [30.35726, 120.76252],
+      [30.5677, 120.90453],
+      [30.77799, 121.04716],
+      [30.98813, 121.19041],
+      [31.1981, 121.3343]
+    ],
+    "flight": "2025-08-29-fm9294"
+  },
+  {
+    "id": "chaoshan-airport-rail",
+    "scope": "transfer",
+    "label": "{service} · 揭阳机场 → 潮汕",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.5489, 116.5048],
+      [23.548, 116.521],
+      [23.544, 116.541],
+      [23.542, 116.562],
+      [23.542, 116.587]
+    ],
+    "inferred": false,
+    "transfer": "chaoshan-g6339"
+  },
+  {
+    "id": "chaoshan-shantou-rail",
+    "scope": "transfer",
+    "label": "{service} · 潮汕 → 汕头",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.542, 116.587],
+      [23.526, 116.611],
+      [23.502, 116.636],
+      [23.471, 116.66],
+      [23.439, 116.696],
+      [23.407, 116.733],
+      [23.3733, 116.7517]
+    ],
+    "inferred": false,
+    "transfer": "chaoshan-d7437"
+  },
+  {
+    "id": "chaoshan-old-town-walk",
+    "day": "2025-08-26",
+    "scope": "local",
+    "label": "潮州古城 · 开元寺 · 广济楼 · 西湖",
+    "mode": "walk",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.67, 116.646],
+      [23.665, 116.645],
+      [23.666, 116.648],
+      [23.672, 116.648],
+      [23.673, 116.64]
+    ],
+    "inferred": false,
+    "from": "paifang",
+    "to": "westlake"
+  },
+  {
+    "id": "chaoshan-shantou-walk",
+    "day": "2025-08-27",
+    "scope": "local",
+    "label": "汕头城区 · 小公园骑楼街区",
+    "mode": "walk",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.367, 116.675],
+      [23.357, 116.67]
+    ],
+    "inferred": false,
+    "from": "shantou",
+    "to": "xiaogongyuan"
+  },
+  {
+    "id": "chaoshan-nanao-coast-bus",
+    "scope": "local",
+    "label": "南澳岛南岸 · 青澳湾往钱澳湾方向",
+    "mode": "bus",
+    "day": "2025-08-28",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.444, 117.132],
+      [23.424, 117.13],
+      [23.401, 117.132],
+      [23.403, 117.117],
+      [23.411, 117.09],
+      [23.408, 117.035],
+      [23.418, 117.021],
+      [23.421, 116.996]
+    ],
+    "inferred": true,
+    "from": "nanao",
+    "to": "qianao",
+    "mapNote": "有乘坐 601 路的记录，无法确定覆盖哪一段。沿途地点仅表示经过顺序。"
+  },
+  {
+    "id": "chaoshan-queshi-cablecar",
+    "day": "2025-08-29",
+    "scope": "local",
+    "label": "礐石景区 · 缆车",
+    "mode": "cablecar",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.335, 116.674],
+      [23.3317, 116.6775]
+    ],
+    "inferred": false,
+    "from": "queshi"
+  },
+  {
+    "id": "swa-rail-plaza-walk",
+    "day": "2025-08-26",
+    "from": "airport-swa",
+    "to": "jieyang-airport-station",
+    "scope": "local",
+    "mode": "walk",
+    "label": "步行 · 航站楼 → 揭阳机场站",
+    "coordinates": [
+      [23.552, 116.5033],
+      [23.5489, 116.5048]
+    ],
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "inferred": false
+  },
+  {
+    "id": "cz-connection-in",
+    "scope": "transfer",
+    "label": "{service} · 潮汕站 → 潮州古城",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.542, 116.587],
+      [23.67, 116.646]
+    ],
+    "inferred": true,
+    "transfer": "chaoshan-shuttle-out",
+    "mapNote": "有接驳车记录，古城一端按游览区域标示，未确认具体站名。"
+  },
+  {
+    "id": "cz-connection-out",
+    "scope": "transfer",
+    "label": "{service} · 潮州古城 → 潮汕站",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.67, 116.646],
+      [23.542, 116.587]
+    ],
+    "inferred": true,
+    "transfer": "chaoshan-shuttle-back",
+    "mapNote": "有接驳车记录，古城一端按游览区域标示，未确认具体站名。"
+  },
+  {
+    "id": "st-city-access",
+    "scope": "local",
+    "label": "汕头站 → 汕头市区 · 公交",
+    "mode": "bus",
+    "day": "2025-08-27",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.3733, 116.7517],
+      [23.367, 116.675]
+    ],
+    "inferred": true,
+    "from": "shantou-station",
+    "to": "shantou",
+    "mapNote": "线路号和下车站未记录，终点为市区概略位置。"
+  },
+  {
+    "id": "st-bridge-in",
+    "scope": "local",
+    "label": "汕头站一带 → 南澳大桥 · 上岛",
+    "mode": "bus",
+    "day": "2025-08-28",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.3733, 116.7517],
+      [23.45, 116.913],
+      [23.432, 116.941]
+    ],
+    "inferred": true,
+    "from": "shantou-station",
+    "to": "bridge",
+    "mapNote": "按车窗沿途景物和大桥位置连接，具体公交线路不详。"
+  },
+  {
+    "id": "st-nanao-in",
+    "scope": "local",
+    "label": "南澳大桥 → 青澳湾",
+    "mode": "transit",
+    "day": "2025-08-28",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.432, 116.941],
+      [23.432, 117.029],
+      [23.462, 117.122],
+      [23.444, 117.132]
+    ],
+    "inferred": true,
+    "from": "bridge",
+    "to": "nanao",
+    "mapNote": "沿途拍摄地点连线，未记录每次换乘。"
+  },
+  {
+    "id": "st-lighthouse",
+    "scope": "local",
+    "label": "钱澳湾 → 长山尾灯塔",
+    "mode": "transit",
+    "day": "2025-08-28",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.421, 116.996],
+      [23.425, 116.944],
+      [23.434, 116.942]
+    ],
+    "inferred": true,
+    "from": "qianao",
+    "to": "changshanwei",
+    "mapNote": "按两座灯塔的到访顺序连接，未确认所乘班次。"
+  },
+  {
+    "id": "st-bridge-back",
+    "scope": "local",
+    "label": "长山尾 → 南澳大桥 → 汕头站一带",
+    "mode": "bus",
+    "day": "2025-08-28",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.434, 116.942],
+      [23.432, 116.941],
+      [23.45, 116.913],
+      [23.3733, 116.7517]
+    ],
+    "inferred": true,
+    "from": "changshanwei",
+    "to": "shantou-station",
+    "mapNote": "车内影像可辨认公交过桥，市区接续和班次未完整记录。"
+  },
+  {
+    "id": "st-queshi-bridge",
+    "scope": "local",
+    "label": "公交经礐石大桥 → 小公园片区",
+    "mode": "bus",
+    "day": "2025-08-29",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.335, 116.674],
+      [23.328, 116.659],
+      [23.353, 116.663],
+      [23.357, 116.67]
+    ],
+    "inferred": false,
+    "from": "queshi",
+    "to": "xiaogongyuan",
+    "mapNote": "按过桥前后的影像连接，未确认线路号。"
+  },
+  {
+    "id": "st-airport-bus",
+    "scope": "transfer",
+    "label": "{service} · 汕头城市候机楼 → 揭阳潮汕机场",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [23.37579, 116.7477],
+      [23.491, 116.587],
+      [23.552, 116.5033]
+    ],
+    "inferred": true,
+    "transfer": "shantou-terminal-airport",
+    "mapNote": "记录起终点及途中大致方向，未记录每站。"
+  }
+]

@@ -1,0 +1,396 @@
+[
+  {
+    "id": "chaoshan-2025-p-d31b881b2dd0",
+    "key": "20250826-chaoshan-0045",
+    "stop": "paifang",
+    "caption": "潮州牌坊街的街口",
+    "date": "2025-08-26",
+    "time": "15:55",
+    "small": "images/chaoshan-2025/p-d31b881b2dd0-small.webp",
+    "large": "images/chaoshan-2025/p-d31b881b2dd0-large.webp",
+    "mapCoordinates": [
+      23.67,
+      116.646
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-90eff9a681d0",
+    "key": "20250826-chaoshan-0053",
+    "stop": "kaiyuan",
+    "caption": "蓝天下的潮州开元寺",
+    "date": "2025-08-26",
+    "time": "16:34",
+    "small": "images/chaoshan-2025/p-90eff9a681d0-small.webp",
+    "large": "images/chaoshan-2025/p-90eff9a681d0-large.webp",
+    "mapCoordinates": [
+      23.665,
+      116.645
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-dadaecaaf4b2",
+    "key": "20250826-chaoshan-0060",
+    "stop": "guanggilou",
+    "caption": "广济楼的城门与屋檐",
+    "date": "2025-08-26",
+    "time": "16:58",
+    "small": "images/chaoshan-2025/p-dadaecaaf4b2-small.webp",
+    "large": "images/chaoshan-2025/p-dadaecaaf4b2-large.webp",
+    "mapCoordinates": [
+      23.666,
+      116.648
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-2b1e4fcd6d8f",
+    "key": "20250826-chaoshan-0082",
+    "stop": "guanggilou",
+    "caption": "暮色中的广济楼",
+    "date": "2025-08-26",
+    "time": "17:44",
+    "small": "images/chaoshan-2025/p-2b1e4fcd6d8f-small.webp",
+    "large": "images/chaoshan-2025/p-2b1e4fcd6d8f-large.webp",
+    "mapCoordinates": [
+      23.665,
+      116.648
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-f8fe0218f21d",
+    "key": "20250826-chaoshan-0090",
+    "stop": "westlake",
+    "caption": "潮州西湖的夜色",
+    "date": "2025-08-26",
+    "time": "20:43",
+    "small": "images/chaoshan-2025/p-f8fe0218f21d-small.webp",
+    "large": "images/chaoshan-2025/p-f8fe0218f21d-large.webp",
+    "mapCoordinates": [
+      23.673,
+      116.64
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-dbde9f6742ef",
+    "key": "20250826-chaoshan-0117",
+    "stop": "paifang",
+    "caption": "潮州古城里的街巷",
+    "date": "2025-08-27",
+    "time": "10:50",
+    "small": "images/chaoshan-2025/p-dbde9f6742ef-small.webp",
+    "large": "images/chaoshan-2025/p-dbde9f6742ef-large.webp",
+    "mapCoordinates": [
+      23.663,
+      116.636
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-b20e910bd690",
+    "key": "20250826-chaoshan-0133",
+    "stop": "paifang",
+    "caption": "潮州的一盘卤鹅",
+    "date": "2025-08-27",
+    "time": "12:31",
+    "small": "images/chaoshan-2025/p-b20e910bd690-small.webp",
+    "large": "images/chaoshan-2025/p-b20e910bd690-large.webp",
+    "mapCoordinates": [
+      23.667,
+      116.644
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-937aa91478a9",
+    "key": "20250826-chaoshan-0148",
+    "stop": "chaoshan-station",
+    "caption": "经潮汕站转往下一程",
+    "date": "2025-08-27",
+    "time": "15:41",
+    "small": "images/chaoshan-2025/p-937aa91478a9-small.webp",
+    "large": "images/chaoshan-2025/p-937aa91478a9-large.webp",
+    "mapCoordinates": [
+      23.542,
+      116.587
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "chaoshan-2025-p-7619ee785121",
+    "key": "20250826-chaoshan-0156",
+    "stop": "shantou",
+    "caption": "汕头市区的湖畔建筑",
+    "date": "2025-08-27",
+    "time": "17:52",
+    "small": "images/chaoshan-2025/p-7619ee785121-small.webp",
+    "large": "images/chaoshan-2025/p-7619ee785121-large.webp",
+    "mapCoordinates": [
+      23.367,
+      116.675
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "chaoshan-2025-p-c4c2c26bad78",
+    "key": "20250826-chaoshan-0168",
+    "stop": "xiaogongyuan",
+    "caption": "夜晚亮灯的小公园骑楼街",
+    "date": "2025-08-27",
+    "time": "21:09",
+    "small": "images/chaoshan-2025/p-c4c2c26bad78-small.webp",
+    "large": "images/chaoshan-2025/p-c4c2c26bad78-large.webp",
+    "mapCoordinates": [
+      23.357,
+      116.67
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "chaoshan-2025-p-763c0fdb3618",
+    "key": "20250826-chaoshan-0183",
+    "stop": "bridge",
+    "caption": "海面上延伸的南澳大桥",
+    "date": "2025-08-28",
+    "time": "11:30",
+    "small": "images/chaoshan-2025/p-763c0fdb3618-small.webp",
+    "large": "images/chaoshan-2025/p-763c0fdb3618-large.webp",
+    "mapCoordinates": [
+      23.45,
+      116.913
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "chaoshan-2025-p-746f85b0dd69",
+    "key": "20250826-chaoshan-0212",
+    "stop": "nanao",
+    "caption": "南澳海岸边的红顶塔楼",
+    "date": "2025-08-28",
+    "time": "14:05",
+    "small": "images/chaoshan-2025/p-746f85b0dd69-small.webp",
+    "large": "images/chaoshan-2025/p-746f85b0dd69-large.webp",
+    "mapCoordinates": [
+      23.444,
+      117.132
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-437fae0b149d",
+    "key": "20250826-chaoshan-0232",
+    "stop": "nanao",
+    "caption": "岛屿与碧蓝的海水",
+    "date": "2025-08-28",
+    "time": "14:51",
+    "small": "images/chaoshan-2025/p-437fae0b149d-small.webp",
+    "large": "images/chaoshan-2025/p-437fae0b149d-large.webp",
+    "mapCoordinates": [
+      23.424,
+      117.13
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "chaoshan-2025-p-bf559a47ec5d",
+    "key": "20250826-chaoshan-0242",
+    "stop": "nanao",
+    "caption": "南澳海边的石墙",
+    "date": "2025-08-28",
+    "time": "15:21",
+    "small": "images/chaoshan-2025/p-bf559a47ec5d-small.webp",
+    "large": "images/chaoshan-2025/p-bf559a47ec5d-large.webp",
+    "mapCoordinates": [
+      23.401,
+      117.132
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-beee2f8835f8",
+    "key": "20250826-chaoshan-0282",
+    "stop": "qianao",
+    "caption": "钱澳湾灯塔",
+    "date": "2025-08-28",
+    "time": "17:19",
+    "small": "images/chaoshan-2025/p-beee2f8835f8-small.webp",
+    "large": "images/chaoshan-2025/p-beee2f8835f8-large.webp",
+    "mapCoordinates": [
+      23.421,
+      116.996
+    ],
+    "mapLocationType": "area",
+    "width": 1653,
+    "height": 714
+  },
+  {
+    "id": "chaoshan-2025-frame-6308972c7593",
+    "key": "6308972c7593",
+    "stop": "qianao",
+    "caption": "钱澳湾的灯塔与碧蓝海面",
+    "date": "2025-08-28",
+    "time": "17:21",
+    "videoFrame": true,
+    "small": "images/chaoshan-2025/frame-6308972c7593-small.webp",
+    "large": "images/chaoshan-2025/frame-6308972c7593-large.webp",
+    "mapCoordinates": [
+      23.421,
+      116.996
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "chaoshan-2025-p-984f04600aaf",
+    "key": "20250826-chaoshan-0291",
+    "stop": "bridge",
+    "caption": "傍晚的南澳大桥",
+    "date": "2025-08-28",
+    "time": "17:40",
+    "small": "images/chaoshan-2025/p-984f04600aaf-small.webp",
+    "large": "images/chaoshan-2025/p-984f04600aaf-large.webp",
+    "mapCoordinates": [
+      23.432,
+      116.941
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "chaoshan-2025-frame-e1a6841c110d",
+    "key": "e1a6841c110d",
+    "stop": "changshanwei",
+    "caption": "夕阳中的长山尾红灯塔",
+    "date": "2025-08-28",
+    "time": "18:09",
+    "videoFrame": true,
+    "small": "images/chaoshan-2025/frame-e1a6841c110d-small.webp",
+    "large": "images/chaoshan-2025/frame-e1a6841c110d-large.webp",
+    "locationLabel": "南澳岛海岸",
+    "width": 2000,
+    "height": 1125,
+    "mapLocationType": "place",
+    "mapCoordinates": [
+      23.434,
+      116.942
+    ]
+  },
+  {
+    "id": "chaoshan-2025-p-d08609c11f7c",
+    "key": "20250826-chaoshan-0328",
+    "stop": "queshi",
+    "caption": "隔着海湾看向汕头",
+    "date": "2025-08-29",
+    "time": "11:01",
+    "small": "images/chaoshan-2025/p-d08609c11f7c-small.webp",
+    "large": "images/chaoshan-2025/p-d08609c11f7c-large.webp",
+    "mapCoordinates": [
+      23.352,
+      116.673
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "chaoshan-2025-p-ebaec2374b3c",
+    "key": "20250826-chaoshan-0341",
+    "stop": "queshi",
+    "caption": "山脚下的旧式建筑与池塘",
+    "date": "2025-08-29",
+    "time": "11:42",
+    "small": "images/chaoshan-2025/p-ebaec2374b3c-small.webp",
+    "large": "images/chaoshan-2025/p-ebaec2374b3c-large.webp",
+    "mapCoordinates": [
+      23.338,
+      116.674
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-1eb217c855c1",
+    "key": "20250826-chaoshan-0353",
+    "stop": "queshi",
+    "caption": "从礐石山上望向汕头海湾",
+    "date": "2025-08-29",
+    "time": "12:15",
+    "small": "images/chaoshan-2025/p-1eb217c855c1-small.webp",
+    "large": "images/chaoshan-2025/p-1eb217c855c1-large.webp",
+    "mapCoordinates": [
+      23.335,
+      116.674
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "chaoshan-2025-p-dd4ee51cdc23",
+    "key": "20250826-chaoshan-0378",
+    "stop": "xiaogongyuan",
+    "caption": "白天的汕头骑楼街区",
+    "date": "2025-08-29",
+    "time": "15:38",
+    "small": "images/chaoshan-2025/p-dd4ee51cdc23-small.webp",
+    "large": "images/chaoshan-2025/p-dd4ee51cdc23-large.webp",
+    "mapCoordinates": [
+      23.357,
+      116.67
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "chaoshan-2025-p-de9f007a9039",
+    "key": "20250826-chaoshan-0385",
+    "stop": "shantou-east",
+    "caption": "当地的一盘蚝烙",
+    "date": "2025-08-29",
+    "time": "16:37",
+    "small": "images/chaoshan-2025/p-de9f007a9039-small.webp",
+    "large": "images/chaoshan-2025/p-de9f007a9039-large.webp",
+    "mapCoordinates": [
+      23.379,
+      116.728
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  }
+]

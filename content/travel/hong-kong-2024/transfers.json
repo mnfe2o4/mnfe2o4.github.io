@@ -1,0 +1,39 @@
+[
+  {
+    "flight": "2024-05-31-hx247",
+    "from": "airport-pvg",
+    "to": "hkg"
+  },
+  {
+    "id": "hong-kong-2024-ground-0",
+    "date": "2024-05-31",
+    "from": "airport-express-hkg",
+    "to": "hong-kong-station",
+    "mode": "train",
+    "service": "Airport Express",
+    "note": ""
+  },
+  {
+    "id": "hk-hku-sheung-wan",
+    "date": "2024-06-01",
+    "from": "hku",
+    "to": "sheung-wan",
+    "mode": "train",
+    "service": "港铁港岛线",
+    "note": ""
+  },
+  {
+    "id": "hk-airport-express-out",
+    "date": "2024-06-02",
+    "from": "hong-kong-station",
+    "to": "airport-express-hkg",
+    "mode": "train",
+    "service": "Airport Express",
+    "note": ""
+  },
+  {
+    "flight": "2024-06-02-hx246",
+    "from": "hkg",
+    "to": "airport-pvg"
+  }
+]

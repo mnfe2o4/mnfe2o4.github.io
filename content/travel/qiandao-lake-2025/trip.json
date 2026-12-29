@@ -1,0 +1,110 @@
+{
+  "title": "千岛湖",
+  "english": "QIANDAO LAKE",
+  "country": "中国",
+  "dateStart": "2025-03-28",
+  "dateEnd": "2025-03-30",
+  "intro": "周末来到千岛湖，看湖面、远山与湖边的春花。",
+  "id": "qiandao-lake-2025",
+  "timeZone": "Asia/Shanghai",
+  "region": "中国",
+  "transportLabel": "铁路 · 出租车",
+  "quote": "周末来到千岛湖，看湖面、远山与湖边的春花。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "lake",
+      "name": "千岛湖",
+      "english": "Qiandao Lake",
+      "coordinates": [
+        29.589,
+        119.031
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "station",
+      "name": "千岛湖站",
+      "english": "Qiandaohu Railway Station",
+      "coordinates": [
+        29.7377193,
+        119.1868632
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "hongqiao-station",
+      "name": "上海虹桥站",
+      "coordinates": [
+        31.1959782,
+        121.3162004
+      ],
+      "note": "",
+      "english": "上海虹桥站"
+    },
+    {
+      "id": "shanghai-south",
+      "name": "上海南站",
+      "english": "Shanghai South Railway Station",
+      "coordinates": [
+        31.155,
+        121.425
+      ],
+      "note": "千岛湖返程终点。"
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-03-28",
+      "title": "抵达千岛湖",
+      "summary": "乘列车来到千岛湖。",
+      "stops": [
+        "hongqiao-station",
+        "station",
+        "lake"
+      ],
+      "transport": "铁路、出租车"
+    },
+    {
+      "date": "2025-03-29",
+      "title": "湖畔春景",
+      "summary": "湖面与远山笼罩在薄云下，湖边已有春花开放。",
+      "stops": [
+        "lake"
+      ],
+      "transport": "步行"
+    },
+    {
+      "date": "2025-03-30",
+      "title": "千岛湖返程",
+      "summary": "继续在湖边停留后，打车到千岛湖站，乘 G8388 返回上海南站。",
+      "stops": [
+        "lake",
+        "station",
+        "shanghai-south"
+      ],
+      "transport": "出租车、铁路"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20250328-qiandaohu-0047",
+  "overviewCoordinates": [
+    29.589,
+    119.031
+  ],
+  "dateLabel": "2025.03.28 — 03.30",
+  "mapFocus": [
+    [
+      29.573999999999998,
+      119.01100000000001
+    ],
+    [
+      29.757,
+      119.139
+    ]
+  ],
+  "mapTransportLabel": "铁路 · 出租车"
+}

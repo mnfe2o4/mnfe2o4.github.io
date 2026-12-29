@@ -1,0 +1,9 @@
+{% extends "travel/base.html" %}
+{% block content %}
+<main id="main-content" class="travel-main"><section class="journeys-section"><p class="small-eyebrow">MAP SOURCES</p><h1>地图与线路资料</h1><p>线路用于回看旅行。轨道和公交沿公开线形或途经站点展示；推定接续在地图弹窗中标明，不代表连续定位轨迹。现行交通资料仅用于核对线路走向，不用于补造历史车次或时刻。</p><p>底图：Natural Earth（公有领域）；在线街道与部分线路地理资料：© OpenStreetMap contributors（ODbL）。日本铁路：国土交通省「国土数値情報・鉄道データ N02-24」（CC BY 4.0）。德国铁路：DB Geo Streckennetz；慕尼黑站点：MVV。美国与加拿大公共交通资料来自下列运营机构。</p><ul>
+{% for item in sources %}<li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></li>{% endfor %}
+</ul><h2 id="sfmta">SFMTA data notice</h2>
+<p>{{ notices.SFMTA }}</p>
+<p><a href="data/licenses/SFMTA_Transit_Data_License_Agreement.txt">SFMTA Transit Data Feed License Agreement</a></p>
+<p><a href="index.html">返回旅行手记</a></p></section></main>
+{% endblock %}

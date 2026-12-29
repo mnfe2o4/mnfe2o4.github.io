@@ -1,0 +1,217 @@
+{
+  "title": "香港",
+  "english": "HONG KONG",
+  "country": "中国",
+  "dateStart": "2024-05-31",
+  "dateEnd": "2024-06-02",
+  "intro": "香港大学、中上环的旧建筑与街道，和维多利亚港的夜色。",
+  "id": "hong-kong-2024",
+  "timeZone": "Asia/Shanghai",
+  "region": "中国",
+  "transportLabel": "航班 · 港铁 · 电车 · 步行",
+  "quote": "香港大学、中上环的旧建筑与街道，和维多利亚港的夜色。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "hku",
+      "name": "香港大学",
+      "english": "The University of Hong Kong",
+      "coordinates": [
+        22.283,
+        114.137
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "central",
+      "name": "中环与上环",
+      "english": "Central / Sheung Wan",
+      "coordinates": [
+        22.283,
+        114.153
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "taikwun",
+      "name": "大馆",
+      "english": "Tai Kwun",
+      "coordinates": [
+        22.281,
+        114.154
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "k11",
+      "name": "尖沙咀海滨与 K11 MUSEA",
+      "english": "Tsim Sha Tsui / K11 MUSEA",
+      "coordinates": [
+        22.295,
+        114.173
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kowloonpark",
+      "name": "九龙公园",
+      "english": "Kowloon Park",
+      "coordinates": [
+        22.299,
+        114.171
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "clock",
+      "name": "尖沙咀钟楼",
+      "english": "Clock Tower",
+      "coordinates": [
+        22.294,
+        114.17
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "hkg",
+      "name": "香港国际机场",
+      "english": "Hong Kong International Airport",
+      "coordinates": [
+        22.308,
+        113.918
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "airport-pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong International Airport · PVG",
+      "coordinates": [
+        31.1434,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "airport-express-hkg",
+      "name": "机场快线机场站",
+      "coordinates": [
+        22.3159044,
+        113.9366103
+      ],
+      "note": "",
+      "english": "Airport Station"
+    },
+    {
+      "id": "hong-kong-station",
+      "name": "香港站",
+      "coordinates": [
+        22.2850161,
+        114.1583655
+      ],
+      "note": "",
+      "english": "Hong Kong Station"
+    },
+    {
+      "id": "sheung-wan",
+      "name": "上环站",
+      "english": "Sheung Wan",
+      "coordinates": [
+        22.2868403,
+        114.1521609
+      ],
+      "note": ""
+    },
+    {
+      "id": "central-station",
+      "name": "中环站",
+      "english": "Central",
+      "coordinates": [
+        22.28191,
+        114.1592
+      ],
+      "note": ""
+    },
+    {
+      "id": "tst-station",
+      "name": "尖沙咀站",
+      "english": "Tsim Sha Tsui",
+      "coordinates": [
+        22.29718,
+        114.1722
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2024-05-31",
+      "title": "抵达香港",
+      "summary": "乘机抵达香港，随后乘机场快线进入市区。",
+      "stops": [
+        "airport-pvg",
+        "hkg",
+        "airport-express-hkg",
+        "hong-kong-station",
+        "central"
+      ],
+      "transport": "航班、机场快线"
+    },
+    {
+      "date": "2024-06-01",
+      "title": "香港大学 · 中上环 · 尖沙咀",
+      "summary": "上午走过香港大学，搭港岛线到上环，再步行去大馆与中环。傍晚到尖沙咀，在尖沙咀站下车后走向海滨。",
+      "stops": [
+        "hku",
+        "sheung-wan",
+        "taikwun",
+        "central",
+        "central-station",
+        "tst-station",
+        "k11",
+        "kowloonpark",
+        "clock"
+      ],
+      "transport": "港铁、步行"
+    },
+    {
+      "date": "2024-06-02",
+      "title": "电车 · 机场返程",
+      "summary": "沿港岛街道乘电车，随后前往机场返程。",
+      "stops": [
+        "central",
+        "hong-kong-station",
+        "airport-express-hkg",
+        "hkg",
+        "airport-pvg"
+      ],
+      "transport": "电车、港铁、航班"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20240531-hong-kong-0283",
+  "overviewCoordinates": [
+    22.283,
+    114.137
+  ],
+  "dateLabel": "2024.05.31 — 06.02",
+  "mapFocus": [
+    [
+      22.266,
+      114.117
+    ],
+    [
+      22.314,
+      114.193
+    ]
+  ],
+  "mapTransportLabel": "航班 · 港铁 · 电车 · 步行"
+}

@@ -1,0 +1,404 @@
+{
+  "title": "京都",
+  "english": "KYOTO",
+  "country": "日本",
+  "dateStart": "2024-11-29",
+  "dateEnd": "2024-12-02",
+  "intro": "岚山的河岸与庭园红叶、京都市内的本能寺，和八濑山间的深秋。",
+  "id": "kyoto-autumn-2024",
+  "timeZone": "Asia/Tokyo",
+  "region": "日本",
+  "transportLabel": "航班 · 小火车 · 游船 · 电车 · 缆车 · 巴士",
+  "quote": "岚山的河岸与庭园红叶、京都市内的本能寺，和八濑山间的深秋。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "arashiyama",
+      "name": "岚山",
+      "english": "Arashiyama",
+      "coordinates": [
+        35.013,
+        135.677
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "honnouji",
+      "name": "本能寺",
+      "english": "Honno-ji",
+      "coordinates": [
+        35.011,
+        135.768
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "yase",
+      "name": "八濑与叡山缆车",
+      "english": "Yase / Eizan Cable",
+      "coordinates": [
+        35.064,
+        135.809
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kyoto-station",
+      "name": "京都站",
+      "english": "Kyoto Station",
+      "coordinates": [
+        34.985,
+        135.758
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kix",
+      "name": "关西国际机场",
+      "english": "Kansai International Airport",
+      "coordinates": [
+        34.435,
+        135.244
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "airport-pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong International Airport · PVG",
+      "coordinates": [
+        31.1434,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "torokko-saga",
+      "name": "小火车嵯峨站",
+      "english": "",
+      "coordinates": [
+        35.01861,
+        135.68044
+      ],
+      "note": ""
+    },
+    {
+      "id": "torokko-kameoka",
+      "name": "小火车龟冈站",
+      "english": "",
+      "coordinates": [
+        35.01305,
+        135.60665
+      ],
+      "note": ""
+    },
+    {
+      "id": "hozu-boarding",
+      "name": "保津川游船乘船场",
+      "english": "",
+      "coordinates": [
+        35.0212,
+        135.5847
+      ],
+      "note": ""
+    },
+    {
+      "id": "hozu-landing",
+      "name": "岚山游船下船场",
+      "english": "",
+      "coordinates": [
+        35.0122,
+        135.6738
+      ],
+      "note": ""
+    },
+    {
+      "id": "hogonin",
+      "name": "宝严院",
+      "english": "Hogonin Temple",
+      "coordinates": [
+        35.0132,
+        135.6739
+      ],
+      "note": ""
+    },
+    {
+      "id": "ichihara",
+      "name": "市原站",
+      "english": "",
+      "coordinates": [
+        35.08816,
+        135.76305
+      ],
+      "note": ""
+    },
+    {
+      "id": "ninose",
+      "name": "二之濑站",
+      "english": "",
+      "coordinates": [
+        35.09763,
+        135.76299
+      ],
+      "note": ""
+    },
+    {
+      "id": "demachiyanagi",
+      "name": "出町柳站",
+      "english": "",
+      "coordinates": [
+        35.03092,
+        135.77355
+      ],
+      "note": ""
+    },
+    {
+      "id": "yase-station",
+      "name": "八濑比叡山口站",
+      "english": "",
+      "coordinates": [
+        35.06512,
+        135.80834
+      ],
+      "note": ""
+    },
+    {
+      "id": "cable-yase",
+      "name": "Cable八濑站",
+      "english": "",
+      "coordinates": [
+        35.06692,
+        135.8089
+      ],
+      "note": ""
+    },
+    {
+      "id": "cable-hiei",
+      "name": "Cable比叡站",
+      "english": "",
+      "coordinates": [
+        35.06426,
+        135.82217
+      ],
+      "note": ""
+    },
+    {
+      "id": "rope-hiei",
+      "name": "Rope比叡站",
+      "english": "",
+      "coordinates": [
+        35.0647,
+        135.8222
+      ],
+      "note": ""
+    },
+    {
+      "id": "hiei-summit",
+      "name": "比叡山顶索道站",
+      "english": "",
+      "coordinates": [
+        35.0658,
+        135.827
+      ],
+      "note": ""
+    },
+    {
+      "id": "hiei-bus",
+      "name": "比叡山顶巴士站",
+      "english": "",
+      "coordinates": [
+        35.065,
+        135.8301
+      ],
+      "note": ""
+    },
+    {
+      "id": "kyoto-city-bus",
+      "name": "三条京阪前站",
+      "english": "Sanjō Keihan-mae",
+      "coordinates": [
+        35.00935,
+        135.77302
+      ],
+      "note": ""
+    },
+    {
+      "id": "jr-saga-arashiyama",
+      "name": "JR 嵯峨岚山站",
+      "english": "Saga-Arashiyama Station",
+      "coordinates": [
+        35.01878,
+        135.68131
+      ],
+      "note": ""
+    },
+    {
+      "id": "jr-osaka",
+      "name": "JR 大阪站",
+      "english": "Osaka Station",
+      "coordinates": [
+        34.70249,
+        135.49498
+      ],
+      "note": ""
+    },
+    {
+      "id": "hankyu-arashiyama",
+      "name": "阪急岚山站",
+      "english": "Hankyu Arashiyama",
+      "coordinates": [
+        35.00987,
+        135.68233
+      ],
+      "note": ""
+    },
+    {
+      "id": "hankyu-katsura",
+      "name": "桂站",
+      "english": "Hankyu Katsura",
+      "coordinates": [
+        34.9787,
+        135.70324
+      ],
+      "note": ""
+    },
+    {
+      "id": "hankyu-kawaramachi",
+      "name": "京都河原町站",
+      "english": "Kyoto-kawaramachi",
+      "coordinates": [
+        35.00378,
+        135.76872
+      ],
+      "note": ""
+    },
+    {
+      "id": "keihan-gion-shijo",
+      "name": "祇园四条站",
+      "english": "Gion-shijo",
+      "coordinates": [
+        35.00332,
+        135.77193
+      ],
+      "note": ""
+    },
+    {
+      "id": "rinku-town",
+      "name": "临空城站",
+      "english": "Rinkū-town",
+      "coordinates": [
+        34.41046,
+        135.29989
+      ],
+      "note": "关空快速停靠站。"
+    },
+    {
+      "id": "keihan-sanjo",
+      "name": "京阪三条站",
+      "english": "Sanjo",
+      "coordinates": [
+        35.009,
+        135.772
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2024-11-29",
+      "title": "抵达关西",
+      "summary": "搭乘晚间航班抵达关西机场。",
+      "stops": [
+        "airport-pvg",
+        "kix"
+      ],
+      "transport": ""
+    },
+    {
+      "date": "2024-11-30",
+      "title": "嵯峨野 · 保津川 · 岚山",
+      "summary": "从关西机场乘 Haruka 4 号到京都站，转 JR 嵯峨野线。从小火车嵯峨站乘观光列车到龟冈，步行去乘船处，再坐保津川游船回岚山，逛宝严院与竹林。傍晚从阪急岚山站乘车，经桂到京都河原町。饭后从祇园四条搭京阪电车到出町柳，晚间从出町柳乘叡山电车，经过市原到二之濑，下车看红叶后在二之濑折返出町柳，再经京都站往大阪。",
+      "stops": [
+        "kix",
+        "kyoto-station",
+        "jr-saga-arashiyama",
+        "torokko-saga",
+        "torokko-kameoka",
+        "hozu-boarding",
+        "hozu-landing",
+        "hogonin",
+        "arashiyama",
+        "hankyu-arashiyama",
+        "hankyu-katsura",
+        "hankyu-kawaramachi",
+        "keihan-gion-shijo",
+        "demachiyanagi",
+        "ichihara",
+        "ninose",
+        "demachiyanagi",
+        "kyoto-station",
+        "jr-osaka"
+      ],
+      "transport": "Haruka、JR 嵯峨野线、观光小火车、保津川游船、阪急电车、京阪电车、叡山电车、JR 京都线"
+    },
+    {
+      "date": "2024-12-01",
+      "title": "本能寺 · 八濑 · 叡山",
+      "summary": "上午从大阪来到京都。从本能寺步行到三条站，坐京阪电车到出町柳，换叡山电车去八濑，在溪边看红叶，依次乘叡山缆车与索道上山。傍晚乘比叡山 Drive Bus 下山，经百万遍，在三条京阪前下车。晚上从京都站搭新快速到大阪，换乘关空快速，在临空城站下车。",
+      "stops": [
+        "jr-osaka",
+        "kyoto-station",
+        "honnouji",
+        "keihan-sanjo",
+        "demachiyanagi",
+        "yase-station",
+        "yase",
+        "cable-yase",
+        "cable-hiei",
+        "rope-hiei",
+        "hiei-summit",
+        "hiei-bus",
+        "kyoto-city-bus",
+        "kyoto-station",
+        "jr-osaka",
+        "rinku-town"
+      ],
+      "transport": "地铁、京阪电车、叡山电车、叡山缆车、叡山索道、山顶巴士、JR 新快速、关空快速"
+    },
+    {
+      "date": "2024-12-02",
+      "title": "关西机场返程",
+      "summary": "清晨从临空城站搭关空快速到关西机场，乘机返回上海。",
+      "stops": [
+        "rinku-town",
+        "kix",
+        "airport-pvg"
+      ],
+      "transport": "关空快速、航班"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20241129-kyoto-0197",
+  "overviewCoordinates": [
+    35.013,
+    135.677
+  ],
+  "dateLabel": "2024.11.29 — 12.02",
+  "mapFocus": [
+    [
+      34.97,
+      135.65699999999998
+    ],
+    [
+      35.079,
+      135.829
+    ]
+  ],
+  "mapTransportLabel": "行程接续"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "san-francisco-ground-0",
+    "date": "2025-10-23",
+    "from": "union",
+    "to": "emeryville",
+    "mode": "train",
+    "service": "Coast Starlight",
+    "note": ""
+  },
+  {
+    "id": "sf-sfo-bart",
+    "date": "2025-10-27",
+    "mode": "train",
+    "service": "BART 黄线",
+    "inferred": false,
+    "note": "",
+    "from": "powell",
+    "to": "sfo-bart"
+  },
+  {
+    "flight": "2025-10-27-ua765",
+    "from": "sfo",
+    "to": "ont"
+  }
+]

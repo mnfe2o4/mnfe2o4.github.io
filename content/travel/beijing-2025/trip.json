@@ -1,0 +1,343 @@
+{
+  "title": "北京",
+  "english": "BEIJING",
+  "country": "中国",
+  "dateStart": "2025-07-21",
+  "dateEnd": "2025-07-24",
+  "intro": "从胡同、雍和宫与什刹海，到圆明园和国贸的天际线。",
+  "id": "beijing-2025",
+  "timeZone": "Asia/Shanghai",
+  "region": "中国",
+  "transportLabel": "航班 · 地铁 · 步行",
+  "quote": "从胡同、雍和宫与什刹海，到圆明园和国贸的天际线。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "hutong",
+      "name": "西总布胡同",
+      "english": "Xizongbu Hutong",
+      "coordinates": [
+        39.911,
+        116.422
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "yonghe",
+      "name": "雍和宫",
+      "english": "Yonghe Temple",
+      "coordinates": [
+        39.944,
+        116.411
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "wangfu",
+      "name": "王府井",
+      "english": "Wangfujing",
+      "coordinates": [
+        39.912,
+        116.404
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "drum",
+      "name": "鼓楼与钟楼",
+      "english": "Drum Tower / Bell Tower",
+      "coordinates": [
+        39.939,
+        116.39
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shichahai",
+      "name": "什刹海",
+      "english": "Shichahai",
+      "coordinates": [
+        39.934,
+        116.387
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "nanluo",
+      "name": "南锣鼓巷",
+      "english": "Nanluoguxiang",
+      "coordinates": [
+        39.9368,
+        116.3966
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "sanlitun",
+      "name": "三里屯",
+      "english": "Sanlitun",
+      "coordinates": [
+        39.932,
+        116.452
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "yuanming",
+      "name": "圆明园",
+      "english": "Old Summer Palace",
+      "coordinates": [
+        40.012,
+        116.302
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "cbd",
+      "name": "国贸与中央电视台总部",
+      "english": "Beijing CBD / CCTV Headquarters",
+      "coordinates": [
+        39.921,
+        116.455
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "huguo",
+      "name": "牛街与沿街小吃",
+      "english": "Niujie Street",
+      "coordinates": [
+        39.887,
+        116.357
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "pkx",
+      "name": "北京大兴国际机场",
+      "english": "Beijing Daxing International Airport",
+      "coordinates": [
+        39.509,
+        116.411
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "airport-sha",
+      "name": "上海虹桥机场",
+      "english": "Shanghai Hongqiao International Airport · SHA",
+      "coordinates": [
+        31.1981,
+        121.3343
+      ],
+      "note": ""
+    },
+    {
+      "id": "airport-pek",
+      "name": "北京首都机场",
+      "english": "Beijing Capital International Airport · PEK",
+      "coordinates": [
+        40.0773,
+        116.5967
+      ],
+      "note": ""
+    },
+    {
+      "id": "sanyuanqiao",
+      "name": "三元桥站",
+      "english": "Sanyuanqiao Station",
+      "coordinates": [
+        39.95971,
+        116.45148
+      ],
+      "note": ""
+    },
+    {
+      "id": "yuanmingyuan-metro",
+      "name": "圆明园站",
+      "english": "Yuanmingyuan",
+      "coordinates": [
+        39.9982949,
+        116.3036739
+      ],
+      "note": ""
+    },
+    {
+      "id": "pinganli-metro",
+      "name": "平安里站",
+      "english": "Ping’anli",
+      "coordinates": [
+        39.9323165,
+        116.3664868
+      ],
+      "note": ""
+    },
+    {
+      "id": "hujialou-metro-candidate",
+      "name": "呼家楼站",
+      "english": "Hujialou · candidate",
+      "coordinates": [
+        39.9220995,
+        116.4554956
+      ],
+      "note": "地铁 6 号线与 10 号线换乘。"
+    },
+    {
+      "id": "bj-wangfujing-metro",
+      "name": "王府井站",
+      "english": "",
+      "coordinates": [
+        39.90695,
+        116.40528
+      ],
+      "note": ""
+    },
+    {
+      "id": "bj-guloudajie-metro",
+      "name": "鼓楼大街站",
+      "english": "",
+      "coordinates": [
+        39.94754,
+        116.38792
+      ],
+      "note": ""
+    },
+    {
+      "id": "bj-guomao-metro",
+      "name": "国贸站",
+      "english": "",
+      "coordinates": [
+        39.90702,
+        116.45565
+      ],
+      "note": ""
+    },
+    {
+      "id": "bj-jinyuhutong-metro",
+      "name": "金鱼胡同站",
+      "english": "",
+      "coordinates": [
+        39.9147,
+        116.40492
+      ],
+      "note": ""
+    },
+    {
+      "id": "bj-artmuseum-metro",
+      "name": "中国美术馆站",
+      "english": "",
+      "coordinates": [
+        39.92363,
+        116.40454
+      ],
+      "note": ""
+    },
+    {
+      "id": "bj-caoqiao",
+      "name": "草桥站",
+      "english": "Caoqiao",
+      "coordinates": [
+        39.845,
+        116.345
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-07-21",
+      "title": "北京 · 胡同夜色",
+      "summary": "从首都机场乘机场线到三元桥，之后搭 10 号线到国贸，换 1 号线去西总布胡同一带。",
+      "stops": [
+        "airport-sha",
+        "airport-pek",
+        "sanyuanqiao",
+        "bj-guomao-metro",
+        "hutong"
+      ],
+      "transport": "航班、地铁、步行"
+    },
+    {
+      "date": "2025-07-22",
+      "title": "雍和宫 · 王府井 · 什刹海",
+      "summary": "逛雍和宫后先搭地铁 5 号线，转往王府井吃炸酱面。随后搭 8 号线到鼓楼大街，走过钟鼓楼和什刹海。晚上回到国贸北侧一带吃饭。",
+      "stops": [
+        "yonghe",
+        "bj-wangfujing-metro",
+        "wangfu",
+        "bj-guloudajie-metro",
+        "drum",
+        "shichahai",
+        "nanluo"
+      ],
+      "transport": "地铁、步行"
+    },
+    {
+      "date": "2025-07-23",
+      "title": "三里屯 · 圆明园 · 国贸",
+      "summary": "上午在三里屯一带用餐，随后搭地铁 6 号线到平安里换 4 号线去圆明园。返程经平安里换回 6 号线，在呼家楼一带吃晚饭，后来到国贸看夜景。",
+      "stops": [
+        "sanlitun",
+        "pinganli-metro",
+        "yuanmingyuan-metro",
+        "yuanming",
+        "yuanmingyuan-metro",
+        "pinganli-metro",
+        "hujialou-metro-candidate",
+        "bj-guomao-metro",
+        "cbd"
+      ],
+      "transport": "地铁、步行"
+    },
+    {
+      "date": "2025-07-24",
+      "title": "牛街 · 大兴返程",
+      "summary": "在牛街吃过小吃，搭地铁 19 号线到草桥，换乘大兴机场线去机场。",
+      "stops": [
+        "huguo",
+        "bj-caoqiao",
+        "pkx",
+        "airport-sha"
+      ],
+      "transport": "地铁、航班"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20250721-beijing-0200",
+  "overviewCoordinates": [
+    39.911,
+    116.422
+  ],
+  "dateLabel": "2025.07.21 — 07.24",
+  "mapFocus": [
+    [
+      39.87,
+      116.28200000000001
+    ],
+    [
+      40.027,
+      116.475
+    ]
+  ],
+  "mapTransportLabel": "航班 · 地铁 · 步行",
+  "essays": [
+    {
+      "id": "essay-12",
+      "title": "北京",
+      "file": "essay.md"
+    }
+  ]
+}

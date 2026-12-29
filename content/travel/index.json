@@ -1,0 +1,700 @@
+{
+  "schemaVersion": 3,
+  "updated": "2026-12-27",
+  "map": {
+    "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "archive": [],
+  "scopeEnd": "2025-12-31",
+  "routeSources": [
+    {
+      "url": "https://www.openstreetmap.org/copyright",
+      "title": "OpenStreetMap contributors · WGS84 public station data"
+    },
+    {
+      "url": "https://www.openstreetmap.org/relation/5317238",
+      "title": "Airport Express · AsiaWorld-Expo → Hong Kong"
+    },
+    {
+      "url": "https://www.openstreetmap.org/way/248794172",
+      "title": "中環 Central · OSM station polygon"
+    },
+    {
+      "url": "https://mapcarta.com/26254532",
+      "title": "Central Metro Station · OSM coordinate mirror"
+    },
+    {
+      "url": "https://www.mtr.com.hk/archive/ch/pdf/fam2024/MTR_FAMLeaflet2024_SJT_information_web_L1340_v1.pdf",
+      "title": "港铁 2024 线路图"
+    },
+    {
+      "url": "https://www.wuxi.gov.cn/doc/2023/12/05/4126406.shtml",
+      "title": "无锡公交 · 乐游线路资料（2023）"
+    },
+    {
+      "url": "https://www.wnd.gov.cn/doc/2024/01/26/4167304.shtml",
+      "title": "无锡 2024 春运 · 鼋头渚游船接续"
+    },
+    {
+      "url": "https://www.lta.gov.sg/content/dam/ltagov/getting_around/public_transport/rail_network/pdf/SM_20250704_BI.pdf",
+      "title": "Singapore LTA MRT network map · 2025"
+    },
+    {
+      "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+      "title": "Changi Airport · Leaving the airport"
+    },
+    {
+      "url": "https://www.mandai.com/en/plan-your-visit/getting-to-and-around/getting-to-mandai-wildlife-reserve.html",
+      "title": "Mandai Wildlife Reserve · Getting here"
+    },
+    {
+      "url": "https://sensoryscape.sentosa.com.sg/en/getting-here.html",
+      "title": "Sentosa Sensoryscape · Getting here"
+    },
+    {
+      "url": "https://www.shantou.gov.cn/stsjtysj/gkmlpt/content/2/2409/post_2409294.html",
+      "title": "汕头交通运输局 · 南澳旅游公交线路（2025-01-27）"
+    },
+    {
+      "url": "https://www.bjsubway.com/",
+      "title": "北京地铁 · 公共线路资料"
+    },
+    {
+      "url": "https://fg.suzhou.gov.cn/szfgw/szyl/202311/e31de791ab254942ab931e9e74c31526.shtml",
+      "title": "苏州园林 · 拙政园公共资料"
+    },
+    {
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html",
+      "title": "国土交通省 国土数値情報 鉄道データ N02-24"
+    },
+    {
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/data/N02/N02-24/N02-24_GML.zip",
+      "title": "N02-24 官方原始 GeoJSON 下载"
+    },
+    {
+      "url": "https://www.jrhokkaido.co.jp/global/english/train/guide/hakodate.html",
+      "title": "JR北海道 北斗号"
+    },
+    {
+      "url": "https://www.donanbus.co.jp/map/sap_toyako/",
+      "title": "道南巴士 札幌洞爷湖线"
+    },
+    {
+      "url": "https://mt-moiwa.jp/access/shuttlebus-tram/",
+      "title": "藻岩山官方 市电/接驳指引"
+    },
+    {
+      "url": "https://www.fujikyu-railway.jp/fujikaiyuu/",
+      "title": "富士急行 富士回游"
+    },
+    {
+      "url": "https://www.keikyu.co.jp/visit/haneda-airport/access/train.html",
+      "title": "京急 羽田机场铁路接续"
+    },
+    {
+      "url": "https://www.hozugawakudari.jp/rafting/access",
+      "title": "保津川游船官方 上下船场"
+    },
+    {
+      "url": "https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=600",
+      "title": "京都市官方 宝严院"
+    },
+    {
+      "url": "https://eizandensha.co.jp/sightseeing/momiji/",
+      "title": "叡山电车 红叶隧道"
+    },
+    {
+      "url": "https://www.keifuku.co.jp/cms/eizan_timetable/",
+      "title": "京福 叡山缆车与索道线路"
+    },
+    {
+      "url": "https://www.keihanbus.jp/local_announcement/pdf/local_hieizan_bus.pdf",
+      "title": "京阪 比叡山巴士走向"
+    },
+    {
+      "url": "https://kouan-motosuko.com/access/",
+      "title": "本栖湖北岸官方交通"
+    },
+    {
+      "url": "https://www.izukyu.co.jp/train/route.php",
+      "title": "伊豆急行 官方线路"
+    },
+    {
+      "url": "https://www.tokaibus.jp/images/6059.pdf",
+      "title": "东海巴士 下田—白浜公开路线"
+    },
+    {
+      "url": "https://www.moaart.or.jp/guide/",
+      "title": "MOA 美术馆官方交通"
+    },
+    {
+      "url": "https://yokohama-air-cabin.jp/access/",
+      "title": "YOKOHAMA AIR CABIN 官方站点"
+    },
+    {
+      "url": "https://yokohama-cruising.jp/seabass/",
+      "title": "Sea Bass 官方航线"
+    },
+    {
+      "url": "https://www.keikyu-bus.co.jp/airport/h-yamashita/index.html",
+      "title": "京急 羽田机场—港未来巴士"
+    },
+    {
+      "url": "https://metrolinktrains.com/about/gtfs/",
+      "title": "Metrolink official GTFS"
+    },
+    {
+      "url": "https://metrolinktrains.com/schedules/",
+      "title": "Metrolink schedules and line service"
+    },
+    {
+      "url": "https://www.hollywoodburbankairport.com/pages/buses-trains",
+      "title": "Hollywood Burbank Airport ground connections"
+    },
+    {
+      "url": "https://lacmta.github.io/gtfs-bus/",
+      "title": "Los Angeles Metro official GTFS"
+    },
+    {
+      "url": "https://github.com/LACMTA/gtfs",
+      "title": "LA Metro developer data"
+    },
+    {
+      "url": "https://www.bigbluebus.com/Routes-and-Schedules/Routes-and-Schedules.aspx",
+      "title": "Santa Monica Big Blue Bus routes and open GTFS"
+    },
+    {
+      "url": "https://www.ladottransit.com/dash/routes/observatory/observatory.html",
+      "title": "LADOT DASH Observatory / Los Feliz"
+    },
+    {
+      "url": "https://content.amtrak.com/content/gtfs/GTFS.zip",
+      "title": "Amtrak official GTFS"
+    },
+    {
+      "url": "https://www.amtrak.com/coast-starlight-train",
+      "title": "Amtrak Coast Starlight"
+    },
+    {
+      "url": "https://www.pacificsurfliner.com/plan-your-trip/connections/",
+      "title": "Pacific Surfliner connecting transit"
+    },
+    {
+      "url": "https://www.bart.gov/schedules/developers/gtfs",
+      "title": "BART official GTFS"
+    },
+    {
+      "url": "https://data.sf.gov/Transportation/SFMTA-General-Transit-Feed-Specification-GTFS-Prod/dni7-qpv3",
+      "title": "SFMTA official GTFS production"
+    },
+    {
+      "url": "https://www.rtcsnv.com/ways-to-travel/schedules-maps/",
+      "title": "RTC Southern Nevada routes and maps"
+    },
+    {
+      "url": "https://www.nps.gov/grca/planyourvisit/directions_s_rim.htm",
+      "title": "National Park Service South Rim directions"
+    },
+    {
+      "url": "https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd/otd-downloads",
+      "title": "Sound Transit official Open Transit Data"
+    },
+    {
+      "url": "https://kingcounty.gov/en/dept/metro/rider-tools/mobile-and-web-apps",
+      "title": "King County Metro developer/transit information"
+    },
+    {
+      "url": "https://wsdot.wa.gov/travel/washington-state-ferries",
+      "title": "Washington State Ferries official network"
+    },
+    {
+      "url": "https://www.thebus.org/Route/Routes.asp",
+      "title": "TheBus route descriptions and GTFS"
+    },
+    {
+      "url": "https://www.thebus.org/Route/RouteDescription/W%20LINE%202025-10-16.htm",
+      "title": "TheBus W Line description effective 2025-10-16"
+    },
+    {
+      "url": "https://ussmissouri.org/plan-your-visit/directions",
+      "title": "Battleship Missouri visitor access"
+    },
+    {
+      "url": "https://www.riversidetransit.com/riding-the-bus/maps-schedules",
+      "title": "Riverside Transit Agency official maps and schedules"
+    },
+    {
+      "url": "https://www.translink.ca/schedules-and-maps",
+      "title": "TransLink official schedules/maps and station facts"
+    },
+    {
+      "url": "https://www.translink.ca/schedules-and-maps/skytrain",
+      "title": "TransLink SkyTrain station map"
+    },
+    {
+      "url": "https://www.flylax.com/flyaway-bus",
+      "title": "LAX FlyAway official airport service"
+    },
+    {
+      "url": "https://www.mvv-muenchen.de/en/service-support/mvv-content-for-developers/",
+      "title": "MVV 公开GTFS站点资料"
+    },
+    {
+      "url": "https://www.munich-airport.com/public-transport-260822",
+      "title": "Munich Airport 公共交通"
+    },
+    {
+      "url": "https://services2.arcgis.com/jUpNdisbWqRpMo35/arcgis/rest/services/DB_Geo_Streckennetz/FeatureServer",
+      "title": "DB Geo Streckennetz"
+    },
+    {
+      "url": "https://gisservices.wmata.com/gisservices/rest/services/Public/Metro_Rail_Line_Map/MapServer/1",
+      "title": "WMATA 官方 Rail Centerlines"
+    },
+    {
+      "url": "https://gisservices.wmata.com/gisservices/rest/services/Public/Metro_Rail_Line_Map/MapServer/0",
+      "title": "WMATA 官方站点坐标"
+    },
+    {
+      "url": "https://www.wmata.com/ride/guides/airports-and-train-stations.html",
+      "title": "WMATA 官方机场接续"
+    },
+    {
+      "url": "https://data.ny.gov/d/s692-irgq",
+      "title": "MTA Subway Service Lines 官方开放线形"
+    },
+    {
+      "url": "https://www.njtransit.com/airport",
+      "title": "NJ TRANSIT 官方 Newark Airport 铁路接续"
+    },
+    {
+      "url": "https://www.newarkairport.com/transportation/airtrain",
+      "title": "纽瓦克机场官方 AirTrain"
+    },
+    {
+      "url": "https://www.jfkairport.com/transportation/airtrain",
+      "title": "肯尼迪机场官方 AirTrain"
+    },
+    {
+      "title": "横滨市观光局 · Sea Bass 新港码头",
+      "url": "https://www.welcome.city.yokohama.jp/blog/detail.php?blog_id=183"
+    },
+    {
+      "title": "横滨市观光局 · 2024 年 Sea Bass 四站航线",
+      "url": "https://www.welcome.city.yokohama.jp/topics/tp_detail.php?tpid=T04367"
+    },
+    {
+      "title": "东南网 · 厦门站 2023 年 G1656 运行方向",
+      "url": "https://xm.fjsen.com/wap/2023-07/27/content_31372066.htm"
+    },
+    {
+      "title": "西日本旅客铁道 · Haruka 4 号列车编号",
+      "url": "https://www.jr-odekake.net/eki/time_04/train/015758.htm"
+    },
+    {
+      "title": "东京都交通局 · 马喰横山与东日本桥换乘",
+      "url": "https://www.kotsu.metro.tokyo.jp/other/kanren/pasmo_howto.html"
+    },
+    {
+      "title": "比叡山交通 · 2024 年时刻表",
+      "url": "https://www.hieizan.gr.jp/design/pdf/2024_spring_autumn.pdf"
+    },
+    {
+      "title": "厦门轮渡 · 三丘田码头航线",
+      "url": "https://www.xmferry.com/mtjjt/sqtmt/hxjpj/index.htm"
+    },
+    {
+      "title": "苏州市人民政府 · 地铁 4 号线同里方向站点",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/dstx/202409/325f2a46f5644b5cb96f9d6f3b849418.shtml"
+    },
+    {
+      "title": "札幌藻岩山索道 · 从市电站步行",
+      "url": "https://mt-moiwa.jp/faq/"
+    },
+    {
+      "title": "Mandai Wildlife Reserve · 卡迪 M2 接驳巴士",
+      "url": "https://www.mandai.com/en/faq/shuttle-services.html"
+    },
+    {
+      "title": "樟宜机场 · T2 与 T4 航站楼接驳",
+      "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/transferring-between-terminals-jewel.html"
+    },
+    {
+      "title": "东海巴士 · 下田站与白浜方向巴士",
+      "url": "https://www.tokaibus.jp/images/534.pdf"
+    },
+    {
+      "title": "北京市重点站区管理委员会 · 首都机场线",
+      "url": "https://zdzqgw.beijing.gov.cn/zqfw/bjsdgjjc/bjsdgjjcjb/202410/t20241012_3917833.html"
+    },
+    {
+      "title": "纽约与新泽西港务局 · 2025 年机场接驳改在 P3",
+      "url": "https://www.panynj.gov/port-authority/en/press-room/press-release-archives/2025-press-releases/2025-thanksgiving-holiday-travel-advisory.html"
+    },
+    {
+      "title": "TransLink · 14 路 2025 年时刻表",
+      "url": "https://infomaps.translink.ca/Public_Timetables/210/tt014.pdf"
+    },
+    {
+      "title": "TransLink · 49 路 2025 年时刻表",
+      "url": "https://infomaps.translink.ca/Public_Timetables/210/tt049.pdf"
+    },
+    {
+      "title": "Aquabus · Hornby Street 码头",
+      "url": "https://theaquabus.com/dock/1-hornby-street/"
+    },
+    {
+      "title": "TransLink · 4 路 2025 年时刻表",
+      "url": "https://infomaps.translink.ca/Public_Timetables/210/tt004.pdf"
+    },
+    {
+      "title": "TransLink · R2 2025 年站表与时刻",
+      "url": "https://infomaps.translink.ca/Public_Timetables/210/ttR2.pdf"
+    },
+    {
+      "title": "港铁 · 2024 年系统线路图",
+      "url": "https://www.mtr.com.hk/archive/ch/pdf/fam2024/MTR_FAMLeaflet2024_CSC_information_web_L1337_v4.pdf"
+    },
+    {
+      "title": "京成电铁 · Skyliner 线路",
+      "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/skyliner_0226.php"
+    },
+    {
+      "title": "JR 西日本 · 关空快速",
+      "url": "https://www.westjr.co.jp/global/en/travel/shopping/access/train.html"
+    },
+    {
+      "title": "东京单轨 · 羽田机场 T2 站",
+      "url": "https://www.tokyo-monorail.co.jp/english/guidance/haneda2/"
+    },
+    {
+      "title": "NYC Ferry · 2025 年冬季 East River 时刻表",
+      "url": "https://images.ferry.nyc/wp-content/uploads/2025/11/07133744/120825_OptimizedWinterSchedule_ERL.pdf"
+    },
+    {
+      "title": "LA Metro · 2025 年 LAX 地铁接续",
+      "url": "https://thesource.metro.net/how-to-use-the-lax-metro-transit-center-with-new-bus-and-rail-connections/"
+    },
+    {
+      "title": "阪急电铁 · 京都线与岚山线",
+      "url": "https://www.hankyu.co.jp/station/pdf/en/map_railway_kyoto_en.pdf"
+    },
+    {
+      "title": "京阪电铁 · 京阪本线与鸭东线",
+      "url": "https://www.keihan.co.jp/agent/en/pdf/Keihanguide2025_en.pdf"
+    },
+    {
+      "title": "华盛顿 Metro · 线路图",
+      "url": "https://www.wmata.com/content/dam/wmata-com/maps/system-map-rail.pdf"
+    },
+    {
+      "title": "Founding Farmers DC",
+      "url": "https://www.wearefoundingfarmers.com/location/dc/"
+    },
+    {
+      "title": "Tha Phraya",
+      "url": "https://www.thaphraya.com/contact"
+    },
+    {
+      "title": "高德地图 · 先锋书店五台山店",
+      "url": "https://ditu.amap.com/place/B001905YQ1"
+    },
+    {
+      "title": "揭阳潮汕机场交通 · 汕头东线",
+      "url": "https://globalgt.ceair.com/global/static/Announcement/TravelTips/AirportInformations/airportinfo/J_Ariport/"
+    },
+    {
+      "title": "尔湾市 · Colonel Bill Barber Marine Corps Memorial Park",
+      "url": "https://legacy.cityofirvine.org/services/public_recognition/location_map.asp"
+    },
+    {
+      "title": "TheBus · 2025 年威基基路线指南",
+      "url": "https://www.thebus.org/Updates/WaikikitabloidRAIL2025.pdf"
+    },
+    {
+      "title": "Kona Coffee Purveyors · 威基基",
+      "url": "https://konacoffeepurveyors.com/pages/visit-us"
+    },
+    {
+      "title": "Marugame Udon · 威基基店",
+      "url": "https://www.marugameudon.com/locations/"
+    },
+    {
+      "title": "了凡香港油鸡饭面 · 牛车水门店",
+      "url": "https://www.liaofanhawkerchan.com/locations"
+    },
+    {
+      "title": "南京大学 · 鼓楼校区图书馆与中大路",
+      "url": "https://historymuseum.nju.edu.cn/info/1201/10631.htm"
+    },
+    {
+      "title": "仙臺たんや 利久 · 横滨 Colette Mare 店",
+      "url": "https://corp.rikyu-gyutan.co.jp/shop/rikyu/616/"
+    },
+    {
+      "title": "TransLink · W Georgia / Denman 东向站",
+      "url": "https://www.translink.ca/schedules-and-maps/stop/50972/map"
+    },
+    {
+      "title": "纽约 MTA · 6 号线",
+      "url": "https://www.mta.info/maps/subway-line-maps/6-line"
+    },
+    {
+      "title": "纽约 MTA · N 号线与 59 街站点",
+      "url": "https://www.mta.info/maps/subway-line-maps/n-line"
+    },
+    {
+      "title": "AC Transit · Christie Av & Pacific Park Plaza",
+      "url": "https://www.actransit.org/stop/50148"
+    },
+    {
+      "title": "AC Transit · Shattuck Av & Allston Way",
+      "url": "https://www.actransit.org/stop/52808"
+    },
+    {
+      "title": "上海南站 · 车站概略位置",
+      "url": "https://zh.wikipedia.org/wiki/上海南站"
+    },
+    {
+      "title": "临空城站 · 车站位置",
+      "url": "https://en.wikipedia.org/wiki/Rink%C5%AB-town_Station"
+    },
+    {
+      "title": "重庆轨道交通 10 号线二期 · 2023 年开通公告",
+      "url": "https://www.cqyz.gov.cn/bm_229/dcygwh/zwxx_97154/dt/202301/t20230120_11531015.html"
+    },
+    {
+      "title": "重庆市住建委 · 千厮门大桥与 6 号线",
+      "url": "https://zfcxjw.cq.gov.cn/zjzj/tszj/qdcq/202211/t20221128_11339950.html"
+    },
+    {
+      "title": "杭州地铁 3 号线 · 2022 年后通段",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2022-06/09/content_8275751.htm"
+    },
+    {
+      "title": "南京地铁 3 号线 · 开通线路资料",
+      "url": "https://news.cnr.cn/native/city/20150329/t20150329_518161906.shtml"
+    },
+    {
+      "title": "无锡交通集团 · 2024 年赏樱季公交",
+      "url": "https://gzw.wuxi.gov.cn/doc/2024/04/03/4280988.shtml"
+    },
+    {
+      "title": "北京市重点站区管委会 · 草桥换乘信息",
+      "url": "https://zdzqgw.beijing.gov.cn/zqfw/bjdxgjjc/bjdxgjjcjb/202410/t20241012_3917913.html"
+    },
+    {
+      "title": "北京地铁 · 路网车站站间距",
+      "url": "https://wenjuan.bjsubway.com/station/zjgls/"
+    },
+    {
+      "title": "长山尾码头与启航广场灯塔",
+      "url": "https://st.bendibao.com/tour/2021917/11625.shtm"
+    },
+    {
+      "title": "汕头城市候机楼 · 机场快线",
+      "url": "https://m.st.bendibao.com/news/zhuantijichangdaba/?src=amap"
+    },
+    {
+      "title": "千岛湖站 · 公开站点位置",
+      "url": "https://mapcarta.com/zh/N5907965300"
+    },
+    {
+      "title": "美国国家公园管理局 · 黄石官方地图",
+      "url": "https://www.nps.gov/yell/planyourvisit/maps.htm"
+    },
+    {
+      "title": "NPS · 大棱镜温泉观景步道",
+      "url": "https://www.nps.gov/thingstodo/yell-trail-grand-prismatic-overlook.htm"
+    },
+    {
+      "title": "LAX · FlyAway 联合车站接驳",
+      "url": "https://www.flylax.com/flyaway-bus/union-station"
+    },
+    {
+      "title": "Metrolink · Riverside Downtown",
+      "url": "https://metrolinktrains.com/rider-info/general-info/stations/riverside---downtown/"
+    },
+    {
+      "title": "TransLink · SeaBus",
+      "url": "https://www.translink.ca/schedules-and-maps/seabus"
+    },
+    {
+      "title": "温哥华市 · 伊丽莎白女王公园",
+      "url": "https://vancouver.ca/parks-recreation-culture/queen-elizabeth-park.aspx"
+    },
+    {
+      "title": "温哥华市 · 史丹利公园地图",
+      "url": "https://vancouver.ca/parks-recreation-culture/printable-map-of-stanley-park.aspx"
+    },
+    {
+      "title": "Metrolink · Industry 站与 Riverside Line",
+      "url": "https://metrolinktrains.com/rider-info/general-info/stations/industry/"
+    },
+    {
+      "title": "Metrolink · Riverside Line",
+      "url": "https://metrolinktrains.com/schedules/?lineName=Riverside+Line&type=line"
+    },
+    {
+      "title": "富士市：龍巌淵",
+      "url": "https://www.city.fuji.shizuoka.jp/1005330000/miryoku/p007539.html"
+    },
+    {
+      "title": "Metrolink · 91/Perris Valley Line 周末班次资料（2025）",
+      "url": "https://metrolinktrains.com/ticketsOverview/discounts/current-promotions/womens-day-march/"
+    },
+    {
+      "title": "Phil’s BBQ · Point Loma 门店",
+      "url": "https://philsbbq.com/locations"
+    },
+    {
+      "title": "NPS · Hopi House",
+      "url": "https://home.nps.gov/places/000/hopi-house.htm"
+    },
+    {
+      "title": "美国国家公园管理局 · 南缘步道与亚瓦派观景点",
+      "url": "https://www.nps.gov/tours/view.htm?id=7131C6F7-A78C-017F-E3297A202B83518A"
+    },
+    {
+      "title": "美国国家公园管理局 · Mather Point / Visitor Center",
+      "url": "https://home.nps.gov/grca/learn/nature/upload/grca-idsp-application.pdf#page=25"
+    },
+    {
+      "title": "King County Metro · 2025 年 11 月 22 日施工绕行公告",
+      "url": "https://content.govdelivery.com/accounts/WAKING/bulletins/3fc8ea3"
+    },
+    {
+      "title": "Sound Transit · 2025 年 Link 1 线资料",
+      "url": "https://www.soundtransit.org/sites/default/files/documents/schedules-t-line-1-line-2-line-sounder.pdf"
+    },
+    {
+      "title": "TheBus · 65 路及 Temple Valley 商场接续",
+      "url": "https://apps.thebus.org/transitinfo/KalOperRoute/Route%2060%2065%201-3-23.pdf#page=5"
+    },
+    {
+      "title": "TheBus · 65 路时刻表",
+      "url": "https://www.thebus.org/Route/Timetables/Rt65_new.pdf"
+    },
+    {
+      "title": "夏威夷州立公园 · 钻石山登顶步道",
+      "url": "https://dlnr.hawaii.gov/dsp/hiking/Oahu/diamond-head-summit-trail/"
+    },
+    {
+      "title": "纽约市地标保护委员会 · Ed Sullivan Theater",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1381.pdf"
+    },
+    {
+      "title": "慕尼黑市 · 铁阿提纳教堂",
+      "url": "https://www.muenchen.de/sehenswuerdigkeiten/kirchen-und-kloester/theatinerkirche-st-kajetan"
+    },
+    {
+      "title": "巴伐利亚宫殿管理局 · 屈维利埃剧院",
+      "url": "https://www.residenz-muenchen.de/englisch/cuv/"
+    },
+    {
+      "title": "MVG · 2025 年 12 月换图后时刻表",
+      "url": "https://www.mvg.de/dam/jcr%3A6ec4cb8c-46c8-4f87-90ec-b1578c56b0df/mvv-gesamtfahrplan-2026.pdf"
+    },
+    {
+      "title": "苏州市园林局：静思园",
+      "url": "https://ylj.suzhou.gov.cn/szsylj/ylml/201912/34aa03c0b8b04031aa5d45d12bcab174.shtml"
+    },
+    {
+      "title": "宝法寺：位置",
+      "url": "https://www.paofatemple.org/en/location.html"
+    },
+    {
+      "title": "北海道铁路 · 2024 年 2 月时刻表",
+      "url": "https://www.all-in-travel.co.jp/timetable/img/202402.pdf"
+    },
+    {
+      "title": "热海市 · 2025 年 6 月巴士时刻资料",
+      "url": "https://www.ataminews.gr.jp/storage/post_file/20250615113707_yuyubus0623.pdf"
+    },
+    {
+      "title": "道南巴士 · 洞爷湖温泉线路",
+      "url": "https://www.donanbus.co.jp/map/toyako_toyakoonsen2/"
+    },
+    {
+      "title": "阪急电铁 · 京都线车站",
+      "url": "https://www.hankyu.co.jp/station/kyoto/index.html"
+    },
+    {
+      "title": "伊豆急行 · Resort 21 列车",
+      "url": "https://www.izukyu.co.jp/resort21/"
+    },
+    {
+      "title": "京阪电车 · 线路与车站",
+      "url": "https://www.keihan.co.jp/traffic/time-fare/fare.html"
+    },
+    {
+      "title": "新加坡陆路交通管理局 · 汤申东海岸线",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2021/4/news-releases/Handover_of_TEL2_stations_to_SMRT.html"
+    },
+    {
+      "title": "嵯峨野观光铁道 · 小火车龟冈站",
+      "url": "https://www.sagano-kanko.co.jp/station/kameoka/"
+    },
+    {
+      "title": "东京地铁 · 人形町站",
+      "url": "https://www.tokyometro.jp/station/ningyocho/index.html"
+    },
+    {
+      "title": "东京临海高速铁道 · 临海线",
+      "url": "https://www.twr.co.jp/route/tabid/120/Default.aspx"
+    },
+    {
+      "title": "京都市交通局 · 202 系统",
+      "url": "https://www2.city.kyoto.lg.jp/kotsu/busdia/keitou/kto/20200.htm"
+    },
+    {
+      "title": "京都市交通局 · 观光特急巴士",
+      "url": "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/bus/limited_express"
+    },
+    {
+      "title": "横滨海上巴士 · 航线与码头",
+      "url": "https://zh-cn.yokohama-cruising.jp/seabass/"
+    },
+    {
+      "title": "东京都交通局 · 马喰横山站",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/bakuro-yokoyama.html?id=solid"
+    },
+    {
+      "title": "筑波快线 · 新御徒町站",
+      "url": "https://www.mir.co.jp/route_map/shin-okachimachi/"
+    }
+  ],
+  "routeDataNotices": {
+    "SFMTA": "Reproduced with permission granted by the City and County of San Francisco. The information has been provided by means of a nonexclusive, limited, and revocable license granted by the City and County of San Francisco. The City and County of San Francisco does not guarantee the accuracy, adequacy, completeness or usefulness of any information. The City and County of San Francisco provides this information \"as is,\" without warranty of any kind, express or implied, including but not limited to warranties of merchantability or fitness for a particular purpose, and assumes no responsibility for anyone's use of the information."
+  },
+  "order": [
+    "yellowstone",
+    "vancouver",
+    "wuxi-nanjing-2024",
+    "tokyo-hokkaido-2024",
+    "wuxi-sakura-2024",
+    "hong-kong-2024",
+    "kansai-tokyo-2024",
+    "kyoto-autumn-2024",
+    "singapore-2025",
+    "qiandao-lake-2025",
+    "fuji-tokyo-sakura-2025",
+    "izu-yokohama-2025",
+    "beijing-2025",
+    "chaoshan-2025",
+    "los-angeles",
+    "san-diego",
+    "san-francisco",
+    "las-vegas-grand-canyon",
+    "seattle",
+    "hawaii",
+    "washington-new-york",
+    "munich-nuremberg",
+    "chongqing-chengdu-2023",
+    "xiamen-2023",
+    "hangzhou-suzhou-2023",
+    "irvine-2025",
+    "ontario-2025"
+  ]
+}

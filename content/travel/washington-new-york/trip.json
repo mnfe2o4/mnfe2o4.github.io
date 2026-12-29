@@ -1,0 +1,758 @@
+{
+  "title": "华盛顿与纽约",
+  "english": "WASHINGTON & NEW YORK",
+  "country": "美国",
+  "dateStart": "2025-12-12",
+  "dateEnd": "2025-12-18",
+  "intro": "从华盛顿的国会大厦与国家广场，到雪中的纽约、博物馆、轮渡与圣诞灯光。",
+  "id": "washington-new-york",
+  "timeZone": "America/New_York",
+  "region": "美国",
+  "transportLabel": "Metrolink · 航班 · Metro · NJ TRANSIT · 地铁 · AirTrain · 轮渡",
+  "quote": "从华盛顿的国会大厦与国家广场，到雪中的纽约、博物馆、轮渡与圣诞灯光。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "lax",
+      "name": "洛杉矶机场",
+      "english": "Los Angeles International Airport",
+      "coordinates": [
+        33.943,
+        -118.408
+      ],
+      "note": ""
+    },
+    {
+      "id": "dca",
+      "name": "里根国家机场",
+      "english": "Ronald Reagan Washington National Airport",
+      "coordinates": [
+        38.852,
+        -77.038
+      ],
+      "note": ""
+    },
+    {
+      "id": "congress-library",
+      "name": "美国国会图书馆",
+      "english": "Library of Congress",
+      "coordinates": [
+        38.889,
+        -77.005
+      ],
+      "note": ""
+    },
+    {
+      "id": "capitol",
+      "name": "美国国会大厦",
+      "english": "United States Capitol",
+      "coordinates": [
+        38.89,
+        -77.01
+      ],
+      "note": ""
+    },
+    {
+      "id": "wash-monument",
+      "name": "华盛顿纪念碑",
+      "english": "Washington Monument",
+      "coordinates": [
+        38.889,
+        -77.035
+      ],
+      "note": ""
+    },
+    {
+      "id": "national-mall",
+      "name": "国家广场与纪念碑",
+      "english": "National Mall",
+      "coordinates": [
+        38.889,
+        -77.04
+      ],
+      "note": ""
+    },
+    {
+      "id": "lincoln",
+      "name": "林肯纪念堂一带",
+      "english": "Lincoln Memorial",
+      "coordinates": [
+        38.889,
+        -77.05
+      ],
+      "note": ""
+    },
+    {
+      "id": "iad",
+      "name": "华盛顿杜勒斯机场",
+      "english": "Washington Dulles International Airport",
+      "coordinates": [
+        38.953,
+        -77.456
+      ],
+      "note": ""
+    },
+    {
+      "id": "ewr",
+      "name": "纽瓦克机场",
+      "english": "Newark Liberty International Airport",
+      "coordinates": [
+        40.69,
+        -74.174
+      ],
+      "note": ""
+    },
+    {
+      "id": "battery",
+      "name": "炮台公园",
+      "english": "The Battery",
+      "coordinates": [
+        40.703,
+        -74.017
+      ],
+      "note": ""
+    },
+    {
+      "id": "liberty",
+      "name": "自由女神像",
+      "english": "Statue of Liberty",
+      "coordinates": [
+        40.689,
+        -74.045
+      ],
+      "note": ""
+    },
+    {
+      "id": "bryant",
+      "name": "布莱恩特公园",
+      "english": "Bryant Park",
+      "coordinates": [
+        40.754,
+        -73.984
+      ],
+      "note": ""
+    },
+    {
+      "id": "times",
+      "name": "时代广场",
+      "english": "Times Square",
+      "coordinates": [
+        40.758,
+        -73.986
+      ],
+      "note": ""
+    },
+    {
+      "id": "brooklyn",
+      "name": "布鲁克林大桥公园",
+      "english": "Brooklyn Bridge Park",
+      "coordinates": [
+        40.704,
+        -73.993
+      ],
+      "note": ""
+    },
+    {
+      "id": "financial",
+      "name": "金融区与华尔街",
+      "english": "Financial District Wall Street",
+      "coordinates": [
+        40.707,
+        -74.01
+      ],
+      "note": ""
+    },
+    {
+      "id": "met",
+      "name": "大都会艺术博物馆",
+      "english": "Metropolitan Museum of Art",
+      "coordinates": [
+        40.779,
+        -73.963
+      ],
+      "note": ""
+    },
+    {
+      "id": "hudson",
+      "name": "哈德逊广场",
+      "english": "Hudson Yards",
+      "coordinates": [
+        40.754,
+        -74.002
+      ],
+      "note": ""
+    },
+    {
+      "id": "grand-central",
+      "name": "中央车站",
+      "english": "Grand Central Terminal",
+      "coordinates": [
+        40.753,
+        -73.977
+      ],
+      "note": ""
+    },
+    {
+      "id": "moma",
+      "name": "现代艺术博物馆",
+      "english": "Museum of Modern Art",
+      "coordinates": [
+        40.761,
+        -73.978
+      ],
+      "note": ""
+    },
+    {
+      "id": "rockefeller",
+      "name": "洛克菲勒中心",
+      "english": "Rockefeller Center",
+      "coordinates": [
+        40.759,
+        -73.979
+      ],
+      "note": ""
+    },
+    {
+      "id": "central-park",
+      "name": "中央公园",
+      "english": "Central Park",
+      "coordinates": [
+        40.779,
+        -73.97
+      ],
+      "note": ""
+    },
+    {
+      "id": "jfk",
+      "name": "纽约肯尼迪机场",
+      "english": "John F Kennedy International Airport",
+      "coordinates": [
+        40.641,
+        -73.778
+      ],
+      "note": ""
+    },
+    {
+      "id": "union",
+      "name": "洛杉矶联合车站",
+      "english": "Los Angeles Union Station",
+      "coordinates": [
+        34.056,
+        -118.237
+      ],
+      "note": ""
+    },
+    {
+      "id": "airport-muc",
+      "name": "慕尼黑机场",
+      "english": "Munich Airport · MUC",
+      "coordinates": [
+        48.3538,
+        11.7861
+      ],
+      "note": ""
+    },
+    {
+      "id": "dca-metro",
+      "name": "DCA Metro 站",
+      "coordinates": [
+        38.85350507894128,
+        -77.04404770703668
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "lenfant",
+      "name": "L’Enfant Plaza 站",
+      "coordinates": [
+        38.884841112070326,
+        -77.02190820763333
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "capitol-south",
+      "name": "Capitol South 站",
+      "coordinates": [
+        38.88507320695643,
+        -77.00521546419048
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "smithsonian",
+      "name": "Smithsonian 站",
+      "coordinates": [
+        38.88850549942178,
+        -77.02863057938214
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "foggy-bottom",
+      "name": "Foggy Bottom–GWU（银线途经站）",
+      "coordinates": [
+        38.90070000074502,
+        -77.05010428073457
+      ],
+      "english": "",
+      "note": "地图从这里开始显示银线，实际进站地点未记下。"
+    },
+    {
+      "id": "iad-metro",
+      "name": "Dulles Airport Metro 站",
+      "coordinates": [
+        38.955790212214865,
+        -77.44814997232227
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "ewr-rail",
+      "name": "Newark Airport 铁路站",
+      "coordinates": [
+        40.7049,
+        -74.1907
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "newark-penn",
+      "name": "Newark Penn Station",
+      "coordinates": [
+        40.7347,
+        -74.164
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "ny-penn",
+      "name": "New York Penn Station",
+      "coordinates": [
+        40.7506,
+        -73.9935
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "south-ferry",
+      "name": "South Ferry 地铁站",
+      "coordinates": [
+        40.7021,
+        -74.013
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "times-subway",
+      "name": "Times Sq–42 St 地铁站",
+      "coordinates": [
+        40.7553,
+        -73.9875
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "wall-street-subway",
+      "name": "Wall St 地铁站（Lexington）",
+      "coordinates": [
+        40.7076,
+        -74.0119
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "86-lex",
+      "name": "86 St 地铁站（Lexington）",
+      "coordinates": [
+        40.7795,
+        -73.9556
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "hudson-7",
+      "name": "34 St–Hudson Yards 地铁站",
+      "coordinates": [
+        40.7559,
+        -74.0019
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "grand-central-subway",
+      "name": "Grand Central–42 St 地铁站",
+      "coordinates": [
+        40.7518,
+        -73.9768
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "fifth-53",
+      "name": "5 Av/53 St 地铁站",
+      "coordinates": [
+        40.7602,
+        -73.9752
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "sutphin",
+      "name": "Sutphin Blvd–Archer Av–JFK Airport 地铁站",
+      "coordinates": [
+        40.7005,
+        -73.8079
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "jamaica-airtrain",
+      "name": "Jamaica AirTrain 换乘站",
+      "coordinates": [
+        40.6999,
+        -73.8082
+      ],
+      "english": "",
+      "note": ""
+    },
+    {
+      "id": "ewr-p3",
+      "name": "纽瓦克机场 P3 接驳站",
+      "english": "Newark Airport AirTrain P3",
+      "coordinates": [
+        40.68965,
+        -74.18738
+      ],
+      "note": ""
+    },
+    {
+      "id": "dumbo-fulton-ferry",
+      "name": "DUMBO / Fulton Ferry 码头",
+      "english": "DUMBO / Fulton Ferry",
+      "coordinates": [
+        40.70334,
+        -73.99552
+      ],
+      "note": ""
+    },
+    {
+      "id": "wall-street-pier-11",
+      "name": "华尔街 11 号码头",
+      "english": "Wall Street / Pier 11",
+      "coordinates": [
+        40.70396,
+        -74.0063
+      ],
+      "note": ""
+    },
+    {
+      "id": "roosevelt-jackson-heights",
+      "name": "Jackson Heights–Roosevelt Av 站",
+      "english": "Jackson Heights–Roosevelt Avenue",
+      "coordinates": [
+        40.74675,
+        -73.89139
+      ],
+      "note": ""
+    },
+    {
+      "id": "dc-union",
+      "name": "华盛顿联合车站",
+      "english": "",
+      "coordinates": [
+        38.897495131401975,
+        -77.00746652910476
+      ],
+      "note": "Metro"
+    },
+    {
+      "id": "dc-metro-center",
+      "name": "Metro Center 站",
+      "english": "",
+      "coordinates": [
+        38.898324807220945,
+        -77.02808631620262
+      ],
+      "note": "Metro"
+    },
+    {
+      "id": "founding-farmers",
+      "name": "Founding Farmers DC",
+      "english": "",
+      "coordinates": [
+        38.90057,
+        -77.04458
+      ],
+      "note": "晚餐"
+    },
+    {
+      "id": "white-house",
+      "name": "白宫",
+      "english": "",
+      "coordinates": [
+        38.8977,
+        -77.03655
+      ],
+      "note": "从周边街道经过"
+    },
+    {
+      "id": "tha-phraya",
+      "name": "Tha Phraya",
+      "english": "",
+      "coordinates": [
+        40.77451,
+        -73.9544
+      ],
+      "note": "晚餐"
+    },
+    {
+      "id": "ny-lexington-63",
+      "name": "Lexington Av / 63 St 站",
+      "english": "",
+      "coordinates": [
+        40.76419,
+        -73.96648
+      ],
+      "note": ""
+    },
+    {
+      "id": "seventh-53",
+      "name": "7 Av / 53 St 地铁站",
+      "english": "",
+      "coordinates": [
+        40.76298,
+        -73.98164
+      ],
+      "note": ""
+    },
+    {
+      "id": "ny-77-lex",
+      "name": "77 St 站（Lexington Avenue）",
+      "english": "",
+      "coordinates": [
+        40.77362,
+        -73.95987
+      ],
+      "note": ""
+    },
+    {
+      "id": "ny-lexington-59",
+      "name": "Lexington Av / 59 St 站",
+      "english": "",
+      "coordinates": [
+        40.7627,
+        -73.96729
+      ],
+      "note": ""
+    },
+    {
+      "id": "ny-fifth-avenue-59",
+      "name": "第五大道与中央公园南端",
+      "english": "",
+      "coordinates": [
+        40.76384,
+        -73.97358
+      ],
+      "note": ""
+    },
+    {
+      "id": "riverside-station",
+      "name": "Riverside–Downtown 站",
+      "english": "Riverside–Downtown 站",
+      "coordinates": [
+        33.975552,
+        -117.369888
+      ],
+      "note": ""
+    },
+    {
+      "id": "ny-broadway-54",
+      "name": "百老汇与西 54 街",
+      "english": "Broadway & W 54 St",
+      "coordinates": [
+        40.764,
+        -73.983
+      ],
+      "note": "街边能看到埃德·沙利文剧院的招牌。"
+    },
+    {
+      "id": "ny-broadway-dinner",
+      "name": "百老汇中城一带",
+      "english": "Midtown Manhattan",
+      "coordinates": [
+        40.765,
+        -73.983
+      ],
+      "note": "晚餐所在街区。"
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-12-12",
+      "title": "洛杉矶 · 华盛顿",
+      "summary": "从 Riverside–Downtown 乘 Metrolink，经 Ontario–East 到洛杉矶联合车站，换乘 FlyAway 到 LAX，飞往华盛顿。夜间抵达里根国家机场，乘黄线到 L’Enfant Plaza。",
+      "stops": [
+        "riverside-station",
+        "union",
+        "lax",
+        "dca",
+        "dca-metro",
+        "lenfant"
+      ],
+      "transport": "Metrolink、FlyAway、航班、WMATA Metro"
+    },
+    {
+      "date": "2025-12-13",
+      "title": "国会山 · 国家广场",
+      "summary": "参观国会图书馆与国会大厦，步行去华盛顿联合车站，经 Metro Center 换地铁到 Smithsonian。走过国家广场和林肯纪念堂后，在 Founding Farmers DC 吃晚饭，随后又到白宫外。晚间搭 Silver Line 前往杜勒斯机场，飞抵纽瓦克后乘 AirTrain 再转接驳。",
+      "stops": [
+        "congress-library",
+        "capitol",
+        "dc-union",
+        "dc-metro-center",
+        "smithsonian",
+        "wash-monument",
+        "national-mall",
+        "lincoln",
+        "founding-farmers",
+        "white-house",
+        "foggy-bottom",
+        "iad-metro",
+        "iad",
+        "ewr",
+        "ewr-p3"
+      ],
+      "transport": "WMATA Metro、Silver Line、航班、AirTrain、接驳班车"
+    },
+    {
+      "date": "2025-12-14",
+      "title": "自由女神像 · 纽约夜色",
+      "summary": "从纽瓦克搭火车到纽约 Penn Station。接下来分两程乘地铁到 South Ferry，再从炮台公园乘轮渡往返自由女神像。傍晚走过布莱恩特公园与时代广场。",
+      "stops": [
+        "ewr",
+        "ewr-rail",
+        "ny-penn",
+        "south-ferry",
+        "battery",
+        "liberty",
+        "battery",
+        "bryant",
+        "times"
+      ],
+      "transport": "AirTrain Newark、NJ TRANSIT、地铁、轮渡"
+    },
+    {
+      "date": "2025-12-15",
+      "title": "布鲁克林 · 金融区 · 大都会",
+      "summary": "从 DUMBO 搭东河渡轮到华尔街 11 号码头，走过金融区后坐地铁 4 线去大都会艺术博物馆。晚饭在上东区 Tha Phraya。饭后经 77 St 和 Lexington Av / 59 St，到第五大道与中央公园南端，随后在百老汇与西 54 街拍下剧院招牌。",
+      "stops": [
+        "brooklyn",
+        "dumbo-fulton-ferry",
+        "wall-street-pier-11",
+        "financial",
+        "wall-street-subway",
+        "86-lex",
+        "met",
+        "tha-phraya",
+        "ny-77-lex",
+        "ny-lexington-59",
+        "ny-fifth-avenue-59",
+        "ny-broadway-54"
+      ],
+      "transport": "NYC Ferry、纽约地铁"
+    },
+    {
+      "date": "2025-12-16",
+      "title": "中央车站 · 现代艺术 · 城市日落",
+      "summary": "从哈德逊广场乘 7 线到中央车站。随后搭 6 线一站，再步行去现代艺术博物馆，傍晚在洛克菲勒中心俯瞰曼哈顿。晚饭后回到洛克菲勒中心看圣诞灯饰，随后又去了时代广场。",
+      "stops": [
+        "hudson",
+        "hudson-7",
+        "grand-central-subway",
+        "grand-central",
+        "moma",
+        "rockefeller",
+        "ny-broadway-dinner",
+        "rockefeller",
+        "times"
+      ],
+      "transport": "纽约地铁 7 线、6 线＋步行"
+    },
+    {
+      "date": "2025-12-17",
+      "title": "中央公园 · 下一段旅程",
+      "summary": "走过雪中的中央公园，步行到 7 Av / 53 St 站搭 E 线，到 Sutphin Blvd–Archer Av 再换 AirTrain 去肯尼迪机场，飞往慕尼黑。",
+      "stops": [
+        "central-park",
+        "seventh-53",
+        "roosevelt-jackson-heights",
+        "sutphin",
+        "jamaica-airtrain",
+        "jfk",
+        "airport-muc"
+      ],
+      "transport": "纽约地铁、Jamaica 换乘 AirTrain、航班"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "慕尼黑机场",
+      "summary": "搭乘 LH411，纽约肯尼迪机场 → 慕尼黑机场。",
+      "stops": [
+        "airport-muc"
+      ],
+      "transport": "航班"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metrolink · Riverside Line",
+      "url": "https://metrolinktrains.com/schedules/?lineName=Riverside+Line&type=line"
+    },
+    {
+      "title": "纽约市地标保护委员会 · Ed Sullivan Theater",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1381.pdf"
+    }
+  ],
+  "offlineRegion": "offline-east-usa",
+  "coverPhoto": "20251212-washington-new-york-0623",
+  "overviewCoordinates": [
+    40.713,
+    -74.006
+  ],
+  "dateLabel": "2025.12.12 — 12.18",
+  "mapFocus": [
+    [
+      38.874,
+      -77.07
+    ],
+    [
+      40.794000000000004,
+      -73.943
+    ]
+  ],
+  "mapTransportLabel": "行程接续",
+  "essays": [
+    {
+      "id": "essay-03",
+      "title": "WASHINGTON & NEW YORK",
+      "file": "essay.md"
+    }
+  ]
+}

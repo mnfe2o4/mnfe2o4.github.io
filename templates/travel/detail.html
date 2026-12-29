@@ -1,0 +1,89 @@
+{% extends "travel/base.html" %}
+{% block content %}
+<main id="main-content" class="travel-main trip-main">
+  <div class="trip-breadcrumb"><a href="index.html">旅行手记</a><span aria-hidden="true"> / </span><span>{{ t.title }}</span></div>
+  <section class="trip-hero">
+    {{ image(cover, large=True, eager=True, extra='100vw') }}
+    <div class="trip-hero-shade"></div>
+    <div class="trip-hero-copy">
+      <p class="small-eyebrow">{{ t.english }}</p><h1>{{ t.title }}</h1><p>{{ t.quote }}</p>
+      <div class="trip-hero-meta"><span>{{ t.dateLabel }}</span><span>{{ t.transportLabel }}</span></div>
+    </div>
+    <span class="trip-hero-caption">{{ cover.caption }}</span>
+  </section>
+  <nav class="trip-anchor-nav" aria-label="旅行内容导航">
+    {% if t.transfers %}<a href="#transit">往返交通</a>{% endif %}
+    <a href="#route">地图行程</a><a href="#days">每日记录</a>
+    <a href="#gallery">精选照片 <span>{{ t.photos | length }}</span></a>
+    {% if essays %}<a href="#essay">旅行随记</a>{% endif %}
+  </nav>
+  <div class="trip-introduction">
+    <p>{{ t.intro }}</p>
+    {% if t.get('dateNote') %}<p class="date-note">{{ t.dateNote }}</p>{% endif %}
+  </div>
+  {% include "travel/route.html" %}
+  <section id="days" class="days-section">
+    <details class="days-fold">
+      <summary>每日记录 <span>{{ t.days | length }} 天</span></summary>
+      <div class="day-timeline">
+        {% for day in t.days %}
+        <article class="day-entry" id="day-{{ day.date }}">
+          <div class="day-date"><span>DAY {{ '%02d'|format(loop.index) }}</span><time datetime="{{ day.date }}">{{ day.date[5:].replace('-','.') }}</time></div>
+          <div class="day-entry-body">
+            <div class="day-entry-heading"><h3>{{ day.title }}</h3><span class="transport-tag">{{ day.transport }}</span></div>
+            <p>{{ day.summary }}</p>
+            {% if day.stops %}
+            <div class="stop-chips">
+              {% for sid in day.stops %}
+              {% if not loop.first %}<span aria-hidden="true">→</span>{% endif %}
+              <button type="button" data-stop="{{ sid }}" data-stop-day="{{ day.date }}">{{ places[sid].name }}</button>
+              {% endfor %}
+            </div>
+            {% endif %}
+            {% set shots = by_day[day.date] %}
+            {% if shots %}
+            <div class="day-preview">
+              {% for p in shots[:3] %}<button type="button" data-photo="{{ p.id }}" aria-label="查看照片：{{ p.caption }}">{{ image(p, extra='(max-width: 720px) 30vw, 300px') }}</button>{% endfor %}
+            </div>
+            <button type="button" class="text-button" data-show-gallery="{{ day.date }}">看这一天的 {{ shots | length }} 张照片 <span aria-hidden="true">↗</span></button>
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </details>
+  </section>
+  <section id="gallery" class="gallery-section">
+    <div class="section-title-row">
+      <div><p class="small-eyebrow">MOMENTS TO KEEP</p><h2>值得留下的画面</h2></div>
+      <div class="gallery-meta"><span id="gallery-count" aria-live="polite">{{ t.photos | length }} 张照片</span><button type="button" class="text-button" id="gallery-reset" hidden>显示全部</button></div>
+    </div>
+    <div class="gallery-active-filter" id="gallery-filter" aria-live="polite"></div>
+    <div class="photo-grid">
+      {% for p in t.photos %}
+      <figure class="gallery-item" data-photo-date="{{ p.date }}" data-photo-stop="{{ p.stop }}">
+        <button type="button" class="gallery-open" data-photo="{{ p.id }}" aria-label="查看大图：{{ p.caption }}">
+          {{ image(p, extra='(max-width: 720px) calc((100vw - 44px)/2), (max-width: 899px) 30vw, ' + ('760px' if loop.index0 % 9 == 0 else '370px')) }}
+          <span class="photo-expand" aria-hidden="true">↗</span>
+        </button>
+        <figcaption><span>{{ p.caption }}</span><small>{{ p.date[5:].replace('-','.') }}{% if p.time %} · {{ p.time }}{% endif %} <span>{{ p.get('locationLabel', places[p.stop].name) }}</span></small></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="gallery-empty" hidden>暂无照片。</p>
+  </section>
+  {% if essays %}
+  <section id="essay" class="essay-section">
+    <div class="essay-heading"><p class="small-eyebrow">NOTES FROM THE ROAD</p><h2>旅行随记</h2><p>{{ t.english }}</p></div>
+    <div class="essay-prose">
+      {% for name, paragraphs in essays %}
+      {% if essays | length > 1 %}<h3>{{ name }}</h3>{% endif %}
+      {% for para in paragraphs %}<p>{% for line in para %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+      {% endfor %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  <section class="next-journey"><p class="small-eyebrow">ANOTHER JOURNEY</p><a href="{{ following.id }}.html">下一段旅程：{{ following.title }} <span aria-hidden="true">↗</span></a></section>
+</main>
+{% endblock %}

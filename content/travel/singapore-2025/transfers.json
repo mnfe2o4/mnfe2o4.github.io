@@ -1,0 +1,69 @@
+[
+  {
+    "flight": "2025-02-08-ho1601",
+    "from": "airport-pvg",
+    "to": "changi-t4"
+  },
+  {
+    "id": "sg-airport-in",
+    "date": "2025-02-08",
+    "from": "changi-mrt",
+    "to": "chinatown",
+    "mode": "train",
+    "service": "CG 支线 → 东西线 → 东北线",
+    "note": "换乘方案按公共线路示意。"
+  },
+  {
+    "id": "sg-mandai-m2-in",
+    "date": "2025-02-10",
+    "mode": "bus",
+    "service": "M2 动物园接驳",
+    "note": "",
+    "inferred": false,
+    "from": "khatib-mrt",
+    "to": "zoo"
+  },
+  {
+    "id": "sg-sentosa-walk",
+    "date": "2025-02-11",
+    "from": "harbourfront",
+    "to": "sea",
+    "mode": "walk",
+    "service": "Sentosa Boardwalk",
+    "note": ""
+  },
+  {
+    "id": "sg-sentosa-express",
+    "date": "2025-02-11",
+    "from": "beach-station",
+    "to": "vivo-station",
+    "mode": "train",
+    "service": "Sentosa Express",
+    "note": ""
+  },
+  {
+    "id": "sg-airport-out",
+    "date": "2025-02-12",
+    "from": "bugis-mrt",
+    "to": "changi-mrt",
+    "mode": "train",
+    "service": "东西线 → 樟宜机场支线（走向示意）",
+    "note": "市区出发站仅表示接续区域。",
+    "inferred": true
+  },
+  {
+    "id": "sg-t2-t4-shuttle",
+    "date": "2025-02-12",
+    "mode": "bus",
+    "service": "T2 → T4 免费接驳",
+    "note": "",
+    "inferred": false,
+    "from": "changi-mrt",
+    "to": "changi-t4"
+  },
+  {
+    "flight": "2025-02-12-ho1602",
+    "from": "changi-t4",
+    "to": "airport-pvg"
+  }
+]

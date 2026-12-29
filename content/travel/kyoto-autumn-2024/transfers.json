@@ -1,0 +1,157 @@
+[
+  {
+    "flight": "2024-11-29-nh976",
+    "from": "airport-pvg",
+    "to": "kix"
+  },
+  {
+    "id": "haruka-4-kyoto",
+    "date": "2024-11-30",
+    "from": "kix",
+    "to": "kyoto-station",
+    "mode": "train",
+    "service": "Haruka 4 号 · 关西机场 → 京都",
+    "note": ""
+  },
+  {
+    "id": "jr-sagano-line",
+    "date": "2024-11-30",
+    "from": "kyoto-station",
+    "to": "jr-saga-arashiyama",
+    "mode": "train",
+    "service": "JR 嵯峨野线 · 京都 → 嵯峨岚山",
+    "note": ""
+  },
+  {
+    "id": "sagano-romantic",
+    "date": "2024-11-30",
+    "from": "torokko-saga",
+    "to": "torokko-kameoka",
+    "mode": "train",
+    "service": "嵯峨野小火车",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "hozugawa-cruise",
+    "date": "2024-11-30",
+    "from": "hozu-boarding",
+    "to": "hozu-landing",
+    "mode": "boat",
+    "service": "保津川游船",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "hankyu-arashiyama-kawaramachi",
+    "date": "2024-11-30",
+    "from": "hankyu-arashiyama",
+    "to": "hankyu-kawaramachi",
+    "mode": "train",
+    "service": "阪急岚山线 → 京都线（桂换乘）",
+    "note": ""
+  },
+  {
+    "id": "eizan-maple-out",
+    "date": "2024-11-30",
+    "from": "demachiyanagi",
+    "to": "ninose",
+    "mode": "train",
+    "service": "叡山电车鞍马线",
+    "note": ""
+  },
+  {
+    "id": "eizan-maple-return",
+    "date": "2024-11-30",
+    "mode": "train",
+    "service": "叡山电车鞍马线",
+    "note": "",
+    "inferred": false,
+    "from": "ninose",
+    "to": "demachiyanagi"
+  },
+  {
+    "id": "jr-kyoto-osaka-night",
+    "date": "2024-11-30",
+    "from": "kyoto-station",
+    "to": "jr-osaka",
+    "mode": "train",
+    "service": "JR 京都线（走向示意）",
+    "note": "",
+    "inferred": true
+  },
+  {
+    "id": "eizan-yase",
+    "date": "2024-12-01",
+    "from": "demachiyanagi",
+    "to": "yase-station",
+    "mode": "train",
+    "service": "叡山电车 · 八濑方向",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "eizan-cable-full",
+    "date": "2024-12-01",
+    "from": "cable-yase",
+    "to": "cable-hiei",
+    "mode": "cablecar",
+    "service": "叡山缆车 · 全程",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "eizan-rope-full",
+    "date": "2024-12-01",
+    "from": "rope-hiei",
+    "to": "hiei-summit",
+    "mode": "cablecar",
+    "service": "叡山索道 · 全程",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "hiei-downhill-bus",
+    "date": "2024-12-01",
+    "from": "hiei-bus",
+    "to": "kyoto-city-bus",
+    "mode": "bus",
+    "service": "比叡山 Drive Bus · 三条京阪前下车",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "jr-kyoto-evening",
+    "date": "2024-12-01",
+    "from": "kyoto-station",
+    "to": "jr-osaka",
+    "mode": "train",
+    "service": "JR 京都线 · 新快速",
+    "note": "",
+    "scheduledDepartureTime": "20:29"
+  },
+  {
+    "id": "kanku-rinku",
+    "date": "2024-12-01",
+    "from": "jr-osaka",
+    "to": "rinku-town",
+    "mode": "train",
+    "service": "关空快速",
+    "note": "",
+    "scheduledDepartureTime": "21:08"
+  },
+  {
+    "id": "kanku-last",
+    "date": "2024-12-02",
+    "from": "rinku-town",
+    "to": "kix",
+    "mode": "train",
+    "service": "关空快速",
+    "note": ""
+  },
+  {
+    "flight": "2024-12-02-nh973",
+    "from": "kix",
+    "to": "airport-pvg"
+  }
+]

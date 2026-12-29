@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ description }}">
+  <meta name="theme-color" content="#0e3a5d">
+  <title>{{ title }}｜{{ site.brand }}</title>
+  <link rel="stylesheet" href="{{ prefix }}style.css">
+  {% if page == 'article' %}<link rel="stylesheet" href="{{ prefix }}assets/css/articles.css">{% endif %}
+  {% if math %}
+  <script src="{{ prefix }}article-math.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  {% endif %}
+  {% if page == 'home' %}
+  <script defer src="assets/js/search-index.js"></script>
+  <script defer src="assets/js/search.js"></script>
+  <script defer src="assets/js/experiment.js"></script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳转到主要内容</a>
+  <header class="site-header{% if page != 'home' %} site-header--compact{% endif %}">
+    <div class="top-bar">
+      <a class="site-name" href="{{ prefix }}index.html">{{ site.brand }}</a>
+      <nav class="nav-links" aria-label="主导航">
+        {% for key, label, url in site.nav %}
+        {% if (key != 'home' or page != 'home') and (key != 'current' or page == 'home') %}
+        <a href="{{ url[10:] if page == 'home' and url.startswith('index.html#') else prefix + url }}"{% if key == page %} aria-current="page"{% endif %}>{{ label }}</a>
+        {% endif %}
+        {% endfor %}
+      </nav>
+    </div>
+    <div class="hero{% if page != 'home' %} hero--compact{% endif %}">
+      <p class="eyebrow">{{ eyebrow }}</p>
+      <h1>{{ title }}</h1>
+      <p class="hero-text">{{ intro }}</p>
+    </div>
+  </header>
+  <main id="main-content">
+    {% block content %}{{ body | safe }}{% endblock %}
+  </main>
+  <footer class="site-footer"><p>© {{ site.year }} {{ site.brand }} 的作品集</p></footer>
+</body>
+</html>

@@ -1,0 +1,614 @@
+[
+  {
+    "id": "los-angeles-p-e4f90993e02c",
+    "key": "20250911-los-angeles-0006",
+    "stop": "pvg",
+    "caption": "出发前的一碗天妇罗乌冬面",
+    "date": "2025-09-11",
+    "time": "11:42",
+    "small": "images/los-angeles/p-e4f90993e02c-small.webp",
+    "large": "images/los-angeles/p-e4f90993e02c-large.webp",
+    "mapCoordinates": [
+      31.152,
+      121.807
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-7a416b60c23c",
+    "key": "20250911-los-angeles-0012",
+    "stop": "pvg",
+    "caption": "浦东机场停机坪上的飞机",
+    "date": "2025-09-11",
+    "time": "12:50",
+    "small": "images/los-angeles/p-7a416b60c23c-small.webp",
+    "large": "images/los-angeles/p-7a416b60c23c-large.webp",
+    "mapCoordinates": [
+      31.145,
+      121.805
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-7859718a8566",
+    "key": "20250911-los-angeles-0023",
+    "stop": "lax",
+    "caption": "抵达洛杉矶机场",
+    "date": "2025-09-11",
+    "time": "15:47",
+    "small": "images/los-angeles/p-7859718a8566-small.webp",
+    "large": "images/los-angeles/p-7859718a8566-large.webp",
+    "mapCoordinates": [
+      33.943,
+      -118.408
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-4d8dc635214f",
+    "key": "20250911-los-angeles-0028",
+    "stop": "icn",
+    "caption": "在仁川机场中转",
+    "date": "2025-09-11",
+    "time": "16:23",
+    "small": "images/los-angeles/p-4d8dc635214f-small.webp",
+    "large": "images/los-angeles/p-4d8dc635214f-large.webp",
+    "mapCoordinates": [
+      37.45,
+      126.442
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "los-angeles-p-4f1d43d0b159",
+    "key": "20250911-los-angeles-0039",
+    "stop": "la-road",
+    "caption": "洛杉矶路上的棕榈树",
+    "date": "2025-09-11",
+    "time": "17:09",
+    "small": "images/los-angeles/p-4f1d43d0b159-small.webp",
+    "large": "images/los-angeles/p-4f1d43d0b159-large.webp",
+    "mapCoordinates": [
+      33.927,
+      -118.303
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-61136fdce5bb",
+    "key": "20250911-los-angeles-0060",
+    "stop": "icn",
+    "caption": "夜色中的仁川机场与客机",
+    "date": "2025-09-11",
+    "time": "19:43",
+    "small": "images/los-angeles/p-61136fdce5bb-small.webp",
+    "large": "images/los-angeles/p-61136fdce5bb-large.webp",
+    "mapCoordinates": [
+      37.451,
+      126.454
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-8d3b7c8ccd73",
+    "key": "extra-la-20250927-014",
+    "stop": "hollywood-vine",
+    "caption": "好莱坞与藤街站的标识",
+    "date": "2025-09-27",
+    "time": "11:25",
+    "small": "images/los-angeles/p-8d3b7c8ccd73-small.webp",
+    "large": "images/los-angeles/p-8d3b7c8ccd73-large.webp",
+    "mapCoordinates": [
+      34.101,
+      -118.325
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-c4c5cb452145",
+    "key": "extra-la-20250927-029",
+    "stop": "hollywood",
+    "caption": "星光大道上的成龙之星",
+    "date": "2025-09-27",
+    "time": "12:31",
+    "small": "images/los-angeles/p-c4c5cb452145-small.webp",
+    "large": "images/los-angeles/p-c4c5cb452145-large.webp",
+    "mapCoordinates": [
+      34.102,
+      -118.339
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-8bd49b5372e4",
+    "key": "extra-la-20250927-061",
+    "stop": "chinese-theatre",
+    "caption": "中国剧院的正立面",
+    "date": "2025-09-27",
+    "time": "13:13",
+    "small": "images/los-angeles/p-8bd49b5372e4-small.webp",
+    "large": "images/los-angeles/p-8bd49b5372e4-large.webp",
+    "mapCoordinates": [
+      34.102,
+      -118.341
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-8c3ad252e907",
+    "key": "extra-la-20250927-064",
+    "stop": "rodeo",
+    "caption": "罗迪欧大道的街角",
+    "date": "2025-09-27",
+    "time": "14:11",
+    "small": "images/los-angeles/p-8c3ad252e907-small.webp",
+    "large": "images/los-angeles/p-8c3ad252e907-large.webp",
+    "mapCoordinates": [
+      34.068,
+      -118.402
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-f295f25963f9",
+    "key": "extra-la-20250927-076",
+    "stop": "beverly",
+    "caption": "比弗利山市政厅",
+    "date": "2025-09-27",
+    "time": "15:02",
+    "small": "images/los-angeles/p-f295f25963f9-small.webp",
+    "large": "images/los-angeles/p-f295f25963f9-large.webp",
+    "mapCoordinates": [
+      34.073,
+      -118.402
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "los-angeles-p-2245e7904dc2",
+    "key": "extra-la-20250927-086",
+    "stop": "getty",
+    "caption": "盖蒂中心山间的轨道",
+    "date": "2025-09-27",
+    "time": "16:31",
+    "small": "images/los-angeles/p-2245e7904dc2-small.webp",
+    "large": "images/los-angeles/p-2245e7904dc2-large.webp",
+    "mapCoordinates": [
+      34.077,
+      -118.473
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "los-angeles-p-101f6350f53e",
+    "key": "extra-la-20250927-089",
+    "stop": "getty",
+    "caption": "从盖蒂中心远眺洛杉矶",
+    "date": "2025-09-27",
+    "time": "16:51",
+    "small": "images/los-angeles/p-101f6350f53e-small.webp",
+    "large": "images/los-angeles/p-101f6350f53e-large.webp",
+    "mapCoordinates": [
+      34.076,
+      -118.474
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-468f83f1ea92",
+    "key": "extra-la-20250927-092",
+    "stop": "getty",
+    "caption": "盖蒂中心展厅中的画作",
+    "date": "2025-09-27",
+    "time": "17:00",
+    "small": "images/los-angeles/p-468f83f1ea92-small.webp",
+    "large": "images/los-angeles/p-468f83f1ea92-large.webp",
+    "mapCoordinates": [
+      34.077,
+      -118.474
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-7c3f9269e801",
+    "key": "extra-la-20250927-102",
+    "stop": "santa-monica",
+    "caption": "圣莫妮卡海边的晚霞",
+    "date": "2025-09-27",
+    "time": "18:52",
+    "small": "images/los-angeles/p-7c3f9269e801-small.webp",
+    "large": "images/los-angeles/p-7c3f9269e801-large.webp",
+    "mapCoordinates": [
+      34.012,
+      -118.495
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-4e3e4e71b919",
+    "key": "extra-la-20250928-001",
+    "stop": "glendale",
+    "caption": "格伦代尔的购物街区",
+    "date": "2025-09-28",
+    "time": "10:56",
+    "small": "images/los-angeles/p-4e3e4e71b919-small.webp",
+    "large": "images/los-angeles/p-4e3e4e71b919-large.webp",
+    "mapCoordinates": [
+      34.148,
+      -118.255
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-606d7d74ec04",
+    "key": "extra-la-20250928-010",
+    "stop": "glendale",
+    "caption": "午餐的一笼小笼包",
+    "date": "2025-09-28",
+    "time": "12:02",
+    "small": "images/los-angeles/p-606d7d74ec04-small.webp",
+    "large": "images/los-angeles/p-606d7d74ec04-large.webp",
+    "mapCoordinates": [
+      34.144,
+      -118.257
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-5b4935f49451",
+    "key": "extra-la-20250928-014",
+    "stop": "glendale",
+    "caption": "Americana at Brand 的街角",
+    "date": "2025-09-28",
+    "time": "13:43",
+    "small": "images/los-angeles/p-5b4935f49451-small.webp",
+    "large": "images/los-angeles/p-5b4935f49451-large.webp",
+    "mapCoordinates": [
+      34.144,
+      -118.258
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "los-angeles-p-1d9db74d59e7",
+    "key": "extra-la-20250928-016",
+    "stop": "glendale-station",
+    "caption": "格伦代尔站的站牌",
+    "date": "2025-09-28",
+    "time": "13:55",
+    "small": "images/los-angeles/p-1d9db74d59e7-small.webp",
+    "large": "images/los-angeles/p-1d9db74d59e7-large.webp",
+    "mapCoordinates": [
+      34.126,
+      -118.26
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "los-angeles-p-a83368f0a7e1",
+    "key": "extra-la-20250928-018",
+    "stop": "union",
+    "caption": "联合车站的庭院与棕榈树",
+    "date": "2025-09-28",
+    "time": "14:26",
+    "small": "images/los-angeles/p-a83368f0a7e1-small.webp",
+    "large": "images/los-angeles/p-a83368f0a7e1-large.webp",
+    "mapCoordinates": [
+      34.056,
+      -118.237
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-807e8a58deff",
+    "key": "extra-la-20251011-004",
+    "stop": "santa-monica",
+    "caption": "圣莫妮卡午餐的海鲜意面",
+    "date": "2025-10-11",
+    "time": "12:45",
+    "small": "images/los-angeles/p-807e8a58deff-small.webp",
+    "large": "images/los-angeles/p-807e8a58deff-large.webp",
+    "mapCoordinates": [
+      34.019,
+      -118.492
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-2b8a3eedcd43",
+    "key": "extra-la-20251011-011",
+    "stop": "santa-monica",
+    "caption": "晴天下的圣莫妮卡海岸",
+    "date": "2025-10-11",
+    "time": "13:37",
+    "small": "images/los-angeles/p-2b8a3eedcd43-small.webp",
+    "large": "images/los-angeles/p-2b8a3eedcd43-large.webp",
+    "mapCoordinates": [
+      34.013,
+      -118.496
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-ed925154a3e1",
+    "key": "extra-la-20251011-012",
+    "stop": "santa-monica",
+    "caption": "码头上的 Route 66 标志",
+    "date": "2025-10-11",
+    "time": "13:44",
+    "small": "images/los-angeles/p-ed925154a3e1-small.webp",
+    "large": "images/los-angeles/p-ed925154a3e1-large.webp",
+    "mapCoordinates": [
+      34.009,
+      -118.497
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-cc80fb4a03c5",
+    "key": "extra-la-20251011-019",
+    "stop": "venice",
+    "caption": "威尼斯海滩边的棕榈树",
+    "date": "2025-10-11",
+    "time": "14:20",
+    "small": "images/los-angeles/p-cc80fb4a03c5-small.webp",
+    "large": "images/los-angeles/p-cc80fb4a03c5-large.webp",
+    "mapCoordinates": [
+      33.997,
+      -118.483
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-bea084f3ea6a",
+    "key": "extra-la-20251011-025",
+    "stop": "venice",
+    "caption": "威尼斯海滩街区的壁画",
+    "date": "2025-10-11",
+    "time": "14:29",
+    "small": "images/los-angeles/p-bea084f3ea6a-small.webp",
+    "large": "images/los-angeles/p-bea084f3ea6a-large.webp",
+    "mapCoordinates": [
+      33.994,
+      -118.48
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-3efb48685fa5",
+    "key": "extra-la-20251011-044",
+    "stop": "dolby",
+    "caption": "杜比剧院里的 Elden Ring Symphonic Adventure",
+    "date": "2025-10-11",
+    "time": "18:48",
+    "small": "images/los-angeles/p-3efb48685fa5-small.webp",
+    "large": "images/los-angeles/p-3efb48685fa5-large.webp",
+    "mapCoordinates": [
+      34.103,
+      -118.34
+    ],
+    "mapLocationType": "area",
+    "width": 4000,
+    "height": 3000
+  },
+  {
+    "id": "los-angeles-p-e890ac302d7d",
+    "key": "extra-la-20251012-005",
+    "stop": "griffith",
+    "caption": "从格里菲斯山间远望好莱坞标志",
+    "date": "2025-10-12",
+    "time": "11:39",
+    "small": "images/los-angeles/p-e890ac302d7d-small.webp",
+    "large": "images/los-angeles/p-e890ac302d7d-large.webp",
+    "mapCoordinates": [
+      34.119,
+      -118.3
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "los-angeles-p-048a5b1b6d87",
+    "key": "extra-la-20251012-011",
+    "stop": "griffith",
+    "caption": "格里菲斯天文台的正面",
+    "date": "2025-10-12",
+    "time": "11:45",
+    "small": "images/los-angeles/p-048a5b1b6d87-small.webp",
+    "large": "images/los-angeles/p-048a5b1b6d87-large.webp",
+    "mapCoordinates": [
+      34.119,
+      -118.3
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-04492bbd11c4",
+    "key": "extra-la-20251012-025",
+    "stop": "griffith",
+    "caption": "天文台穹顶内的壁画",
+    "date": "2025-10-12",
+    "time": "12:13",
+    "small": "images/los-angeles/p-04492bbd11c4-small.webp",
+    "large": "images/los-angeles/p-04492bbd11c4-large.webp",
+    "mapCoordinates": [
+      34.118,
+      -118.3
+    ],
+    "mapLocationType": "place",
+    "width": 4000,
+    "height": 3000
+  },
+  {
+    "id": "los-angeles-p-ab8f9eaa57e5",
+    "key": "extra-la-20251012-028",
+    "stop": "griffith",
+    "caption": "展厅中的特斯拉线圈",
+    "date": "2025-10-12",
+    "time": "12:21",
+    "small": "images/los-angeles/p-ab8f9eaa57e5-small.webp",
+    "large": "images/los-angeles/p-ab8f9eaa57e5-large.webp",
+    "mapCoordinates": [
+      34.118,
+      -118.3
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-c13abe305b9c",
+    "key": "extra-la-20251012-037",
+    "stop": "griffith",
+    "caption": "天文台与洛杉矶的城市远景",
+    "date": "2025-10-12",
+    "time": "13:02",
+    "small": "images/los-angeles/p-c13abe305b9c-small.webp",
+    "large": "images/los-angeles/p-c13abe305b9c-large.webp",
+    "mapCoordinates": [
+      34.118,
+      -118.301
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-287c3872aee9",
+    "key": "extra-la-20251012-040",
+    "stop": "griffith",
+    "caption": "天文台内的望远镜",
+    "date": "2025-10-12",
+    "time": "13:05",
+    "small": "images/los-angeles/p-287c3872aee9-small.webp",
+    "large": "images/los-angeles/p-287c3872aee9-large.webp",
+    "mapCoordinates": [
+      34.118,
+      -118.3
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "los-angeles-p-f8c7d7ec6eab",
+    "key": "extra-la-20251028-008",
+    "stop": "koreatown",
+    "caption": "韩国城午餐的拌饭",
+    "date": "2025-10-28",
+    "time": "11:03",
+    "small": "images/los-angeles/p-f8c7d7ec6eab-small.webp",
+    "large": "images/los-angeles/p-f8c7d7ec6eab-large.webp",
+    "mapCoordinates": [
+      34.052,
+      -118.302
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-07f22bccb456",
+    "key": "extra-la-20251028-016",
+    "stop": "wiltern",
+    "caption": "威尔顿剧院的街边立面",
+    "date": "2025-10-28",
+    "time": "15:03",
+    "small": "images/los-angeles/p-07f22bccb456-small.webp",
+    "large": "images/los-angeles/p-07f22bccb456-large.webp",
+    "mapCoordinates": [
+      34.062,
+      -118.308
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-116e413fcb4d",
+    "key": "extra-la-20251028-017",
+    "stop": "koreatown",
+    "caption": "威尔希尔大道旁的现代建筑",
+    "date": "2025-10-28",
+    "time": "15:04",
+    "small": "images/los-angeles/p-116e413fcb4d-small.webp",
+    "large": "images/los-angeles/p-116e413fcb4d-large.webp",
+    "mapCoordinates": [
+      34.062,
+      -118.305
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "los-angeles-p-ebaf958f77ef",
+    "key": "extra-la-20251028-022",
+    "stop": "koreatown",
+    "caption": "韩国城街道尽头的高楼",
+    "date": "2025-10-28",
+    "time": "15:14",
+    "small": "images/los-angeles/p-ebaf958f77ef-small.webp",
+    "large": "images/los-angeles/p-ebaf958f77ef-large.webp",
+    "mapCoordinates": [
+      34.062,
+      -118.298
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  }
+]

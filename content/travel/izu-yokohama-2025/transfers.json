@@ -1,0 +1,170 @@
+[
+  {
+    "flight": "2025-06-21-nh972",
+    "from": "airport-pvg",
+    "to": "airport-hnd"
+  },
+  {
+    "id": "hnd-hamamatsucho-monorail",
+    "date": "2025-06-21",
+    "from": "hnd-monorail-t2",
+    "to": "hamamatsucho",
+    "mode": "train",
+    "service": "东京单轨电车",
+    "note": ""
+  },
+  {
+    "id": "shinagawa-atagawa",
+    "date": "2025-06-22",
+    "from": "shinagawa-station",
+    "to": "atagawa-station",
+    "mode": "train",
+    "service": "东海道线、伊东线、伊豆急行",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "atagawa-shimoda",
+    "date": "2025-06-23",
+    "from": "atagawa-station",
+    "to": "shimoda-station",
+    "mode": "train",
+    "service": "伊豆急行 Resort 21「キンメ電車」",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "shimoda-shirahama-bus",
+    "date": "2025-06-23",
+    "from": "shimoda-station",
+    "to": "shirahama",
+    "mode": "bus",
+    "service": "东海巴士 · 下田站换乘白浜方向",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "shirahama-shimoda-bus",
+    "date": "2025-06-23",
+    "from": "shirahama",
+    "to": "shimoda-station",
+    "mode": "bus",
+    "service": "东海巴士 · 返回伊豆急下田站",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "shimoda-nesugata-ropeway",
+    "date": "2025-06-23",
+    "from": "shimoda-rope-base",
+    "to": "nesugata",
+    "mode": "cablecar",
+    "service": "下田索道",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "atagawa-atami",
+    "date": "2025-06-24",
+    "from": "atagawa-station",
+    "to": "atami-station",
+    "mode": "train",
+    "service": "伊豆急行、伊东线",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "atami-kinomiya-rail",
+    "date": "2025-06-24",
+    "from": "atami-station",
+    "to": "kinomiya-station",
+    "mode": "train",
+    "service": "JR 伊东线",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "kinomiya-atami-castle-bus",
+    "date": "2025-06-24",
+    "from": "kinomiya-station",
+    "to": "atami-castle",
+    "mode": "bus",
+    "service": "热海城方向接续",
+    "note": "途中回到来宫站，巴士与铁路换乘点未详。",
+    "inferred": true
+  },
+  {
+    "id": "atami-moa-bus",
+    "date": "2025-06-25",
+    "from": "atami-station",
+    "to": "moa",
+    "mode": "bus",
+    "service": "东海巴士 · MOA美术馆线",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "moa-atami-bus",
+    "date": "2025-06-25",
+    "from": "moa",
+    "to": "atami-station",
+    "mode": "bus",
+    "service": "东海巴士 · 热海站方向",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "atami-yokohama",
+    "date": "2025-06-25",
+    "from": "atami-station",
+    "to": "yokohama-station",
+    "mode": "train",
+    "service": "JR 东海道线",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "air-cabin-full",
+    "date": "2025-06-26",
+    "from": "air-cabin-sakuragi",
+    "to": "air-cabin-unga",
+    "mode": "cablecar",
+    "service": "YOKOHAMA AIR CABIN · 樱木町 → 运河公园",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "yokohama-seabass",
+    "date": "2025-06-26",
+    "from": "seabass-area",
+    "to": "seabass-yokohama",
+    "mode": "ferry",
+    "service": "Sea Bass",
+    "note": "横滨站东口方向",
+    "inferred": false
+  },
+  {
+    "id": "yokohama-minatomirai-line-return",
+    "date": "2025-06-26",
+    "from": "yokohama-station",
+    "to": "minatomirai-station",
+    "mode": "train",
+    "service": "港未来线",
+    "note": ""
+  },
+  {
+    "id": "minatomirai-haneda-airport-bus",
+    "date": "2025-06-27",
+    "from": "airport-bus-minatomirai",
+    "to": "airport-hnd",
+    "mode": "bus",
+    "service": "京急机场巴士 · 港未来—羽田机场",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "flight": "2025-06-27-nh971",
+    "from": "airport-hnd",
+    "to": "airport-pvg"
+  }
+]

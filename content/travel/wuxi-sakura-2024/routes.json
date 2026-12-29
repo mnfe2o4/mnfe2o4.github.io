@@ -1,0 +1,94 @@
+[
+  {
+    "id": "sakura-rail-in",
+    "scope": "transfer",
+    "label": "{service} · 上海 → 无锡",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.2515568, 121.4511645],
+      [31.3163832, 121.1537318],
+      [31.3551464, 120.946472],
+      [31.3426521, 120.7066034],
+      [31.3318827, 120.6066762],
+      [31.4995998, 120.3875023],
+      [31.5898087, 120.3018066]
+    ],
+    "inferred": false,
+    "transfer": "sakura-g7268"
+  },
+  {
+    "id": "sakura-rail-out",
+    "scope": "transfer",
+    "label": "{service} · 无锡 → 上海",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.5898087, 120.3018066],
+      [31.4995998, 120.3875023],
+      [31.3318827, 120.6066762],
+      [31.3426521, 120.7066034],
+      [31.3551464, 120.946472],
+      [31.3163832, 121.1537318],
+      [31.2515568, 121.4511645]
+    ],
+    "inferred": false,
+    "transfer": "sakura-g7027"
+  },
+  {
+    "id": "sakura-scenic-bus",
+    "day": "2024-03-23",
+    "scope": "local",
+    "label": "公交 1 路 · 无锡中央车站 → 鼋头渚",
+    "mode": "bus",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.5898087, 120.3018066],
+      [31.579, 120.296],
+      [31.558, 120.287],
+      [31.535, 120.261],
+      [31.523, 120.241],
+      [31.514, 120.223]
+    ],
+    "inferred": false,
+    "from": "wuxi-station",
+    "to": "yuantou",
+    "mapNote": "去程搭常规 1 路，连接车站和景区的走向为示意。"
+  },
+  {
+    "id": "sakura-taihu-ferry",
+    "day": "2024-03-23",
+    "scope": "local",
+    "label": "鼋头渚 ↔ 太湖仙岛 · 游船",
+    "mode": "ferry",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.53, 120.214],
+      [31.526, 120.207],
+      [31.523, 120.197],
+      [31.521726, 120.1884098]
+    ],
+    "inferred": false,
+    "from": "yuantou",
+    "to": "taihu-fairyland"
+  },
+  {
+    "id": "sakura-night-return",
+    "scope": "local",
+    "label": "夜樱散场接驳 · 鼋头渚 → 无锡站",
+    "mode": "bus",
+    "day": "2024-03-23",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.514, 120.223],
+      [31.5898087, 120.3018066]
+    ],
+    "inferred": true,
+    "from": "yuantou",
+    "to": "wuxi-station",
+    "mapNote": "从景区大门离开，晚间专线的具体名称和中途换乘未确认。"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "beijing-2025-p-caa25483fc23",
+    "key": "20250721-beijing-0065",
+    "stop": "hutong",
+    "caption": "胡同尽头望向国贸的灯光",
+    "date": "2025-07-21",
+    "time": "20:35",
+    "small": "images/beijing-2025/p-caa25483fc23-small.webp",
+    "large": "images/beijing-2025/p-caa25483fc23-large.webp",
+    "mapCoordinates": [
+      39.911,
+      116.422
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "beijing-2025-p-d0d3c6ae1499",
+    "key": "20250721-beijing-0081",
+    "stop": "yonghe",
+    "caption": "雍和宫内的圆形门洞",
+    "date": "2025-07-22",
+    "time": "11:55",
+    "small": "images/beijing-2025/p-d0d3c6ae1499-small.webp",
+    "large": "images/beijing-2025/p-d0d3c6ae1499-large.webp",
+    "mapCoordinates": [
+      39.953,
+      116.41
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "beijing-2025-p-557513c01e38",
+    "key": "20250721-beijing-0091",
+    "stop": "yonghe",
+    "caption": "雍和宫的牌楼与街道",
+    "date": "2025-07-22",
+    "time": "12:41",
+    "small": "images/beijing-2025/p-557513c01e38-small.webp",
+    "large": "images/beijing-2025/p-557513c01e38-large.webp",
+    "mapCoordinates": [
+      39.944,
+      116.411
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "beijing-2025-p-80d0c5ddc255",
+    "key": "20250721-beijing-0117",
+    "stop": "drum",
+    "caption": "路口望向鼓楼",
+    "date": "2025-07-22",
+    "time": "16:25",
+    "small": "images/beijing-2025/p-80d0c5ddc255-small.webp",
+    "large": "images/beijing-2025/p-80d0c5ddc255-large.webp",
+    "mapCoordinates": [
+      39.939,
+      116.39
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "beijing-2025-p-193b771d44ad",
+    "key": "20250721-beijing-0122",
+    "stop": "drum",
+    "caption": "通往钟楼的街道",
+    "date": "2025-07-22",
+    "time": "16:30",
+    "small": "images/beijing-2025/p-193b771d44ad-small.webp",
+    "large": "images/beijing-2025/p-193b771d44ad-large.webp",
+    "mapCoordinates": [
+      39.94,
+      116.39
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "beijing-2025-p-e8e4d0179635",
+    "key": "20250721-beijing-0132",
+    "stop": "shichahai",
+    "caption": "什刹海的水面与船",
+    "date": "2025-07-22",
+    "time": "17:13",
+    "small": "images/beijing-2025/p-e8e4d0179635-small.webp",
+    "large": "images/beijing-2025/p-e8e4d0179635-large.webp",
+    "mapCoordinates": [
+      39.934,
+      116.387
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "beijing-2025-p-0b96c043226b",
+    "key": "20250721-beijing-0142",
+    "stop": "shichahai",
+    "caption": "柳树和荷叶围绕着湖岸",
+    "date": "2025-07-22",
+    "time": "18:07",
+    "small": "images/beijing-2025/p-0b96c043226b-small.webp",
+    "large": "images/beijing-2025/p-0b96c043226b-large.webp",
+    "mapCoordinates": [
+      39.939,
+      116.383
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "beijing-2025-frame-04407bb30d66",
+    "key": "04407bb30d66",
+    "stop": "shichahai",
+    "caption": "夕阳下的什刹海与游船",
+    "date": "2025-07-22",
+    "time": "18:17",
+    "videoFrame": true,
+    "small": "images/beijing-2025/frame-04407bb30d66-small.webp",
+    "large": "images/beijing-2025/frame-04407bb30d66-large.webp",
+    "mapCoordinates": [
+      39.934,
+      116.387
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "beijing-2025-p-2ae278e6e2e4",
+    "key": "20250721-beijing-0173",
+    "stop": "yuanming",
+    "caption": "圆明园的荷塘",
+    "date": "2025-07-23",
+    "time": "15:28",
+    "small": "images/beijing-2025/p-2ae278e6e2e4-small.webp",
+    "large": "images/beijing-2025/p-2ae278e6e2e4-large.webp",
+    "mapCoordinates": [
+      40.005,
+      116.305
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "beijing-2025-p-ab04dfcebfc8",
+    "key": "20250721-beijing-0176",
+    "stop": "yuanming",
+    "caption": "圆明园大水法遗址",
+    "date": "2025-07-23",
+    "time": "15:50",
+    "small": "images/beijing-2025/p-ab04dfcebfc8-small.webp",
+    "large": "images/beijing-2025/p-ab04dfcebfc8-large.webp",
+    "mapCoordinates": [
+      40.012,
+      116.302
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "beijing-2025-p-f0a81ad3291e",
+    "key": "20250721-beijing-0180",
+    "stop": "yuanming",
+    "caption": "遗址中的石刻与围墙",
+    "date": "2025-07-23",
+    "time": "16:06",
+    "small": "images/beijing-2025/p-f0a81ad3291e-small.webp",
+    "large": "images/beijing-2025/p-f0a81ad3291e-large.webp",
+    "mapCoordinates": [
+      40.012,
+      116.306
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "beijing-2025-p-e40b905c3a13",
+    "key": "20250721-beijing-0186",
+    "stop": "yuanming",
+    "caption": "湖畔的绿意",
+    "date": "2025-07-23",
+    "time": "16:33",
+    "small": "images/beijing-2025/p-e40b905c3a13-small.webp",
+    "large": "images/beijing-2025/p-e40b905c3a13-large.webp",
+    "mapCoordinates": [
+      40.01,
+      116.303
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "beijing-2025-p-2a35173b31be",
+    "key": "20250721-beijing-0193",
+    "stop": "cbd",
+    "caption": "晚餐的一锅汤",
+    "date": "2025-07-23",
+    "time": "18:34",
+    "small": "images/beijing-2025/p-2a35173b31be-small.webp",
+    "large": "images/beijing-2025/p-2a35173b31be-large.webp",
+    "mapCoordinates": [
+      39.921,
+      116.454
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "beijing-2025-p-5e8d4bbff8cb",
+    "key": "20250721-beijing-0196",
+    "stop": "cbd",
+    "caption": "一盘北京烤鸭",
+    "date": "2025-07-23",
+    "time": "18:44",
+    "small": "images/beijing-2025/p-5e8d4bbff8cb-small.webp",
+    "large": "images/beijing-2025/p-5e8d4bbff8cb-large.webp",
+    "mapCoordinates": [
+      39.921,
+      116.454
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "beijing-2025-p-76fde5a4ca8f",
+    "key": "20250721-beijing-0200",
+    "stop": "cbd",
+    "caption": "中国尊与中央电视台总部",
+    "date": "2025-07-23",
+    "time": "19:32",
+    "small": "images/beijing-2025/p-76fde5a4ca8f-small.webp",
+    "large": "images/beijing-2025/p-76fde5a4ca8f-large.webp",
+    "mapCoordinates": [
+      39.921,
+      116.455
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "beijing-2025-p-c076fff86171",
+    "key": "20250721-beijing-0203",
+    "stop": "cbd",
+    "caption": "国贸入夜后的灯光",
+    "date": "2025-07-23",
+    "time": "20:08",
+    "small": "images/beijing-2025/p-c076fff86171-small.webp",
+    "large": "images/beijing-2025/p-c076fff86171-large.webp",
+    "mapCoordinates": [
+      39.91,
+      116.456
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "beijing-2025-p-f3a50f87f9d0",
+    "key": "20250721-beijing-0212",
+    "stop": "huguo",
+    "caption": "牛街的小吃",
+    "date": "2025-07-24",
+    "time": "12:26",
+    "small": "images/beijing-2025/p-f3a50f87f9d0-small.webp",
+    "large": "images/beijing-2025/p-f3a50f87f9d0-large.webp",
+    "mapCoordinates": [
+      39.888,
+      116.358
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "beijing-2025-p-57489066d1eb",
+    "key": "20250721-beijing-0224",
+    "stop": "pkx",
+    "caption": "大兴机场的穹顶与线条",
+    "date": "2025-07-24",
+    "time": "14:13",
+    "small": "images/beijing-2025/p-57489066d1eb-small.webp",
+    "large": "images/beijing-2025/p-57489066d1eb-large.webp",
+    "mapCoordinates": [
+      39.511,
+      116.408
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "beijing-2025-p-a29474229ed1",
+    "key": "20250721-beijing-0229",
+    "stop": "pkx",
+    "caption": "航站楼内的庭园",
+    "date": "2025-07-24",
+    "time": "14:50",
+    "small": "images/beijing-2025/p-a29474229ed1-small.webp",
+    "large": "images/beijing-2025/p-a29474229ed1-large.webp",
+    "mapCoordinates": [
+      39.512,
+      116.405
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  }
+]

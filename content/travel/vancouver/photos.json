@@ -1,0 +1,647 @@
+[
+  {
+    "id": "vancouver-v002",
+    "key": "V002",
+    "stop": "riverside-station",
+    "caption": "从 Riverside 出发的列车沿线",
+    "date": "2025-10-17",
+    "time": "10:49",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v002-small.webp",
+    "large": "images/vancouver/v002-large.webp",
+    "locationLabel": "Riverside 出发的铁路沿线",
+    "inTransit": true
+  },
+  {
+    "id": "vancouver-v010",
+    "key": "V010",
+    "stop": "lax",
+    "caption": "去程经过洛杉矶机场主题建筑",
+    "date": "2025-10-17",
+    "time": "13:47",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v010-small.webp",
+    "large": "images/vancouver/v010-large.webp",
+    "mapCoordinates": [
+      33.943,
+      -118.403
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v020",
+    "key": "V020",
+    "stop": "lax",
+    "caption": "去程在洛杉矶机场候机",
+    "date": "2025-10-17",
+    "time": "17:40",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v020-small.webp",
+    "large": "images/vancouver/v020-large.webp",
+    "mapCoordinates": [
+      33.943,
+      -118.408
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "vancouver-v025",
+    "key": "V025",
+    "stop": "sea",
+    "caption": "前往西雅图途中，舷窗外的一线日落",
+    "date": "2025-10-17",
+    "time": "18:49",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v025-small.webp",
+    "large": "images/vancouver/v025-large.webp",
+    "locationLabel": "飞往西雅图途中",
+    "mapCoordinates": [
+      35.321,
+      -119.054
+    ],
+    "mapLocationType": "area",
+    "inTransit": true
+  },
+  {
+    "id": "vancouver-v035",
+    "key": "V035",
+    "stop": "sea",
+    "caption": "西雅图机场的中转通道",
+    "date": "2025-10-17",
+    "time": "21:21",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v035-small.webp",
+    "large": "images/vancouver/v035-large.webp",
+    "mapCoordinates": [
+      47.445,
+      -122.301
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v049",
+    "key": "V049",
+    "stop": "yvr",
+    "caption": "凌晨抵达温哥华机场",
+    "date": "2025-10-18",
+    "time": "00:40",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v049-small.webp",
+    "large": "images/vancouver/v049-large.webp",
+    "mapCoordinates": [
+      49.195,
+      -123.179
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "vancouver-v090",
+    "key": "V090",
+    "stop": "queen",
+    "caption": "伊丽莎白女王公园的秋色",
+    "date": "2025-10-18",
+    "time": "12:14",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/vancouver/v090-small.webp",
+    "large": "images/vancouver/v090-large.webp",
+    "mapCoordinates": [
+      49.241,
+      -123.117
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v099",
+    "key": "V099",
+    "stop": "queen",
+    "caption": "布洛德尔温室中的热带绿意",
+    "date": "2025-10-18",
+    "time": "12:30",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/vancouver/v099-small.webp",
+    "large": "images/vancouver/v099-large.webp",
+    "mapCoordinates": [
+      49.242,
+      -123.113
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v100",
+    "key": "V100",
+    "stop": "queen",
+    "caption": "温室里停在枝头的鸟",
+    "date": "2025-10-18",
+    "time": "12:31",
+    "width": 2736,
+    "height": 3648,
+    "small": "images/vancouver/v100-small.webp",
+    "large": "images/vancouver/v100-large.webp",
+    "mapCoordinates": [
+      49.242,
+      -123.114
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v105",
+    "key": "V105",
+    "stop": "queen",
+    "caption": "公园里一树金黄",
+    "date": "2025-10-18",
+    "time": "12:39",
+    "width": 3072,
+    "height": 4096,
+    "small": "images/vancouver/v105-small.webp",
+    "large": "images/vancouver/v105-large.webp",
+    "mapCoordinates": [
+      49.241,
+      -123.117
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v121",
+    "key": "V121",
+    "stop": "granville",
+    "caption": "市场里的酥皮蛤蜊汤",
+    "date": "2025-10-18",
+    "time": "14:17",
+    "width": 3072,
+    "height": 4096,
+    "small": "images/vancouver/v121-small.webp",
+    "large": "images/vancouver/v121-large.webp",
+    "mapCoordinates": [
+      49.273,
+      -123.135
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v140",
+    "key": "V140",
+    "stop": "lookout",
+    "caption": "从观景塔远望雨中的港湾",
+    "date": "2025-10-18",
+    "time": "16:41",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v140-small.webp",
+    "large": "images/vancouver/v140-large.webp",
+    "mapCoordinates": [
+      49.285,
+      -123.112
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "vancouver-v155",
+    "key": "V155",
+    "stop": "gastown",
+    "caption": "雨中的煤气镇街道",
+    "date": "2025-10-18",
+    "time": "16:59",
+    "width": 3072,
+    "height": 4096,
+    "small": "images/vancouver/v155-small.webp",
+    "large": "images/vancouver/v155-large.webp",
+    "mapCoordinates": [
+      49.284,
+      -123.109
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v165",
+    "key": "V165",
+    "stop": "chinatown",
+    "caption": "唐人街的灯笼与街牌",
+    "date": "2025-10-18",
+    "time": "17:39",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v165-small.webp",
+    "large": "images/vancouver/v165-large.webp",
+    "mapCoordinates": [
+      49.28,
+      -123.104
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v210",
+    "key": "V210",
+    "stop": "richmond",
+    "caption": "在列治文吃一份熟悉的饭",
+    "date": "2025-10-19",
+    "time": "12:46",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v210-small.webp",
+    "large": "images/vancouver/v210-large.webp",
+    "mapCoordinates": [
+      49.169,
+      -123.133
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v235",
+    "key": "V235",
+    "stop": "capilano",
+    "caption": "吊桥横跨森林与峡谷",
+    "date": "2025-10-19",
+    "time": "14:26",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v235-small.webp",
+    "large": "images/vancouver/v235-large.webp",
+    "mapCoordinates": [
+      49.343,
+      -123.114
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v260",
+    "key": "V260",
+    "stop": "capilano",
+    "caption": "秋日树林中的卡皮拉诺吊桥",
+    "date": "2025-10-19",
+    "time": "14:55",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v260-small.webp",
+    "large": "images/vancouver/v260-large.webp",
+    "mapCoordinates": [
+      49.343,
+      -123.114
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v265",
+    "key": "V265",
+    "stop": "capilano",
+    "caption": "悬在岩壁一侧的 Cliffwalk",
+    "date": "2025-10-19",
+    "time": "15:12",
+    "width": 3072,
+    "height": 4096,
+    "small": "images/vancouver/v265-small.webp",
+    "large": "images/vancouver/v265-large.webp",
+    "mapCoordinates": [
+      49.343,
+      -123.114
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v290",
+    "key": "V290",
+    "stop": "harbour",
+    "caption": "从海港望向温哥华天际线",
+    "date": "2025-10-19",
+    "time": "16:28",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v290-small.webp",
+    "large": "images/vancouver/v290-large.webp",
+    "mapCoordinates": [
+      49.289,
+      -123.114
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v306",
+    "key": "V306",
+    "stop": "stanley",
+    "caption": "骑行路旁的红叶与金黄",
+    "date": "2025-10-19",
+    "time": "16:44",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v306-small.webp",
+    "large": "images/vancouver/v306-large.webp",
+    "mapCoordinates": [
+      49.303,
+      -123.131
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v315",
+    "key": "V315",
+    "stop": "stanley",
+    "caption": "海堤边远望狮门大桥",
+    "date": "2025-10-19",
+    "time": "16:53",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v315-small.webp",
+    "large": "images/vancouver/v315-large.webp",
+    "mapCoordinates": [
+      49.306,
+      -123.133
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v345",
+    "key": "V345",
+    "stop": "english",
+    "caption": "英吉利湾的一线落日",
+    "date": "2025-10-19",
+    "time": "18:21",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/vancouver/v345-small.webp",
+    "large": "images/vancouver/v345-large.webp",
+    "mapCoordinates": [
+      49.287,
+      -123.142
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v353",
+    "key": "V353",
+    "stop": "lonsdale",
+    "caption": "夜晚从北岸看向市中心",
+    "date": "2025-10-19",
+    "time": "20:24",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v353-small.webp",
+    "large": "images/vancouver/v353-large.webp",
+    "mapCoordinates": [
+      49.311,
+      -123.084
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v360",
+    "key": "V360",
+    "stop": "stanley",
+    "caption": "清晨的红叶与加拿大雁",
+    "date": "2025-10-20",
+    "time": "08:07",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/vancouver/v360-small.webp",
+    "large": "images/vancouver/v360-large.webp",
+    "mapCoordinates": [
+      49.302,
+      -123.131
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v365",
+    "key": "V365",
+    "stop": "stanley",
+    "caption": "沿着海湾延伸的秋色",
+    "date": "2025-10-20",
+    "time": "08:10",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v365-small.webp",
+    "large": "images/vancouver/v365-large.webp",
+    "mapCoordinates": [
+      49.302,
+      -123.131
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v373",
+    "key": "V373",
+    "stop": "stanley",
+    "caption": "史丹利公园里的图腾柱",
+    "date": "2025-10-20",
+    "time": "08:24",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v373-small.webp",
+    "large": "images/vancouver/v373-large.webp",
+    "mapCoordinates": [
+      49.299,
+      -123.121
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v375",
+    "key": "V375",
+    "stop": "stanley",
+    "caption": "池水映着城市与秋树",
+    "date": "2025-10-20",
+    "time": "08:25",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v375-small.webp",
+    "large": "images/vancouver/v375-large.webp",
+    "mapCoordinates": [
+      49.29,
+      -123.117
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v390",
+    "key": "V390",
+    "stop": "stanley",
+    "caption": "再次走过公园旁的红叶街道",
+    "date": "2025-10-20",
+    "time": "09:03",
+    "width": 3072,
+    "height": 4096,
+    "small": "images/vancouver/v390-small.webp",
+    "large": "images/vancouver/v390-large.webp",
+    "mapCoordinates": [
+      49.297,
+      -123.132
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v405",
+    "key": "V405",
+    "stop": "ubc",
+    "caption": "来到 UBC 校园",
+    "date": "2025-10-20",
+    "time": "10:52",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/vancouver/v405-small.webp",
+    "large": "images/vancouver/v405-large.webp",
+    "mapCoordinates": [
+      49.266,
+      -123.246
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v413",
+    "key": "V413",
+    "stop": "ubc",
+    "caption": "校园街道尽头的一抹红",
+    "date": "2025-10-20",
+    "time": "11:03",
+    "width": 2736,
+    "height": 3648,
+    "small": "images/vancouver/v413-small.webp",
+    "large": "images/vancouver/v413-large.webp",
+    "mapCoordinates": [
+      49.262,
+      -123.242
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v420",
+    "key": "V420",
+    "stop": "ubc",
+    "caption": "成排红叶夹着一条街道",
+    "date": "2025-10-20",
+    "time": "11:12",
+    "width": 2736,
+    "height": 3648,
+    "small": "images/vancouver/v420-small.webp",
+    "large": "images/vancouver/v420-large.webp",
+    "mapCoordinates": [
+      49.26,
+      -123.248
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v425",
+    "key": "V425",
+    "stop": "ubc",
+    "caption": "校园里的牌坊",
+    "date": "2025-10-20",
+    "time": "11:17",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v425-small.webp",
+    "large": "images/vancouver/v425-large.webp",
+    "mapCoordinates": [
+      49.259,
+      -123.248
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v430",
+    "key": "V430",
+    "stop": "ubc",
+    "caption": "攀着红叶的校园建筑",
+    "date": "2025-10-20",
+    "time": "11:25",
+    "width": 3072,
+    "height": 4096,
+    "small": "images/vancouver/v430-small.webp",
+    "large": "images/vancouver/v430-large.webp",
+    "mapCoordinates": [
+      49.264,
+      -123.252
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v455",
+    "key": "V455",
+    "stop": "sea",
+    "caption": "返程在西雅图机场乘列车接驳",
+    "date": "2025-10-20",
+    "time": "18:42",
+    "width": 3072,
+    "height": 4096,
+    "small": "images/vancouver/v455-small.webp",
+    "large": "images/vancouver/v455-large.webp",
+    "mapCoordinates": [
+      47.45,
+      -122.309
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "vancouver-v470",
+    "key": "V470",
+    "stop": "lax",
+    "caption": "当晚回到洛杉矶机场",
+    "date": "2025-10-20",
+    "time": "22:57",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v470-small.webp",
+    "large": "images/vancouver/v470-large.webp",
+    "mapCoordinates": [
+      33.943,
+      -118.4
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v475",
+    "key": "V475",
+    "stop": "lax-spotting",
+    "caption": "早晨在 LAX 周边看飞机进近",
+    "date": "2025-10-21",
+    "time": "08:47",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/vancouver/v475-small.webp",
+    "large": "images/vancouver/v475-large.webp",
+    "mapCoordinates": [
+      33.945,
+      -118.401
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "vancouver-v480",
+    "key": "V480",
+    "stop": "lax-spotting",
+    "caption": "中午前，飞机从观机点上空掠过",
+    "date": "2025-10-21",
+    "time": "11:06",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/vancouver/v480-small.webp",
+    "large": "images/vancouver/v480-large.webp",
+    "mapCoordinates": [
+      33.953,
+      -118.397
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "vancouver-v496",
+    "key": "V496",
+    "stop": "industry",
+    "caption": "回 Riverside 的列车途经 Industry",
+    "date": "2025-10-21",
+    "time": "16:13",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/vancouver/v496-small.webp",
+    "large": "images/vancouver/v496-large.webp",
+    "mapCoordinates": [
+      34.008,
+      -117.846
+    ],
+    "mapLocationType": "place"
+  }
+]

@@ -1,0 +1,207 @@
+{
+  "title": "圣迭戈",
+  "english": "SAN DIEGO",
+  "country": "美国",
+  "dateStart": "2025-09-22",
+  "dateEnd": "2025-09-24",
+  "intro": "乘列车沿海岸南下，在中途岛号、拉霍亚海湾、日落崖与老城之间停留。",
+  "id": "san-diego",
+  "timeZone": "America/Los_Angeles",
+  "region": "美国",
+  "transportLabel": "铁路 · Uber · 步行",
+  "quote": "乘列车沿海岸南下，在中途岛号、拉霍亚海湾、日落崖与老城之间停留。",
+  "dateNote": "9 月 22—24 日。",
+  "stops": [
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "english": "Riverside",
+      "coordinates": [
+        33.981,
+        -117.376
+      ],
+      "note": ""
+    },
+    {
+      "id": "irvine",
+      "name": "Irvine 站",
+      "english": "Irvine 站",
+      "coordinates": [
+        33.657055,
+        -117.732933
+      ],
+      "note": ""
+    },
+    {
+      "id": "santa-fe",
+      "name": "圣迭戈圣菲车站",
+      "english": "Santa Fe Depot",
+      "coordinates": [
+        32.716,
+        -117.169
+      ],
+      "note": ""
+    },
+    {
+      "id": "midway",
+      "name": "中途岛号航母博物馆",
+      "english": "USS Midway Museum",
+      "coordinates": [
+        32.714,
+        -117.175
+      ],
+      "note": ""
+    },
+    {
+      "id": "little-italy",
+      "name": "小意大利",
+      "english": "Little Italy",
+      "coordinates": [
+        32.724,
+        -117.169
+      ],
+      "note": ""
+    },
+    {
+      "id": "mission-bay",
+      "name": "米慎湾海边",
+      "english": "Mission Bay",
+      "coordinates": [
+        32.775,
+        -117.252
+      ],
+      "note": ""
+    },
+    {
+      "id": "la-jolla",
+      "name": "拉霍亚海湾",
+      "english": "La Jolla Cove",
+      "coordinates": [
+        32.85,
+        -117.272
+      ],
+      "note": ""
+    },
+    {
+      "id": "sunset-cliffs",
+      "name": "日落崖",
+      "english": "Sunset Cliffs",
+      "coordinates": [
+        32.725,
+        -117.253
+      ],
+      "note": ""
+    },
+    {
+      "id": "old-town",
+      "name": "圣迭戈老城",
+      "english": "Old Town San Diego",
+      "coordinates": [
+        32.755,
+        -117.196
+      ],
+      "note": ""
+    },
+    {
+      "id": "riverside-station",
+      "name": "Riverside–Downtown 站",
+      "english": "Riverside–Downtown 站",
+      "coordinates": [
+        33.975552,
+        -117.369888
+      ],
+      "note": ""
+    },
+    {
+      "id": "oceanside",
+      "name": "Oceanside 站",
+      "english": "Oceanside 站",
+      "coordinates": [
+        33.1926,
+        -117.3786
+      ],
+      "note": ""
+    },
+    {
+      "id": "sd-point-loma-bbq",
+      "name": "Phil’s BBQ · Point Loma",
+      "english": "Phil’s BBQ · Sports Arena Blvd",
+      "coordinates": [
+        32.755,
+        -117.216
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-09-22",
+      "title": "沿海列车 · 中途岛号",
+      "summary": "经尔湾换乘沿海列车抵达圣迭戈，参观中途岛号航母博物馆，傍晚走过小意大利。",
+      "stops": [
+        "riverside",
+        "riverside-station",
+        "irvine",
+        "santa-fe",
+        "midway",
+        "little-italy"
+      ],
+      "transport": "Metrolink＋Pacific Surfliner＋步行"
+    },
+    {
+      "date": "2025-09-23",
+      "title": "海湾 · 拉霍亚 · 日落崖",
+      "summary": "上午在米慎湾一带看海，午后前往拉霍亚海湾，傍晚在日落崖看落日。晚上到 Point Loma 的 Phil’s BBQ 吃烤排骨。",
+      "stops": [
+        "mission-bay",
+        "la-jolla",
+        "sunset-cliffs",
+        "sd-point-loma-bbq"
+      ],
+      "transport": "Uber＋步行"
+    },
+    {
+      "date": "2025-09-24",
+      "title": "老城 · 返程",
+      "summary": "上午游览老城的街道与历史建筑，午后乘 Amtrak Pacific Surfliner 北上，在 Irvine 站换乘 Metrolink 返回 Riverside。",
+      "stops": [
+        "old-town",
+        "irvine",
+        "riverside-station",
+        "riverside"
+      ],
+      "transport": "Pacific Surfliner＋Metrolink＋步行"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phil’s BBQ · Point Loma 门店",
+      "url": "https://philsbbq.com/locations"
+    }
+  ],
+  "offlineRegion": "offline-map",
+  "coverPhoto": "20250923-san-diego-0090",
+  "overviewCoordinates": [
+    32.716,
+    -117.165
+  ],
+  "dateLabel": "2025.09.22 — 09.24",
+  "mapFocus": [
+    [
+      32.699,
+      -117.292
+    ],
+    [
+      32.865,
+      -117.149
+    ]
+  ],
+  "mapTransportLabel": "交通路线",
+  "essays": [
+    {
+      "id": "essay-09",
+      "title": "SAN DIEGO",
+      "file": "essay.md"
+    }
+  ]
+}

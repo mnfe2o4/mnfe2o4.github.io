@@ -1,0 +1,342 @@
+{
+  "id": "yellowstone",
+  "title": "黄石公园",
+  "english": "YELLOWSTONE",
+  "country": "美国",
+  "region": "美国 · 怀俄明州及周边",
+  "dateStart": "2025-09-14",
+  "dateEnd": "2025-09-17",
+  "dateLabel": "2025.09.14 — 09.17",
+  "transportLabel": "航班 · 自驾 · 巴士 · 铁路",
+  "intro": "从 Riverside 出发，经洛杉矶飞往盐湖城，再自驾进入黄石。返程途经大提顿与杰克逊，飞回洛杉矶后，乘巴士和列车回到 Riverside。",
+  "quote": "黄石公园的震撼很难简单地用文字和九张图片描述。",
+  "stops": [
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "english": "Riverside",
+      "coordinates": [
+        33.9806,
+        -117.3755
+      ],
+      "note": "出发与返回的城市。"
+    },
+    {
+      "id": "lax",
+      "name": "洛杉矶机场",
+      "english": "Los Angeles International Airport · LAX",
+      "coordinates": [
+        33.9425,
+        -118.4081
+      ],
+      "note": "洛杉矶国际机场。"
+    },
+    {
+      "id": "slc",
+      "name": "盐湖城机场",
+      "english": "Salt Lake City Airport",
+      "coordinates": [
+        40.7899,
+        -111.9791
+      ],
+      "note": "盐湖城机场，自驾往返的起终点。"
+    },
+    {
+      "id": "west",
+      "name": "西黄石镇",
+      "english": "West Yellowstone",
+      "coordinates": [
+        44.662,
+        -111.104
+      ],
+      "note": "西黄石镇，公园西入口附近。"
+    },
+    {
+      "id": "madison",
+      "name": "麦迪逊河谷",
+      "english": "Madison Valley",
+      "coordinates": [
+        44.645,
+        -110.88
+      ],
+      "note": "河谷、草甸与野牛。"
+    },
+    {
+      "id": "gibbon",
+      "name": "吉本瀑布",
+      "english": "Gibbon Falls",
+      "coordinates": [
+        44.654,
+        -110.771
+      ],
+      "note": "吉本瀑布。"
+    },
+    {
+      "id": "norris",
+      "name": "诺里斯地热盆地",
+      "english": "Norris Geyser Basin",
+      "coordinates": [
+        44.728,
+        -110.704
+      ],
+      "note": "热泉、蒸汽与栈道。"
+    },
+    {
+      "id": "meadows",
+      "name": "北行沿途草甸",
+      "english": "Meadows on the northern loop",
+      "coordinates": [
+        44.92,
+        -110.734
+      ],
+      "note": "诺里斯至猛犸热泉途中的草甸。"
+    },
+    {
+      "id": "mammoth",
+      "name": "猛犸热泉",
+      "english": "Mammoth Hot Springs",
+      "coordinates": [
+        44.973,
+        -110.705
+      ],
+      "note": "白色钙华台地。"
+    },
+    {
+      "id": "lamar",
+      "name": "拉马尔山谷",
+      "english": "Lamar Valley",
+      "coordinates": [
+        44.876,
+        -110.21
+      ],
+      "note": "傍晚的野牛与开阔谷地。"
+    },
+    {
+      "id": "tower",
+      "name": "塔瀑与北环线",
+      "english": "Tower Fall",
+      "coordinates": [
+        44.892,
+        -110.387
+      ],
+      "note": "塔瀑与北环线沿途。"
+    },
+    {
+      "id": "canyon",
+      "name": "黄石大峡谷北缘",
+      "english": "Grand Canyon of the Yellowstone",
+      "coordinates": [
+        44.72,
+        -110.496
+      ],
+      "note": "黄石大峡谷北缘与瀑布。"
+    },
+    {
+      "id": "artist",
+      "name": "艺术家观景点",
+      "english": "Artist Point",
+      "coordinates": [
+        44.7209,
+        -110.47927
+      ],
+      "note": "黄石大峡谷南缘观景。"
+    },
+    {
+      "id": "lake",
+      "name": "黄石湖",
+      "english": "Yellowstone Lake",
+      "coordinates": [
+        44.55,
+        -110.4
+      ],
+      "note": "黄石湖畔与夜晚星空。"
+    },
+    {
+      "id": "thumb",
+      "name": "西拇指地热盆地",
+      "english": "West Thumb Geyser Basin",
+      "coordinates": [
+        44.416,
+        -110.573
+      ],
+      "note": "临湖栈道和蓝色热泉。"
+    },
+    {
+      "id": "prismatic",
+      "name": "大棱镜温泉",
+      "english": "Grand Prismatic Spring",
+      "coordinates": [
+        44.525,
+        -110.838
+      ],
+      "note": "先到俯瞰步道，再近看中途地热盆地。"
+    },
+    {
+      "id": "faithful",
+      "name": "老忠实泉与上地热盆地",
+      "english": "Old Faithful / Upper Geyser Basin",
+      "coordinates": [
+        44.46,
+        -110.828
+      ],
+      "note": "傍晚的老忠实泉与上地热盆地。"
+    },
+    {
+      "id": "teton",
+      "name": "大提顿沿线",
+      "english": "Grand Teton",
+      "coordinates": [
+        43.72,
+        -110.66
+      ],
+      "note": "公路途经大提顿群山。"
+    },
+    {
+      "id": "jackson",
+      "name": "杰克逊",
+      "english": "Jackson",
+      "coordinates": [
+        43.48,
+        -110.762
+      ],
+      "note": "返程途经杰克逊。"
+    },
+    {
+      "id": "idaho",
+      "name": "爱达荷州返程山路",
+      "english": "Idaho return road",
+      "coordinates": [
+        42.99236,
+        -111.44187
+      ],
+      "note": "杰克逊之后的返程山路。"
+    },
+    {
+      "id": "union",
+      "name": "洛杉矶联合车站",
+      "english": "Los Angeles Union Station",
+      "coordinates": [
+        34.0561,
+        -118.2365
+      ],
+      "note": "FlyAway 与 Metrolink 换乘。"
+    },
+    {
+      "id": "riverside-station",
+      "name": "Riverside–Downtown 站",
+      "english": "Riverside–Downtown Station",
+      "coordinates": [
+        33.97555,
+        -117.36989
+      ],
+      "note": ""
+    }
+  ],
+  "coverPhoto": "Y425",
+  "mapFocus": [
+    [
+      44.35,
+      -111.17
+    ],
+    [
+      45.03,
+      -110.1
+    ]
+  ],
+  "dateNote": "",
+  "days": [
+    {
+      "date": "2025-09-14",
+      "title": "盐湖城 · 西黄石镇",
+      "summary": "从 Riverside 打车前往 LAX，搭乘 DL1434 到盐湖城；随后自驾北上，傍晚抵达西黄石镇。",
+      "stops": [
+        "riverside",
+        "lax",
+        "slc",
+        "west"
+      ],
+      "transport": "打车＋航班＋自驾"
+    },
+    {
+      "date": "2025-09-15",
+      "title": "黄石北环线",
+      "summary": "从西入口进入，沿麦迪逊河谷去诺里斯，再向北到猛犸热泉；下午转向拉马尔山谷，经塔瀑与山间公路折返。",
+      "stops": [
+        "west",
+        "madison",
+        "gibbon",
+        "norris",
+        "meadows",
+        "mammoth",
+        "lamar",
+        "tower",
+        "west"
+      ],
+      "transport": "自驾＋景点步行"
+    },
+    {
+      "date": "2025-09-16",
+      "title": "峡谷 · 湖区 · 地热盆地",
+      "summary": "上午走过峡谷两岸，午后沿湖去西拇指，接着俯瞰大棱镜温泉；傍晚来到老忠实泉与上地热盆地，夜间回到湖区。",
+      "stops": [
+        "west",
+        "canyon",
+        "artist",
+        "lake",
+        "thumb",
+        "prismatic",
+        "faithful"
+      ],
+      "transport": "自驾＋景点步行"
+    },
+    {
+      "date": "2025-09-17",
+      "title": "大提顿 · 杰克逊 · 盐湖城",
+      "summary": "天未亮离开湖区，途经大提顿、杰克逊和爱达荷州山路返回盐湖城；搭乘 DL841 飞回 LAX，再转 FlyAway 与 Metrolink Riverside Line，回到 Riverside–Downtown 站。",
+      "stops": [
+        "lake",
+        "teton",
+        "jackson",
+        "idaho",
+        "slc",
+        "lax",
+        "union",
+        "riverside-station"
+      ],
+      "transport": "自驾＋航班＋巴士＋铁路"
+    }
+  ],
+  "sources": [
+    {
+      "title": "美国国家公园管理局 · 黄石官方地图",
+      "url": "https://www.nps.gov/yell/planyourvisit/maps.htm"
+    },
+    {
+      "title": "NPS · 大棱镜温泉观景步道",
+      "url": "https://www.nps.gov/thingstodo/yell-trail-grand-prismatic-overlook.htm"
+    },
+    {
+      "title": "LAX · FlyAway 联合车站接驳",
+      "url": "https://www.flylax.com/flyaway-bus/union-station"
+    },
+    {
+      "title": "Metrolink · Riverside Downtown",
+      "url": "https://metrolinktrains.com/rider-info/general-info/stations/riverside---downtown/"
+    }
+  ],
+  "cover": "images/yellowstone/y425-large.webp",
+  "homeBase": "Riverside",
+  "overviewCoordinates": [
+    44.73,
+    -110.7
+  ],
+  "mapTransportLabel": "自驾路线",
+  "focusLabel": "园区细看",
+  "essays": [
+    {
+      "id": "essay-10",
+      "title": "",
+      "file": "essay.md"
+    }
+  ]
+}

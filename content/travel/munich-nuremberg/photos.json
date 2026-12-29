@@ -1,0 +1,442 @@
+[
+  {
+    "id": "munich-nuremberg-p-3acf88f4e167",
+    "key": "20251218-munich-nuremberg-0017",
+    "stop": "muc",
+    "caption": "抵达后乘车进入慕尼黑",
+    "date": "2025-12-18",
+    "time": "08:59",
+    "small": "images/munich-nuremberg/p-3acf88f4e167-small.webp",
+    "large": "images/munich-nuremberg/p-3acf88f4e167-large.webp",
+    "locationLabel": "机场至慕尼黑市区途中",
+    "width": 4096,
+    "height": 3072,
+    "inTransit": true
+  },
+  {
+    "id": "munich-nuremberg-p-4703a7871bb8",
+    "key": "20251218-munich-nuremberg-0028",
+    "stop": "residenz",
+    "caption": "王宫里装饰繁复的长廊",
+    "date": "2025-12-18",
+    "time": "12:35",
+    "small": "images/munich-nuremberg/p-4703a7871bb8-small.webp",
+    "large": "images/munich-nuremberg/p-4703a7871bb8-large.webp",
+    "mapCoordinates": [
+      48.141,
+      11.579
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "munich-nuremberg-p-5cadfcd4820f",
+    "key": "20251218-munich-nuremberg-0044",
+    "stop": "residenz",
+    "caption": "白色长廊与窗外的光",
+    "date": "2025-12-18",
+    "time": "13:22",
+    "small": "images/munich-nuremberg/p-5cadfcd4820f-small.webp",
+    "large": "images/munich-nuremberg/p-5cadfcd4820f-large.webp",
+    "mapCoordinates": [
+      48.141,
+      11.579
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "munich-nuremberg-p-8c3e3068f174",
+    "key": "20251218-munich-nuremberg-0049",
+    "stop": "residenz",
+    "caption": "王宫厅室的纹样与地板",
+    "date": "2025-12-18",
+    "time": "13:36",
+    "small": "images/munich-nuremberg/p-8c3e3068f174-small.webp",
+    "large": "images/munich-nuremberg/p-8c3e3068f174-large.webp",
+    "mapCoordinates": [
+      48.142,
+      11.578
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "munich-nuremberg-p-1331f53e5d12",
+    "key": "20251218-munich-nuremberg-0060",
+    "stop": "residenz",
+    "caption": "色彩丰富的王宫大厅",
+    "date": "2025-12-18",
+    "time": "14:05",
+    "small": "images/munich-nuremberg/p-1331f53e5d12-small.webp",
+    "large": "images/munich-nuremberg/p-1331f53e5d12-large.webp",
+    "mapCoordinates": [
+      48.141,
+      11.579
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "munich-nuremberg-p-2dd7187305f6",
+    "key": "20251218-munich-nuremberg-0065",
+    "stop": "max-joseph",
+    "caption": "老城里的热甜点",
+    "date": "2025-12-18",
+    "time": "17:35",
+    "small": "images/munich-nuremberg/p-2dd7187305f6-small.webp",
+    "large": "images/munich-nuremberg/p-2dd7187305f6-large.webp",
+    "mapCoordinates": [
+      48.138,
+      11.576
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "munich-nuremberg-p-5f67848ef212",
+    "key": "20251218-munich-nuremberg-0076",
+    "stop": "max-joseph",
+    "caption": "夜间的马克斯约瑟夫广场",
+    "date": "2025-12-18",
+    "time": "19:22",
+    "small": "images/munich-nuremberg/p-5f67848ef212-small.webp",
+    "large": "images/munich-nuremberg/p-5f67848ef212-large.webp",
+    "mapCoordinates": [
+      48.14,
+      11.577
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "munich-nuremberg-p-342ff79b44e2",
+    "key": "20251218-munich-nuremberg-0081",
+    "stop": "old-town",
+    "caption": "圣诞集市上的一杯热红酒",
+    "date": "2025-12-18",
+    "time": "19:44",
+    "small": "images/munich-nuremberg/p-342ff79b44e2-small.webp",
+    "large": "images/munich-nuremberg/p-342ff79b44e2-large.webp",
+    "mapCoordinates": [
+      48.139,
+      11.576
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "munich-nuremberg-p-c3cd621fca6c",
+    "key": "20251218-munich-nuremberg-0087",
+    "stop": "munich-station",
+    "caption": "乘 ICE 前往纽伦堡",
+    "date": "2025-12-19",
+    "time": "09:53",
+    "small": "images/munich-nuremberg/p-c3cd621fca6c-small.webp",
+    "large": "images/munich-nuremberg/p-c3cd621fca6c-large.webp",
+    "mapCoordinates": [
+      48.141,
+      11.559
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "munich-nuremberg-p-a39ba9ccaebd",
+    "key": "20251218-munich-nuremberg-0104",
+    "stop": "nuremberg-station",
+    "caption": "走出纽伦堡中央车站",
+    "date": "2025-12-19",
+    "time": "11:30",
+    "small": "images/munich-nuremberg/p-a39ba9ccaebd-small.webp",
+    "large": "images/munich-nuremberg/p-a39ba9ccaebd-large.webp",
+    "mapCoordinates": [
+      49.447,
+      11.082
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "munich-nuremberg-p-cfd520eeb662",
+    "key": "20251218-munich-nuremberg-0109",
+    "stop": "old-nuremberg",
+    "caption": "穿过老城的城墙与门洞",
+    "date": "2025-12-19",
+    "time": "11:50",
+    "small": "images/munich-nuremberg/p-cfd520eeb662-small.webp",
+    "large": "images/munich-nuremberg/p-cfd520eeb662-large.webp",
+    "mapCoordinates": [
+      49.448,
+      11.08
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "munich-nuremberg-frame-fba42d502a55",
+    "key": "fba42d502a55",
+    "stop": "castle",
+    "caption": "皇帝堡上展开的纽伦堡老城",
+    "date": "2025-12-19",
+    "time": "",
+    "videoFrame": true,
+    "small": "images/munich-nuremberg/frame-fba42d502a55-small.webp",
+    "large": "images/munich-nuremberg/frame-fba42d502a55-large.webp",
+    "mapCoordinates": [
+      49.458,
+      11.077
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "munich-nuremberg-p-3e28205c8f6e",
+    "key": "20251218-munich-nuremberg-archive-031",
+    "stop": "market",
+    "caption": "圣诞集市上方的圣婴像与灯饰",
+    "date": "2025-12-19",
+    "time": "",
+    "small": "images/munich-nuremberg/p-3e28205c8f6e-small.webp",
+    "large": "images/munich-nuremberg/p-3e28205c8f6e-large.webp",
+    "mapCoordinates": [
+      49.454,
+      11.078
+    ],
+    "mapLocationType": "place",
+    "width": 5184,
+    "height": 3456
+  },
+  {
+    "id": "munich-nuremberg-p-cccfda7df936",
+    "key": "20251218-munich-nuremberg-archive-017",
+    "stop": "old-nuremberg",
+    "caption": "纽伦堡老城倒映在佩格尼茨河上",
+    "date": "2025-12-19",
+    "time": "",
+    "small": "images/munich-nuremberg/p-cccfda7df936-small.webp",
+    "large": "images/munich-nuremberg/p-cccfda7df936-large.webp",
+    "mapCoordinates": [
+      49.448,
+      11.08
+    ],
+    "mapLocationType": "place",
+    "width": 5184,
+    "height": 3456
+  },
+  {
+    "id": "munich-nuremberg-p-b7f9ac97da92",
+    "key": "20251218-munich-nuremberg-0120",
+    "stop": "lorenz",
+    "caption": "圣劳伦茨教堂高耸的拱顶",
+    "date": "2025-12-19",
+    "time": "13:23",
+    "small": "images/munich-nuremberg/p-b7f9ac97da92-small.webp",
+    "large": "images/munich-nuremberg/p-b7f9ac97da92-large.webp",
+    "mapCoordinates": [
+      49.451,
+      11.079
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "munich-nuremberg-p-4037293034a5",
+    "key": "20251218-munich-nuremberg-0131",
+    "stop": "market",
+    "caption": "纽伦堡的圣诞集市",
+    "date": "2025-12-19",
+    "time": "13:46",
+    "small": "images/munich-nuremberg/p-4037293034a5-small.webp",
+    "large": "images/munich-nuremberg/p-4037293034a5-large.webp",
+    "mapCoordinates": [
+      49.455,
+      11.078
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "munich-nuremberg-p-c7cf528355aa",
+    "key": "20251218-munich-nuremberg-0136",
+    "stop": "castle",
+    "caption": "从皇帝堡远望纽伦堡",
+    "date": "2025-12-19",
+    "time": "13:57",
+    "small": "images/munich-nuremberg/p-c7cf528355aa-small.webp",
+    "large": "images/munich-nuremberg/p-c7cf528355aa-large.webp",
+    "mapCoordinates": [
+      49.458,
+      11.077
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "munich-nuremberg-p-a69b2b8698e6",
+    "key": "20251218-munich-nuremberg-0147",
+    "stop": "castle",
+    "caption": "冬日里的皇帝堡外墙",
+    "date": "2025-12-19",
+    "time": "15:21",
+    "small": "images/munich-nuremberg/p-a69b2b8698e6-small.webp",
+    "large": "images/munich-nuremberg/p-a69b2b8698e6-large.webp",
+    "mapCoordinates": [
+      49.458,
+      11.077
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "munich-nuremberg-p-40fb03ccd9ce",
+    "key": "20251218-munich-nuremberg-0158",
+    "stop": "market",
+    "caption": "老城街道上方的圣诞灯光",
+    "date": "2025-12-19",
+    "time": "18:00",
+    "small": "images/munich-nuremberg/p-40fb03ccd9ce-small.webp",
+    "large": "images/munich-nuremberg/p-40fb03ccd9ce-large.webp",
+    "mapCoordinates": [
+      49.449,
+      11.079
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "munich-nuremberg-p-0aa3d260b31c",
+    "key": "20251218-munich-nuremberg-0164",
+    "stop": "bmw",
+    "caption": "晴空下的宝马建筑",
+    "date": "2025-12-20",
+    "time": "10:46",
+    "small": "images/munich-nuremberg/p-0aa3d260b31c-small.webp",
+    "large": "images/munich-nuremberg/p-0aa3d260b31c-large.webp",
+    "mapCoordinates": [
+      48.178,
+      11.557
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "munich-nuremberg-p-2341f6b57d85",
+    "key": "20251218-munich-nuremberg-0179",
+    "stop": "old-town",
+    "caption": "午间的德式面包",
+    "date": "2025-12-20",
+    "time": "12:41",
+    "small": "images/munich-nuremberg/p-2341f6b57d85-small.webp",
+    "large": "images/munich-nuremberg/p-2341f6b57d85-large.webp",
+    "mapCoordinates": [
+      48.139,
+      11.576
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "munich-nuremberg-p-1dfe158078a4",
+    "key": "20251218-munich-nuremberg-0185",
+    "stop": "theatiner",
+    "caption": "铁阿提纳教堂的白色装饰",
+    "date": "2025-12-20",
+    "time": "14:08",
+    "small": "images/munich-nuremberg/p-1dfe158078a4-small.webp",
+    "large": "images/munich-nuremberg/p-1dfe158078a4-large.webp",
+    "mapCoordinates": [
+      48.142,
+      11.578
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "munich-nuremberg-p-d596e1426c1e",
+    "key": "20251218-munich-nuremberg-0190",
+    "stop": "cuvillies",
+    "caption": "屈维利埃剧院的红色包厢",
+    "date": "2025-12-20",
+    "time": "14:22",
+    "small": "images/munich-nuremberg/p-d596e1426c1e-small.webp",
+    "large": "images/munich-nuremberg/p-d596e1426c1e-large.webp",
+    "mapCoordinates": [
+      48.141,
+      11.579
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "munich-nuremberg-p-f6808389b70e",
+    "key": "20251218-munich-nuremberg-0195",
+    "stop": "marien",
+    "caption": "新市政厅的木偶钟",
+    "date": "2025-12-20",
+    "time": "15:03",
+    "small": "images/munich-nuremberg/p-f6808389b70e-small.webp",
+    "large": "images/munich-nuremberg/p-f6808389b70e-large.webp",
+    "mapCoordinates": [
+      48.137,
+      11.576
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "munich-nuremberg-p-3a9d3fb20ec3",
+    "key": "20251218-munich-nuremberg-0200",
+    "stop": "marien",
+    "caption": "玛利亚广场与圣诞集市",
+    "date": "2025-12-20",
+    "time": "15:10",
+    "small": "images/munich-nuremberg/p-3a9d3fb20ec3-small.webp",
+    "large": "images/munich-nuremberg/p-3a9d3fb20ec3-large.webp",
+    "mapCoordinates": [
+      48.137,
+      11.576
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "munich-nuremberg-p-e59c36d3828e",
+    "key": "20251218-munich-nuremberg-0215",
+    "stop": "muc",
+    "caption": "夜间回到慕尼黑机场",
+    "date": "2025-12-20",
+    "time": "18:54",
+    "small": "images/munich-nuremberg/p-e59c36d3828e-small.webp",
+    "large": "images/munich-nuremberg/p-e59c36d3828e-large.webp",
+    "mapCoordinates": [
+      48.354,
+      11.786
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  }
+]

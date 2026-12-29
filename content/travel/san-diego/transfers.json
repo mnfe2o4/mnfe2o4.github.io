@@ -1,0 +1,41 @@
+[
+  {
+    "id": "sd-metrolink-out",
+    "date": "2025-09-22",
+    "mode": "train",
+    "service": "Metrolink · Inland Empire–Orange County Line",
+    "inferred": false,
+    "note": "",
+    "from": "riverside-station",
+    "to": "irvine"
+  },
+  {
+    "id": "san-diego-ground-0",
+    "date": "2025-09-22",
+    "from": "irvine",
+    "to": "santa-fe",
+    "mode": "train",
+    "service": "Pacific Surfliner",
+    "note": ""
+  },
+  {
+    "id": "rev-san-diego-2025-09-24-1",
+    "date": "2025-09-24",
+    "from": "old-town",
+    "to": "irvine",
+    "mode": "train",
+    "service": "Amtrak · Pacific Surfliner",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "rev-san-diego-2025-09-24-2",
+    "date": "2025-09-24",
+    "from": "irvine",
+    "to": "riverside-station",
+    "mode": "train",
+    "service": "Metrolink · Inland Empire–Orange County Line",
+    "note": "",
+    "inferred": false
+  }
+]

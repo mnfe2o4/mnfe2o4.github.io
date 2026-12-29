@@ -1,4 +1,57 @@
-# 寿险精算数学复习笔记
+---
+{
+  "title": "寿险精算数学复习笔记",
+  "date": "2026-06-10",
+  "category": "精算",
+  "tags": [
+    "精算数学",
+    "寿险",
+    "生存模型"
+  ],
+  "status": "复习整理",
+  "order": 40,
+  "math": true,
+  "eyebrow": "Actuarial Notes",
+  "intro": "围绕单生命生存模型、死亡保险、生存年金、净保费、责任准备金与多生命模型整理的一份期末复习笔记。",
+  "description": "整理寿险精算数学中的生存模型、死亡保险、生存年金、净保费与责任准备金要点。",
+  "meta_description": "寿险精算数学复习笔记，涵盖单生命生存模型、死亡保险、生存年金、净保费、责任准备金与多生命模型。",
+  "card_title": "精算学习笔记"
+}
+---
+
+## [文章简介] 这份复习笔记涵盖什么 {#intro}
+
+这份笔记按章节整理了寿险精算数学中最常见的生存模型、死亡保险、生存年金、净保费、责任准备金与多生命模型公式，适合作为期末复习时的提纲。
+
+## [基础约定] 0. 通用符号
+
+寿险精算的核心是把未来随机现金流折现到签单时点，然后取期望。
+
+常用利息符号：
+
+$$
+v=\frac{1}{1+i},\qquad d=\frac{i}{1+i}=1-v,\qquad \delta=\ln(1+i),\qquad v^t=e^{-\delta t}.
+$$
+
+寿命与未来寿命：
+
+$$
+X=\text{新生个体寿命},\qquad T(x)=X-x\mid X>x.
+$$
+
+其中 $T(x)$ 是 $(x)$ 的未来寿命。其整值部分和小数部分记为
+
+$$
+K(x)=\lfloor T(x)\rfloor,\qquad S(x)=T(x)-K(x).
+$$
+
+常用符号约定：
+
+- 上横线，例如 $\bar A$、$\bar a$，通常表示连续模型或死亡即刻给付。
+- 无横线的 $A$、$a$、$\ddot a$，通常表示离散模型。
+- $\ddot a$ 表示期初付年金，$a$ 表示期末付年金。
+- $A^1_{x:\overline{n}|}$ 表示 $n$ 年定期死亡保险；$A_{x:\overline{n}|}$ 表示 $n$ 年生死合险。
+- ${}_nE_x=v^n{}_np_x$ 表示 $n$ 年期纯生存保险的精算现值。
 
 ## 1. 单生命生存模型
 
@@ -329,12 +382,12 @@ $$
 
 | 险种 | 年末给付符号 | 死亡即刻给付符号或说明 |
 |---|---|---|
-| $n$ 年期定期寿险 | $A^1_{x:\overline{n}\vert}$ | $\bar A^1_{x:\overline{n}\vert}$ |
+| $n$ 年期定期寿险 | $A^1_{x:\overline{n}\|}$ | $\bar A^1_{x:\overline{n}\|}$ |
 | 终身寿险 | $A_x$ | $\bar A_x$ |
-| 延期 $m$ 年 $n$ 年期寿险 | ${}_{m\vert n}A_x$ | ${}_{m\vert n}\bar A_x$ |
-| 延期 $m$ 年终身寿险 | ${}_{m\vert}A_x$ | ${}_{m\vert}\bar A_x$ |
+| 延期 $m$ 年 $n$ 年期寿险 | ${}_{m\|n}A_x$ | ${}_{m\|n}\bar A_x$ |
+| 延期 $m$ 年终身寿险 | ${}_{m\|}A_x$ | ${}_{m\|}\bar A_x$ |
 | $n$ 年期生存保险 | ${}_nE_x$ | 生存给付在 $n$ 年末 |
-| $n$ 年期生死合险 | $A_{x:\overline{n}\vert}$ | $\bar A_{x:\overline{n}\vert}$ |
+| $n$ 年期生死合险 | $A_{x:\overline{n}\|}$ | $\bar A_{x:\overline{n}\|}$ |
 
 > 注：${}_nE_x=v^n{}_np_x$ 同时包含贴现因子和生存概率。它在寿险中也可看作 $n$ 年期生存保险的精算现值。
 
@@ -499,9 +552,9 @@ $$
 | 类别 | 连续给付 | 期初给付 | 期末给付 |
 |---|---|---|---|
 | 终身生存年金 | $\bar a_x$ | $\ddot a_x$ | $a_x$ |
-| $n$ 年定期生存年金 | $\bar a_{x:\overline{n}\vert}$ | $\ddot a_{x:\overline{n}\vert}$ | $a_{x:\overline{n}\vert}$ |
-| 延期 $m$ 年终身生存年金 | ${}_{m\vert}\bar a_x$ | ${}_{m\vert}\ddot a_x$ | ${}_{m\vert}a_x$ |
-| 延期 $m$ 年、给付 $n$ 年生存年金 | ${}_{m\vert}\bar a_{x:\overline{n}\vert}$ | ${}_{m\vert}\ddot a_{x:\overline{n}\vert}$ | ${}_{m\vert}a_{x:\overline{n}\vert}$ |
+| $n$ 年定期生存年金 | $\bar a_{x:\overline{n}\|}$ | $\ddot a_{x:\overline{n}\|}$ | $a_{x:\overline{n}\|}$ |
+| 延期 $m$ 年终身生存年金 | ${}_{m\|}\bar a_x$ | ${}_{m\|}\ddot a_x$ | ${}_{m\|}a_x$ |
+| 延期 $m$ 年、给付 $n$ 年生存年金 | ${}_{m\|}\bar a_{x:\overline{n}\|}$ | ${}_{m\|}\ddot a_{x:\overline{n}\|}$ | ${}_{m\|}a_{x:\overline{n}\|}$ |
 
 ### 3.2 基本精算现值
 
@@ -675,12 +728,12 @@ $$
 
 | 类别 | 完全连续 | 半连续：保费年初缴，死亡即刻给付 | 完全离散 |
 |---|---|---|---|
-| 定期寿险 | $\bar P(\bar A^1_{x:\overline{n}\vert})$ | $P(\bar A^1_{x:\overline{n}\vert})$ | $P^1_{x:\overline{n}\vert}$ |
+| 定期寿险 | $\bar P(\bar A^1_{x:\overline{n}\|})$ | $P(\bar A^1_{x:\overline{n}\|})$ | $P^1_{x:\overline{n}\|}$ |
 | 终身寿险 | $\bar P(\bar A_x)$ | $P(\bar A_x)$ | $P_x$ |
-| 两全保险 | $\bar P(\bar A_{x:\overline{n}\vert})$ | $P(\bar A_{x:\overline{n}\vert})$ | $P_{x:\overline{n}\vert}$ |
+| 两全保险 | $\bar P(\bar A_{x:\overline{n}\|})$ | $P(\bar A_{x:\overline{n}\|})$ | $P_{x:\overline{n}\|}$ |
 | 缴费期 $h$ 年终身寿险 | ${}_h\bar P(\bar A_x)$ | ${}_hP(\bar A_x)$ | ${}_hP_x$ |
-| 缴费期 $h$ 年定期寿险 | ${}_h\bar P(\bar A^1_{x:\overline{n}\vert})$ | ${}_hP(\bar A^1_{x:\overline{n}\vert})$ | ${}_hP^1_{x:\overline{n}\vert}$ |
-| 延期终身生存年金保费 | $\bar P({}_{m\vert}\bar a_x)$ | $P({}_{m\vert}\bar a_x)$ | $P({}_{m\vert}\ddot a_x)$ |
+| 缴费期 $h$ 年定期寿险 | ${}_h\bar P(\bar A^1_{x:\overline{n}\|})$ | ${}_hP(\bar A^1_{x:\overline{n}\|})$ | ${}_hP^1_{x:\overline{n}\|}$ |
+| 延期终身生存年金保费 | $\bar P({}_{m\|}\bar a_x)$ | $P({}_{m\|}\bar a_x)$ | $P({}_{m\|}\ddot a_x)$ |
 
 ### 4.4 UDD 假设下的保费关系
 

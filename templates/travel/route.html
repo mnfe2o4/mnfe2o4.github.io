@@ -1,0 +1,72 @@
+<section id="route" class="route-section">
+  <div class="section-title-row">
+    <div><p class="small-eyebrow">THE JOURNEY</p><h2>沿着记忆，再走一遍</h2></div>
+    <p class="section-aside">选择一天，联动地图与照片。</p>
+  </div>
+  <div class="day-controls" role="group" aria-label="选择旅行日期">
+    <button type="button" data-day="all" aria-pressed="true">完整行程</button>
+    {% for day in t.days %}
+    <button type="button" data-day="{{ day.date }}" aria-pressed="false"><span>DAY {{ '%02d'|format(loop.index) }}</span> {{ day.date[5:].replace('-','.') }}</button>
+    {% endfor %}
+  </div>
+  <p id="route-active-summary" class="route-active-summary" aria-live="polite"></p>
+  <div class="route-layout">
+    <div class="route-map-wrap">
+      <div id="trip-map" class="map-canvas trip-map" role="region" aria-label="旅行停留点与路线地图"></div>
+      <div class="map-toolbar">
+        <button type="button" data-map-action="all">全程往返</button>
+        <button type="button" data-map-action="focus">{{ t.get('focusLabel','市区细看') }}</button>
+      </div>
+      <div class="map-photo-control">
+        <button type="button" data-map-action="photos" aria-pressed="true">照片位置</button>
+        <span id="map-photo-hint" aria-live="polite">放大地图查看照片</span>
+      </div>
+      <p class="map-message" aria-live="polite"></p>
+      <div class="map-legend">
+        <span><i class="legend-line"></i>{{ t.get('mapTransportLabel','行程接续') }}</span>
+        {% for mode, label in legends %}<span><i class="legend-line {{ mode }}"></i>{{ label }}</span>{% endfor %}
+      </div>
+      <p class="route-caption">公共交通按线路或途经站点绘制，未记下的具体班次留空。地图仅示意行程，航班连线不代表飞行轨迹。<a href="map-sources.html">线路资料</a></p>
+    </div>
+    <aside class="itinerary-panel" aria-label="行程与地点">
+      {% if t.transfers %}
+      <details id="transit" class="itinerary-fold transfer-fold">
+        <summary><span>往返交通</span><span class="fold-count">{{ t.transfers|length }} 段</span></summary>
+        <div class="fold-body">
+          <table class="transfer-table">
+            <caption class="visually-hidden">往返交通与班次</caption>
+            <thead><tr><th scope="col">日期</th><th scope="col">路段</th><th scope="col">交通 / 班次</th></tr></thead>
+            <tbody>
+              {% for l in t.transfers %}
+              <tr class="transfer-leg">
+                <td><time datetime="{{ l.date }}">{{ l.dateLabel.replace('—',' —') }}</time></td>
+                <td>{{ places[l.from].name }} <span class="route-arrow" aria-hidden="true">→</span> {{ places[l.to].name }}</td>
+                <td>
+                  <span class="transport-tag mode-{{ l.mode }}">{{ modes.get(l.mode,'') }}</span>
+                  <span class="transfer-service">{{ l.service }}</span>
+                  {% if l.get('inferred') %}<small class="transfer-time">接续示意</small>{% endif %}
+                  {% for time in clocks(l) %}<small class="transfer-time">{{ time }}</small>{% endfor %}
+                </td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+          {% if has_flights %}<p class="route-caption">航班采用各机场当地时间。未标注“实际”的时刻取自行程记录，实际起降可能有出入。</p>{% endif %}
+        </div>
+      </details>
+      {% endif %}
+      <h3 class="route-places-heading">路上的停留点</h3>
+      <p id="route-day-summary">点击地点，在地图上定位。</p>
+      <ol class="stop-list">
+        {% for stop in t.stops %}
+        <li data-stop-row="{{ stop.id }}">
+          <button type="button" class="stop-button" data-stop="{{ stop.id }}">
+            <span class="stop-number">{{ '%02d'|format(loop.index) }}</span>
+            <span>{{ stop.name }}<small>{{ stop.english }}</small></span><span aria-hidden="true">↗</span>
+          </button>
+        </li>
+        {% endfor %}
+      </ol>
+    </aside>
+  </div>
+</section>

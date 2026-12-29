@@ -1,0 +1,492 @@
+[
+  {
+    "id": "izu-yokohama-2025-p-ce126469572e",
+    "key": "20250621-izu-yokohama-0077",
+    "stop": "odaiba",
+    "caption": "台场海边的彩虹大桥",
+    "date": "2025-06-21",
+    "time": "19:15",
+    "small": "images/izu-yokohama-2025/p-ce126469572e-small.webp",
+    "large": "images/izu-yokohama-2025/p-ce126469572e-large.webp",
+    "mapCoordinates": [
+      35.627,
+      139.774
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "izu-yokohama-2025-p-6e15548f39e4",
+    "key": "20250621-izu-yokohama-0114",
+    "stop": "atagawa",
+    "caption": "列车沿着伊豆海岸前行",
+    "date": "2025-06-22",
+    "time": "12:01",
+    "small": "images/izu-yokohama-2025/p-6e15548f39e4-small.webp",
+    "large": "images/izu-yokohama-2025/p-6e15548f39e4-large.webp",
+    "locationLabel": "伊豆海岸铁路沿途",
+    "width": 4096,
+    "height": 3072,
+    "inTransit": true
+  },
+  {
+    "id": "izu-yokohama-2025-p-0d45fa316f72",
+    "key": "20250621-izu-yokohama-0149",
+    "stop": "atagawa",
+    "caption": "热川海岸的浪花",
+    "date": "2025-06-22",
+    "time": "15:18",
+    "small": "images/izu-yokohama-2025/p-0d45fa316f72-small.webp",
+    "large": "images/izu-yokohama-2025/p-0d45fa316f72-large.webp",
+    "mapCoordinates": [
+      34.817,
+      139.071
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "izu-yokohama-2025-p-a7532c47f241",
+    "key": "20250621-izu-yokohama-0158",
+    "stop": "atagawa",
+    "caption": "蓝色海面与远处的海岬",
+    "date": "2025-06-22",
+    "time": "16:01",
+    "small": "images/izu-yokohama-2025/p-a7532c47f241-small.webp",
+    "large": "images/izu-yokohama-2025/p-a7532c47f241-large.webp",
+    "mapCoordinates": [
+      34.817,
+      139.071
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "izu-yokohama-2025-p-4c0fd10f5de0",
+    "key": "20250621-izu-yokohama-0185",
+    "stop": "atagawa",
+    "caption": "伊豆海上的日出",
+    "date": "2025-06-23",
+    "time": "04:38",
+    "small": "images/izu-yokohama-2025/p-4c0fd10f5de0-small.webp",
+    "large": "images/izu-yokohama-2025/p-4c0fd10f5de0-large.webp",
+    "mapCoordinates": [
+      34.817,
+      139.071
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-d367111d0258",
+    "key": "20250621-izu-yokohama-0218",
+    "stop": "shirahama",
+    "caption": "白浜海边的红色鸟居",
+    "date": "2025-06-23",
+    "time": "10:37",
+    "small": "images/izu-yokohama-2025/p-d367111d0258-small.webp",
+    "large": "images/izu-yokohama-2025/p-d367111d0258-large.webp",
+    "mapCoordinates": [
+      34.691,
+      138.974
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-frame-9709fd1f4b91",
+    "key": "9709fd1f4b91",
+    "stop": "nesugata",
+    "caption": "从寝姿山看下田港与海上岛屿",
+    "date": "2025-06-23",
+    "time": "14:56",
+    "videoFrame": true,
+    "small": "images/izu-yokohama-2025/frame-9709fd1f4b91-small.webp",
+    "large": "images/izu-yokohama-2025/frame-9709fd1f4b91-large.webp",
+    "mapCoordinates": [
+      34.682,
+      138.954
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "izu-yokohama-2025-frame-a50c5c0746ee",
+    "key": "a50c5c0746ee",
+    "stop": "atagawa",
+    "caption": "热川海岸的日出",
+    "date": "2025-06-23",
+    "time": "04:39",
+    "videoFrame": true,
+    "small": "images/izu-yokohama-2025/frame-a50c5c0746ee-small.webp",
+    "large": "images/izu-yokohama-2025/frame-a50c5c0746ee-large.webp",
+    "mapCoordinates": [
+      34.817,
+      139.071
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "izu-yokohama-2025-p-12c9eaab583e",
+    "key": "20250621-izu-yokohama-archive-010",
+    "stop": "atagawa",
+    "caption": "热川海岸的日出",
+    "date": "2025-06-23",
+    "time": "",
+    "small": "images/izu-yokohama-2025/p-12c9eaab583e-small.webp",
+    "large": "images/izu-yokohama-2025/p-12c9eaab583e-large.webp",
+    "mapCoordinates": [
+      34.817,
+      139.071
+    ],
+    "mapLocationType": "place",
+    "width": 3840,
+    "height": 2160
+  },
+  {
+    "id": "izu-yokohama-2025-p-f9249595f29e",
+    "key": "20250621-izu-yokohama-archive-019",
+    "stop": "shirahama",
+    "caption": "白浜海边的岩岸与夏云",
+    "date": "2025-06-23",
+    "time": "",
+    "small": "images/izu-yokohama-2025/p-f9249595f29e-small.webp",
+    "large": "images/izu-yokohama-2025/p-f9249595f29e-large.webp",
+    "mapCoordinates": [
+      34.691,
+      138.974
+    ],
+    "mapLocationType": "place",
+    "width": 3840,
+    "height": 2160
+  },
+  {
+    "id": "izu-yokohama-2025-p-748f4d93873d",
+    "key": "20250621-izu-yokohama-0251",
+    "stop": "shimoda",
+    "caption": "下田公园的绣球花与港湾",
+    "date": "2025-06-23",
+    "time": "13:49",
+    "small": "images/izu-yokohama-2025/p-748f4d93873d-small.webp",
+    "large": "images/izu-yokohama-2025/p-748f4d93873d-large.webp",
+    "mapCoordinates": [
+      34.67,
+      138.948
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-d43fe5fb1464",
+    "key": "20250621-izu-yokohama-0267",
+    "stop": "shimoda",
+    "caption": "绣球花开满山间步道",
+    "date": "2025-06-23",
+    "time": "13:57",
+    "small": "images/izu-yokohama-2025/p-d43fe5fb1464-small.webp",
+    "large": "images/izu-yokohama-2025/p-d43fe5fb1464-large.webp",
+    "mapCoordinates": [
+      34.67,
+      138.948
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-f21d9744b5fe",
+    "key": "20250621-izu-yokohama-0284",
+    "stop": "shimoda",
+    "caption": "从下田公园的绣球花间望向街区",
+    "date": "2025-06-23",
+    "time": "14:04",
+    "small": "images/izu-yokohama-2025/p-f21d9744b5fe-small.webp",
+    "large": "images/izu-yokohama-2025/p-f21d9744b5fe-large.webp",
+    "mapCoordinates": [
+      34.67,
+      138.948
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "izu-yokohama-2025-p-433dbdd7ef46",
+    "key": "20250621-izu-yokohama-0350",
+    "stop": "atagawa",
+    "caption": "夜路边遇见一只猫",
+    "date": "2025-06-23",
+    "time": "21:31",
+    "small": "images/izu-yokohama-2025/p-433dbdd7ef46-small.webp",
+    "large": "images/izu-yokohama-2025/p-433dbdd7ef46-large.webp",
+    "mapCoordinates": [
+      34.817,
+      139.071
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "izu-yokohama-2025-p-c9e34bdeb03e",
+    "key": "20250621-izu-yokohama-0385",
+    "stop": "kinomiya",
+    "caption": "来宫神社的古树",
+    "date": "2025-06-24",
+    "time": "14:18",
+    "small": "images/izu-yokohama-2025/p-c9e34bdeb03e-small.webp",
+    "large": "images/izu-yokohama-2025/p-c9e34bdeb03e-large.webp",
+    "mapCoordinates": [
+      35.1,
+      139.068
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "izu-yokohama-2025-p-f9a7c22e61a8",
+    "key": "20250621-izu-yokohama-0410",
+    "stop": "atami-castle",
+    "caption": "从热海城一带俯瞰海湾",
+    "date": "2025-06-24",
+    "time": "16:11",
+    "small": "images/izu-yokohama-2025/p-f9a7c22e61a8-small.webp",
+    "large": "images/izu-yokohama-2025/p-f9a7c22e61a8-large.webp",
+    "mapCoordinates": [
+      35.084,
+      139.076
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-1182601b0f89",
+    "key": "20250621-izu-yokohama-0427",
+    "stop": "atami-castle",
+    "caption": "山上的热海城",
+    "date": "2025-06-24",
+    "time": "16:39",
+    "small": "images/izu-yokohama-2025/p-1182601b0f89-small.webp",
+    "large": "images/izu-yokohama-2025/p-1182601b0f89-large.webp",
+    "mapCoordinates": [
+      35.084,
+      139.076
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-b1e52a6a81ad",
+    "key": "20250621-izu-yokohama-0460",
+    "stop": "moa",
+    "caption": "MOA 美术馆的庭园",
+    "date": "2025-06-25",
+    "time": "12:35",
+    "small": "images/izu-yokohama-2025/p-b1e52a6a81ad-small.webp",
+    "large": "images/izu-yokohama-2025/p-b1e52a6a81ad-large.webp",
+    "mapCoordinates": [
+      35.11,
+      139.072
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "izu-yokohama-2025-p-be8ccce88ec2",
+    "key": "20250621-izu-yokohama-0484",
+    "stop": "moa",
+    "caption": "通向美术馆的蓝色扶梯",
+    "date": "2025-06-25",
+    "time": "13:22",
+    "small": "images/izu-yokohama-2025/p-be8ccce88ec2-small.webp",
+    "large": "images/izu-yokohama-2025/p-be8ccce88ec2-large.webp",
+    "mapCoordinates": [
+      35.11,
+      139.072
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "izu-yokohama-2025-p-339aba321137",
+    "key": "20250621-izu-yokohama-0507",
+    "stop": "yokohama-station",
+    "caption": "转往横滨的列车",
+    "date": "2025-06-25",
+    "time": "16:27",
+    "small": "images/izu-yokohama-2025/p-339aba321137-small.webp",
+    "large": "images/izu-yokohama-2025/p-339aba321137-large.webp",
+    "locationLabel": "前往横滨的列车",
+    "width": 3648,
+    "height": 2736,
+    "inTransit": true
+  },
+  {
+    "id": "izu-yokohama-2025-frame-bca3e71255d5",
+    "key": "bca3e71255d5",
+    "stop": "cosmo",
+    "caption": "摩天轮上俯瞰横滨港未来的暮色",
+    "date": "2025-06-25",
+    "time": "19:18",
+    "videoFrame": true,
+    "small": "images/izu-yokohama-2025/frame-bca3e71255d5-small.webp",
+    "large": "images/izu-yokohama-2025/frame-bca3e71255d5-large.webp",
+    "mapCoordinates": [
+      35.455,
+      139.637
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "izu-yokohama-2025-p-7724ee708d4b",
+    "key": "20250621-izu-yokohama-0566",
+    "stop": "redbrick",
+    "caption": "从红砖仓库一带看横滨海边的绿地与城市",
+    "date": "2025-06-26",
+    "time": "11:11",
+    "small": "images/izu-yokohama-2025/p-7724ee708d4b-small.webp",
+    "large": "images/izu-yokohama-2025/p-7724ee708d4b-large.webp",
+    "mapCoordinates": [
+      35.453,
+      139.643
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-c572e9d03c75",
+    "key": "20250621-izu-yokohama-0577",
+    "stop": "chinatown",
+    "caption": "走入横滨中华街",
+    "date": "2025-06-26",
+    "time": "11:52",
+    "small": "images/izu-yokohama-2025/p-c572e9d03c75-small.webp",
+    "large": "images/izu-yokohama-2025/p-c572e9d03c75-large.webp",
+    "mapCoordinates": [
+      35.443,
+      139.646
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "izu-yokohama-2025-p-340b7d309c6a",
+    "key": "20250621-izu-yokohama-0598",
+    "stop": "seabass-area",
+    "caption": "新港码头旁的 Sea Bass 水上巴士",
+    "date": "2025-06-26",
+    "time": "15:11",
+    "small": "images/izu-yokohama-2025/p-340b7d309c6a-small.webp",
+    "large": "images/izu-yokohama-2025/p-340b7d309c6a-large.webp",
+    "mapCoordinates": [
+      35.459,
+      139.642
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-eca01867edda",
+    "key": "20250621-izu-yokohama-0619",
+    "stop": "king",
+    "caption": "横滨关内的街景与旧建筑",
+    "date": "2025-06-26",
+    "time": "16:14",
+    "small": "images/izu-yokohama-2025/p-eca01867edda-small.webp",
+    "large": "images/izu-yokohama-2025/p-eca01867edda-large.webp",
+    "mapCoordinates": [
+      35.448,
+      139.643
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-0699ea073ffa",
+    "key": "20250621-izu-yokohama-0640",
+    "stop": "osambashi",
+    "caption": "横滨海港的日落",
+    "date": "2025-06-26",
+    "time": "18:44",
+    "small": "images/izu-yokohama-2025/p-0699ea073ffa-small.webp",
+    "large": "images/izu-yokohama-2025/p-0699ea073ffa-large.webp",
+    "mapCoordinates": [
+      35.452,
+      139.648
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-770aba7a825f",
+    "key": "20250621-izu-yokohama-0650",
+    "stop": "osambashi",
+    "caption": "夕阳映红了海边的建筑",
+    "date": "2025-06-26",
+    "time": "18:54",
+    "small": "images/izu-yokohama-2025/p-770aba7a825f-small.webp",
+    "large": "images/izu-yokohama-2025/p-770aba7a825f-large.webp",
+    "mapCoordinates": [
+      35.452,
+      139.648
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "izu-yokohama-2025-p-72504e47f808",
+    "key": "20250621-izu-yokohama-0667",
+    "stop": "landmark",
+    "caption": "从高处俯瞰港未来",
+    "date": "2025-06-27",
+    "time": "11:27",
+    "small": "images/izu-yokohama-2025/p-72504e47f808-small.webp",
+    "large": "images/izu-yokohama-2025/p-72504e47f808-large.webp",
+    "mapCoordinates": [
+      35.454,
+      139.632
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "izu-yokohama-2025-p-c081bd9382ea",
+    "key": "20250621-izu-yokohama-0676",
+    "stop": "landmark",
+    "caption": "横滨海湾与城市交织",
+    "date": "2025-06-27",
+    "time": "12:35",
+    "small": "images/izu-yokohama-2025/p-c081bd9382ea-small.webp",
+    "large": "images/izu-yokohama-2025/p-c081bd9382ea-large.webp",
+    "mapCoordinates": [
+      35.454,
+      139.632
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  }
+]

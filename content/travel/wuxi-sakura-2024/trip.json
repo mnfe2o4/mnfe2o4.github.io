@@ -1,0 +1,93 @@
+{
+  "title": "无锡 · 鼋头渚",
+  "english": "WUXI / YUANTOUZHU",
+  "country": "中国",
+  "dateStart": "2024-03-23",
+  "dateEnd": "2024-03-23",
+  "intro": "春日的太湖、帆影与鼋头渚的樱花，从白天看到夜晚。",
+  "id": "wuxi-sakura-2024",
+  "timeZone": "Asia/Shanghai",
+  "region": "中国",
+  "transportLabel": "铁路 · 公交 · 游船",
+  "quote": "春日的太湖、帆影与鼋头渚的樱花，从白天看到夜晚。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "yuantou",
+      "name": "鼋头渚",
+      "english": "Yuantouzhu",
+      "coordinates": [
+        31.514,
+        120.223
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "wuxi-station",
+      "name": "无锡站",
+      "english": "Wuxi Railway Station",
+      "coordinates": [
+        31.5898087,
+        120.3018066
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shanghai-station",
+      "name": "上海站",
+      "coordinates": [
+        31.2515568,
+        121.4511645
+      ],
+      "note": "",
+      "english": "上海站"
+    },
+    {
+      "id": "taihu-fairyland",
+      "name": "太湖仙岛",
+      "coordinates": [
+        31.521726,
+        120.1884098
+      ],
+      "note": "",
+      "english": "太湖仙岛"
+    }
+  ],
+  "days": [
+    {
+      "date": "2024-03-23",
+      "title": "鼋头渚 · 太湖樱花",
+      "summary": "从无锡中央车站搭 1 路去鼋头渚，游园、乘船，入夜后赏夜樱。散场后搭晚间专线离开景区，回到无锡站乘车返沪。",
+      "stops": [
+        "shanghai-station",
+        "wuxi-station",
+        "yuantou",
+        "taihu-fairyland",
+        "wuxi-station",
+        "shanghai-station"
+      ],
+      "transport": "铁路、公交、游船"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20240323-wuxi-0227",
+  "overviewCoordinates": [
+    31.514,
+    120.223
+  ],
+  "dateLabel": "2024.03.23 — 03.23",
+  "mapFocus": [
+    [
+      31.499,
+      120.203
+    ],
+    [
+      31.604,
+      120.322
+    ]
+  ],
+  "mapTransportLabel": "铁路 · 公交 · 游船"
+}

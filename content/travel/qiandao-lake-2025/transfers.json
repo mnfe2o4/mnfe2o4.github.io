@@ -1,0 +1,40 @@
+[
+  {
+    "id": "qiandao-g7307",
+    "date": "2025-03-28",
+    "from": "hongqiao-station",
+    "to": "station",
+    "mode": "train",
+    "service": "G7307",
+    "note": "",
+    "scheduledDepartureTime": "17:27"
+  },
+  {
+    "id": "qiandao-taxi-2025-03-28",
+    "date": "2025-03-28",
+    "from": "station",
+    "to": "lake",
+    "mode": "taxi",
+    "service": "出租车",
+    "note": "地图仅连到公开湖畔区域。"
+  },
+  {
+    "id": "qiandao-taxi-2025-03-30",
+    "date": "2025-03-30",
+    "from": "lake",
+    "to": "station",
+    "mode": "taxi",
+    "service": "出租车",
+    "note": "地图仅连到公开湖畔区域。"
+  },
+  {
+    "id": "qiandao-g8388",
+    "date": "2025-03-30",
+    "from": "station",
+    "to": "shanghai-south",
+    "mode": "train",
+    "service": "G8388",
+    "note": "",
+    "scheduledDepartureTime": "16:32"
+  }
+]

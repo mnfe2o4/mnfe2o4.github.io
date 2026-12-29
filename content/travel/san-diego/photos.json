@@ -1,0 +1,391 @@
+[
+  {
+    "id": "san-diego-p-fcfe6f5b9ad8",
+    "key": "20250923-san-diego-B0010",
+    "stop": "irvine",
+    "caption": "沿海列车途中，在尔湾站换乘",
+    "date": "2025-09-22",
+    "time": "10:52",
+    "small": "images/san-diego/p-fcfe6f5b9ad8-small.webp",
+    "large": "images/san-diego/p-fcfe6f5b9ad8-large.webp",
+    "mapCoordinates": [
+      33.657,
+      -117.734
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-cb4d8db3847e",
+    "key": "20250923-san-diego-B0022",
+    "stop": "irvine",
+    "caption": "车窗外掠过加州的海岸",
+    "date": "2025-09-22",
+    "time": "11:40",
+    "small": "images/san-diego/p-cb4d8db3847e-small.webp",
+    "large": "images/san-diego/p-cb4d8db3847e-large.webp",
+    "locationLabel": "南下圣迭戈的沿海铁路",
+    "width": 4096,
+    "height": 3072,
+    "inTransit": true
+  },
+  {
+    "id": "san-diego-p-ee3a381961d7",
+    "key": "20250923-san-diego-B0037",
+    "stop": "santa-fe",
+    "caption": "圣菲车站旁的老建筑",
+    "date": "2025-09-22",
+    "time": "13:40",
+    "small": "images/san-diego/p-ee3a381961d7-small.webp",
+    "large": "images/san-diego/p-ee3a381961d7-large.webp",
+    "mapCoordinates": [
+      32.716,
+      -117.169
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-fc6c3048d593",
+    "key": "20250923-san-diego-B0049",
+    "stop": "midway",
+    "caption": "中途岛号旁的胜利之吻雕像",
+    "date": "2025-09-22",
+    "time": "14:01",
+    "small": "images/san-diego/p-fc6c3048d593-small.webp",
+    "large": "images/san-diego/p-fc6c3048d593-large.webp",
+    "mapCoordinates": [
+      32.713,
+      -117.175
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "san-diego-p-3bbd8871562e",
+    "key": "20250923-san-diego-B0055",
+    "stop": "midway",
+    "caption": "航母机库里的舰载机",
+    "date": "2025-09-22",
+    "time": "14:22",
+    "small": "images/san-diego/p-3bbd8871562e-small.webp",
+    "large": "images/san-diego/p-3bbd8871562e-large.webp",
+    "mapCoordinates": [
+      32.714,
+      -117.176
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-ee9808cc68d7",
+    "key": "20250923-san-diego-B0073",
+    "stop": "midway",
+    "caption": "从甲板望向圣迭戈海港",
+    "date": "2025-09-22",
+    "time": "15:27",
+    "small": "images/san-diego/p-ee9808cc68d7-small.webp",
+    "large": "images/san-diego/p-ee9808cc68d7-large.webp",
+    "mapCoordinates": [
+      32.714,
+      -117.174
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-6a503ecd2624",
+    "key": "20250923-san-diego-B0076",
+    "stop": "midway",
+    "caption": "阳光下的飞行甲板与舰载机",
+    "date": "2025-09-22",
+    "time": "15:29",
+    "small": "images/san-diego/p-6a503ecd2624-small.webp",
+    "large": "images/san-diego/p-6a503ecd2624-large.webp",
+    "mapCoordinates": [
+      32.714,
+      -117.174
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-48c93c200afa",
+    "key": "20250923-san-diego-B0094",
+    "stop": "midway",
+    "caption": "甲板边远望海港与跨海大桥",
+    "date": "2025-09-22",
+    "time": "15:54",
+    "small": "images/san-diego/p-48c93c200afa-small.webp",
+    "large": "images/san-diego/p-48c93c200afa-large.webp",
+    "mapCoordinates": [
+      32.714,
+      -117.175
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "san-diego-p-e2d96951eca9",
+    "key": "20250923-san-diego-B0097",
+    "stop": "midway",
+    "caption": "舰内交错的管道与设备",
+    "date": "2025-09-22",
+    "time": "16:03",
+    "small": "images/san-diego/p-e2d96951eca9-small.webp",
+    "large": "images/san-diego/p-e2d96951eca9-large.webp",
+    "mapCoordinates": [
+      32.714,
+      -117.175
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-294c127a0543",
+    "key": "20250923-san-diego-B0106",
+    "stop": "little-italy",
+    "caption": "小意大利街头的傍晚",
+    "date": "2025-09-22",
+    "time": "17:51",
+    "small": "images/san-diego/p-294c127a0543-small.webp",
+    "large": "images/san-diego/p-294c127a0543-large.webp",
+    "mapCoordinates": [
+      32.723,
+      -117.168
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-9f2800638ee8",
+    "key": "20250923-san-diego-0008",
+    "stop": "mission-bay",
+    "caption": "蓝天与米慎湾的水面",
+    "date": "2025-09-23",
+    "time": "10:33",
+    "small": "images/san-diego/p-9f2800638ee8-small.webp",
+    "large": "images/san-diego/p-9f2800638ee8-large.webp",
+    "mapCoordinates": [
+      32.774,
+      -117.241
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-frame-64383e990157",
+    "key": "64383e990157",
+    "stop": "mission-bay",
+    "caption": "海湾边展翅的海鸥",
+    "date": "2025-09-23",
+    "time": "",
+    "videoFrame": true,
+    "small": "images/san-diego/frame-64383e990157-small.webp",
+    "large": "images/san-diego/frame-64383e990157-large.webp",
+    "mapCoordinates": [
+      32.775,
+      -117.252
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "san-diego-p-9b687b913c0f",
+    "key": "20250923-san-diego-0042",
+    "stop": "la-jolla",
+    "caption": "拉霍亚的海湾与岩岸",
+    "date": "2025-09-23",
+    "time": "15:24",
+    "small": "images/san-diego/p-9b687b913c0f-small.webp",
+    "large": "images/san-diego/p-9b687b913c0f-large.webp",
+    "mapCoordinates": [
+      32.85,
+      -117.272
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-a6d99f48f7db",
+    "key": "20250923-san-diego-0049",
+    "stop": "la-jolla",
+    "caption": "从岸边望向弧形海湾",
+    "date": "2025-09-23",
+    "time": "15:36",
+    "small": "images/san-diego/p-a6d99f48f7db-small.webp",
+    "large": "images/san-diego/p-a6d99f48f7db-large.webp",
+    "mapCoordinates": [
+      32.849,
+      -117.269
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-928862d401b9",
+    "key": "20250923-san-diego-0063",
+    "stop": "sunset-cliffs",
+    "caption": "日落崖上的傍晚",
+    "date": "2025-09-23",
+    "time": "17:33",
+    "small": "images/san-diego/p-928862d401b9-small.webp",
+    "large": "images/san-diego/p-928862d401b9-large.webp",
+    "mapCoordinates": [
+      32.733,
+      -117.256
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-fea948208e67",
+    "key": "20250923-san-diego-0090",
+    "stop": "sunset-cliffs",
+    "caption": "太阳落在海平面上",
+    "date": "2025-09-23",
+    "time": "18:36",
+    "small": "images/san-diego/p-fea948208e67-small.webp",
+    "large": "images/san-diego/p-fea948208e67-large.webp",
+    "mapCoordinates": [
+      32.719,
+      -117.257
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-c2df3b4d4fc3",
+    "key": "20250923-san-diego-0104",
+    "stop": "sd-point-loma-bbq",
+    "caption": "Phil’s BBQ 的烤排骨和薯条",
+    "date": "2025-09-23",
+    "time": "19:47",
+    "small": "images/san-diego/p-c2df3b4d4fc3-small.webp",
+    "large": "images/san-diego/p-c2df3b4d4fc3-large.webp",
+    "mapCoordinates": [
+      32.755,
+      -117.216
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-a2bfd1f5c981",
+    "key": "20250923-san-diego-0108",
+    "stop": "old-town",
+    "caption": "走进老城街区",
+    "date": "2025-09-24",
+    "time": "10:02",
+    "small": "images/san-diego/p-a2bfd1f5c981-small.webp",
+    "large": "images/san-diego/p-a2bfd1f5c981-large.webp",
+    "mapCoordinates": [
+      32.755,
+      -117.196
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-b588e0e08a6b",
+    "key": "20250923-san-diego-0113",
+    "stop": "old-town",
+    "caption": "老城里的红砖小屋",
+    "date": "2025-09-24",
+    "time": "10:23",
+    "small": "images/san-diego/p-b588e0e08a6b-small.webp",
+    "large": "images/san-diego/p-b588e0e08a6b-large.webp",
+    "mapCoordinates": [
+      32.754,
+      -117.194
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-484d95d5b881",
+    "key": "20250923-san-diego-0115",
+    "stop": "old-town",
+    "caption": "绿树环绕的历史建筑",
+    "date": "2025-09-24",
+    "time": "10:31",
+    "small": "images/san-diego/p-484d95d5b881-small.webp",
+    "large": "images/san-diego/p-484d95d5b881-large.webp",
+    "mapCoordinates": [
+      32.754,
+      -117.193
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-fb71ecd0ff5c",
+    "key": "20250923-san-diego-0121",
+    "stop": "old-town",
+    "caption": "阳光下的老城庭院",
+    "date": "2025-09-24",
+    "time": "10:35",
+    "small": "images/san-diego/p-fb71ecd0ff5c-small.webp",
+    "large": "images/san-diego/p-fb71ecd0ff5c-large.webp",
+    "mapCoordinates": [
+      32.754,
+      -117.194
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-cb646f18179f",
+    "key": "20250923-san-diego-0134",
+    "stop": "old-town",
+    "caption": "老城午餐",
+    "date": "2025-09-24",
+    "time": "11:19",
+    "small": "images/san-diego/p-cb646f18179f-small.webp",
+    "large": "images/san-diego/p-cb646f18179f-large.webp",
+    "mapCoordinates": [
+      32.752,
+      -117.197
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-diego-p-938af0f6aa3a",
+    "key": "20250923-san-diego-0139",
+    "stop": "old-town",
+    "caption": "返程的 Pacific Surfliner",
+    "date": "2025-09-24",
+    "time": "14:14",
+    "small": "images/san-diego/p-938af0f6aa3a-small.webp",
+    "large": "images/san-diego/p-938af0f6aa3a-large.webp",
+    "mapCoordinates": [
+      32.755,
+      -117.196
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "id": "xiamen-2023-p-0db9b2003116",
+    "key": "20230730-xiamen-0044",
+    "stop": "coast",
+    "caption": "进城途中经过海湾",
+    "date": "2023-07-30",
+    "time": "16:59",
+    "small": "images/xiamen-2023/p-0db9b2003116-small.webp",
+    "large": "images/xiamen-2023/p-0db9b2003116-large.webp",
+    "locationLabel": "厦门进城途中",
+    "width": 4096,
+    "height": 3072,
+    "inTransit": true
+  },
+  {
+    "id": "xiamen-2023-p-bd1ed159fed8",
+    "key": "20230730-xiamen-0127",
+    "stop": "coast",
+    "caption": "绿树围绕的城市水面",
+    "date": "2023-07-31",
+    "time": "13:14",
+    "small": "images/xiamen-2023/p-bd1ed159fed8-small.webp",
+    "large": "images/xiamen-2023/p-bd1ed159fed8-large.webp",
+    "mapCoordinates": [
+      24.471,
+      118.074
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "xiamen-2023-p-b2a2aa6eb827",
+    "key": "20230730-xiamen-0137",
+    "stop": "coast",
+    "caption": "海滨步道与远处的厦门",
+    "date": "2023-07-31",
+    "time": "13:41",
+    "small": "images/xiamen-2023/p-b2a2aa6eb827-small.webp",
+    "large": "images/xiamen-2023/p-b2a2aa6eb827-large.webp",
+    "mapCoordinates": [
+      24.477,
+      118.07
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "xiamen-2023-p-6d012159fabc",
+    "key": "20230730-xiamen-0158",
+    "stop": "jimei",
+    "caption": "集美海岸边的绿地",
+    "date": "2023-07-31",
+    "time": "14:57",
+    "small": "images/xiamen-2023/p-6d012159fabc-small.webp",
+    "large": "images/xiamen-2023/p-6d012159fabc-large.webp",
+    "mapCoordinates": [
+      24.568,
+      118.085
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "xiamen-2023-p-1a3e7ee8d5f6",
+    "key": "20230730-xiamen-0178",
+    "stop": "jimei",
+    "caption": "集美校园的红瓦与石墙",
+    "date": "2023-07-31",
+    "time": "16:13",
+    "small": "images/xiamen-2023/p-1a3e7ee8d5f6-small.webp",
+    "large": "images/xiamen-2023/p-1a3e7ee8d5f6-large.webp",
+    "mapCoordinates": [
+      24.577,
+      118.088
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "xiamen-2023-p-04ea1fe59dcb",
+    "key": "20230730-xiamen-0251",
+    "stop": "garden",
+    "caption": "植物园里的仙人掌与多肉植物",
+    "date": "2023-08-01",
+    "time": "09:52",
+    "small": "images/xiamen-2023/p-04ea1fe59dcb-small.webp",
+    "large": "images/xiamen-2023/p-04ea1fe59dcb-large.webp",
+    "mapCoordinates": [
+      24.452,
+      118.096
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "xiamen-2023-p-d1d4361b0190",
+    "key": "20230730-xiamen-0293",
+    "stop": "garden",
+    "caption": "热带植物掩映的园林步道",
+    "date": "2023-08-01",
+    "time": "10:49",
+    "small": "images/xiamen-2023/p-d1d4361b0190-small.webp",
+    "large": "images/xiamen-2023/p-d1d4361b0190-large.webp",
+    "mapCoordinates": [
+      24.455,
+      118.092
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "xiamen-2023-p-37768b98153d",
+    "key": "20230730-xiamen-0334",
+    "stop": "gulangyu",
+    "caption": "鼓浪屿的街角建筑",
+    "date": "2023-08-01",
+    "time": "14:22",
+    "small": "images/xiamen-2023/p-37768b98153d-small.webp",
+    "large": "images/xiamen-2023/p-37768b98153d-large.webp",
+    "mapCoordinates": [
+      24.447,
+      118.067
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "xiamen-2023-p-39e12eddb5a0",
+    "key": "20230730-xiamen-0355",
+    "stop": "gulangyu",
+    "caption": "绿树间的砖墙与老建筑",
+    "date": "2023-08-01",
+    "time": "15:01",
+    "small": "images/xiamen-2023/p-39e12eddb5a0-small.webp",
+    "large": "images/xiamen-2023/p-39e12eddb5a0-large.webp",
+    "mapCoordinates": [
+      24.447,
+      118.067
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "xiamen-2023-p-90e61feba2cc",
+    "key": "20230730-xiamen-0418",
+    "stop": "gulangyu",
+    "caption": "海面上的一线日光",
+    "date": "2023-08-01",
+    "time": "17:38",
+    "small": "images/xiamen-2023/p-90e61feba2cc-small.webp",
+    "large": "images/xiamen-2023/p-90e61feba2cc-large.webp",
+    "mapCoordinates": [
+      24.447,
+      118.067
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "xiamen-2023-p-c0341a68ec39",
+    "key": "20230730-xiamen-0470",
+    "stop": "huangcuo",
+    "caption": "黄厝海滩的清晨",
+    "date": "2023-08-02",
+    "time": "05:58",
+    "small": "images/xiamen-2023/p-c0341a68ec39-small.webp",
+    "large": "images/xiamen-2023/p-c0341a68ec39-large.webp",
+    "mapCoordinates": [
+      24.451,
+      118.166
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "xiamen-2023-p-3bf803ec130a",
+    "key": "20230730-xiamen-0486",
+    "stop": "huangcuo",
+    "caption": "日出时分的沙滩与海面",
+    "date": "2023-08-02",
+    "time": "06:10",
+    "small": "images/xiamen-2023/p-3bf803ec130a-small.webp",
+    "large": "images/xiamen-2023/p-3bf803ec130a-large.webp",
+    "mapCoordinates": [
+      24.451,
+      118.166
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "xiamen-2023-p-e94cf603155f",
+    "key": "20230730-xiamen-0592",
+    "stop": "island-road",
+    "caption": "海边夜幕中的月亮",
+    "date": "2023-08-02",
+    "time": "19:53",
+    "small": "images/xiamen-2023/p-e94cf603155f-small.webp",
+    "large": "images/xiamen-2023/p-e94cf603155f-large.webp",
+    "mapCoordinates": [
+      24.496,
+      118.195
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "xiamen-2023-p-6c1deb2b935e",
+    "key": "20230730-xiamen-0637",
+    "stop": "xiamen-north",
+    "caption": "返程列车窗外的暮色",
+    "date": "2023-08-03",
+    "time": "18:44",
+    "small": "images/xiamen-2023/p-6c1deb2b935e-small.webp",
+    "large": "images/xiamen-2023/p-6c1deb2b935e-large.webp",
+    "locationLabel": "返程列车沿途",
+    "width": 4096,
+    "height": 3072,
+    "inTransit": true
+  }
+]

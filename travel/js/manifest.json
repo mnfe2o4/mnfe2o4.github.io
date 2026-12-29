@@ -1,0 +1,8 @@
+[
+  "js/shared.js",
+  "js/basemap.js",
+  "js/overview.js",
+  "js/trip-map.js",
+  "js/gallery.js",
+  "travel.js"
+]

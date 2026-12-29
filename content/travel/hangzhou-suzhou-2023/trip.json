@@ -1,0 +1,208 @@
+{
+  "title": "杭州 · 苏州",
+  "english": "HANGZHOU & SUZHOU",
+  "country": "中国",
+  "dateStart": "2023-08-10",
+  "dateEnd": "2023-08-13",
+  "intro": "西湖与西溪的水色，接着是苏州园林、夜游与博物馆。",
+  "id": "hangzhou-suzhou-2023",
+  "timeZone": "Asia/Shanghai",
+  "region": "中国",
+  "transportLabel": "铁路 · 地铁 · 出租车 · 共享单车 · 游船",
+  "quote": "西湖与西溪的水色，接着是苏州园林、夜游与博物馆。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "westlake",
+      "name": "西湖",
+      "english": "西湖",
+      "coordinates": [
+        30.243,
+        120.143
+      ],
+      "note": ""
+    },
+    {
+      "id": "xixi",
+      "name": "西溪湿地",
+      "english": "西溪湿地",
+      "coordinates": [
+        30.273,
+        120.068
+      ],
+      "note": ""
+    },
+    {
+      "id": "hangzhou-east",
+      "name": "杭州东站",
+      "english": "杭州东站",
+      "coordinates": [
+        30.2935486,
+        120.2082034
+      ],
+      "note": ""
+    },
+    {
+      "id": "suzhou",
+      "name": "苏州",
+      "english": "苏州",
+      "coordinates": [
+        31.298,
+        120.585
+      ],
+      "note": ""
+    },
+    {
+      "id": "jingsi",
+      "name": "静思园",
+      "english": "静思园",
+      "coordinates": [
+        31.162,
+        120.684
+      ],
+      "note": ""
+    },
+    {
+      "id": "night-garden",
+      "name": "拙政园",
+      "english": "Humble Administrator's Garden",
+      "coordinates": [
+        31.3264725,
+        120.6247266
+      ],
+      "note": ""
+    },
+    {
+      "id": "museum",
+      "name": "苏州博物馆",
+      "english": "苏州博物馆",
+      "coordinates": [
+        31.326,
+        120.626
+      ],
+      "note": ""
+    },
+    {
+      "id": "suzhou-station",
+      "name": "苏州站",
+      "english": "苏州站",
+      "coordinates": [
+        31.3318827,
+        120.6066762
+      ],
+      "note": ""
+    },
+    {
+      "id": "shanghai-hongqiao",
+      "name": "上海虹桥站",
+      "coordinates": [
+        31.1959782,
+        121.3162004
+      ],
+      "note": "",
+      "english": "上海虹桥站"
+    },
+    {
+      "id": "shanghai-station",
+      "name": "上海站",
+      "coordinates": [
+        31.2515568,
+        121.4511645
+      ],
+      "note": "",
+      "english": "上海站"
+    },
+    {
+      "id": "pangjin-road",
+      "name": "庞金路站",
+      "english": "Pangjin Lu Metro Station",
+      "coordinates": [
+        31.13963,
+        120.6752
+      ],
+      "note": ""
+    },
+    {
+      "id": "westlake-north",
+      "name": "西湖北岸湖滨一带",
+      "english": "West Lake · Lakeside",
+      "coordinates": [
+        30.262,
+        120.154
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2023-08-10",
+      "title": "西湖",
+      "summary": "沿湖看水面与园林，在荷叶和柳荫间散步。",
+      "stops": [
+        "shanghai-hongqiao",
+        "hangzhou-east",
+        "westlake"
+      ],
+      "transport": "铁路、地铁、游船"
+    },
+    {
+      "date": "2023-08-11",
+      "title": "西溪 · 苏州",
+      "summary": "午后从西溪湿地南侧搭 3 号线回城，又到西湖边走了走。傍晚到杭州东站乘 G7314 去苏州，再转 4 号线到庞金路，换共享单车。",
+      "stops": [
+        "xixi",
+        "westlake-north",
+        "hangzhou-east",
+        "suzhou-station",
+        "pangjin-road"
+      ],
+      "transport": "地铁、铁路、共享单车"
+    },
+    {
+      "date": "2023-08-12",
+      "title": "静思园 · 拙政园夜色",
+      "summary": "白天到静思园，夜里走进拙政园看灯影与园林。",
+      "stops": [
+        "jingsi",
+        "night-garden"
+      ],
+      "transport": "出租车、步行"
+    },
+    {
+      "date": "2023-08-13",
+      "title": "苏州博物馆 · 返程",
+      "summary": "参观苏州博物馆，午后前往苏州站返程。",
+      "stops": [
+        "museum",
+        "suzhou-station",
+        "shanghai-station"
+      ],
+      "transport": "出租车、铁路"
+    }
+  ],
+  "sources": [
+    {
+      "title": "苏州市园林局：静思园",
+      "url": "https://ylj.suzhou.gov.cn/szsylj/ylml/201912/34aa03c0b8b04031aa5d45d12bcab174.shtml"
+    }
+  ],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20230812-suzhou-0138",
+  "overviewCoordinates": [
+    30.243,
+    120.143
+  ],
+  "dateLabel": "2023.08.10 — 08.13",
+  "mapFocus": [
+    [
+      30.227999999999998,
+      120.048
+    ],
+    [
+      31.341,
+      120.704
+    ]
+  ],
+  "mapTransportLabel": "铁路 · 地铁 · 出租车 · 共享单车 · 游船"
+}

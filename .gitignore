@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+.DS_Store
+Thumbs.db
+.env
+Camera/
+*.dng
+*.heic
+*.mp4
+*.mov
+*.gpx
+*.kml
+*.kmz
+data/private/
+private/

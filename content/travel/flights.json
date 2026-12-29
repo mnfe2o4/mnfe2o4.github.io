@@ -1,0 +1,400 @@
+{
+  "y-flight-out": {
+    "date": "2025-09-14",
+    "service": "DL1434",
+    "note": "到达盐湖城后，转为自驾。",
+    "status": "confirmed",
+    "departureTime": "09:55",
+    "arrivalDate": "2025-09-14",
+    "arrivalTime": "12:49",
+    "departureTerminal": "T3",
+    "arrivalTerminal": "M"
+  },
+  "y-flight-back": {
+    "date": "2025-09-17",
+    "service": "DL841",
+    "note": "飞回洛杉矶，继续转乘地面交通。",
+    "status": "confirmed",
+    "departureTime": "15:22",
+    "arrivalDate": "2025-09-17",
+    "arrivalTime": "16:20",
+    "departureTerminal": "M",
+    "arrivalTerminal": "T3"
+  },
+  "v-as1093": {
+    "date": "2025-10-17",
+    "service": "AS1093",
+    "note": "",
+    "status": "confirmed",
+    "departureTime": "18:31",
+    "arrivalDate": "2025-10-17",
+    "arrivalTime": "21:00",
+    "departureTerminal": null,
+    "arrivalTerminal": null,
+    "scheduledDepartureTime": "18:10",
+    "scheduledArrivalTime": "21:02",
+    "scheduledArrivalDate": "2025-10-17"
+  },
+  "v-as2100": {
+    "date": "2025-10-17",
+    "service": "AS2100",
+    "note": "",
+    "status": "confirmed",
+    "departureTime": "23:46",
+    "arrivalDate": "2025-10-18",
+    "arrivalTime": "00:19",
+    "departureTerminal": "MAIN",
+    "arrivalTerminal": "M",
+    "scheduledDepartureTime": "23:10",
+    "scheduledArrivalTime": "00:10",
+    "scheduledArrivalDate": "2025-10-18"
+  },
+  "v-as2030": {
+    "date": "2025-10-20",
+    "service": "AS2030",
+    "note": "离开温哥华，在西雅图中转。",
+    "status": "confirmed",
+    "departureTime": "15:30",
+    "arrivalDate": "2025-10-20",
+    "arrivalTime": "16:41",
+    "departureTerminal": "M",
+    "arrivalTerminal": "MAIN"
+  },
+  "v-as1224": {
+    "date": "2025-10-20",
+    "service": "AS1224",
+    "note": "当晚返回洛杉矶。",
+    "status": "confirmed",
+    "departureTime": "19:59",
+    "arrivalDate": "2025-10-20",
+    "arrivalTime": "22:48",
+    "departureTerminal": "MAIN",
+    "arrivalTerminal": "T6"
+  },
+  "2024-01-25-9c6217": {
+    "date": "2024-01-25",
+    "service": "9C6217",
+    "note": "",
+    "departureTime": "14:50",
+    "arrivalDate": "2024-01-25",
+    "arrivalTime": "18:40",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T3"
+  },
+  "2024-02-07-9c8792": {
+    "date": "2024-02-07",
+    "service": "9C8792",
+    "note": "",
+    "departureTime": "13:50",
+    "arrivalDate": "2024-02-07",
+    "arrivalTime": "17:00",
+    "departureTerminal": "I",
+    "arrivalTerminal": "T2",
+    "timeLabel": "原记录时刻，非实际起降"
+  },
+  "2024-05-31-hx247": {
+    "date": "2024-05-31",
+    "service": "HX247",
+    "note": "",
+    "departureTime": "16:55",
+    "arrivalDate": "2024-05-31",
+    "arrivalTime": "19:45",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T1"
+  },
+  "2024-06-02-hx246": {
+    "date": "2024-06-02",
+    "service": "HX246",
+    "note": "",
+    "departureTime": "13:45",
+    "arrivalDate": "2024-06-02",
+    "arrivalTime": "16:25",
+    "departureTerminal": "T1",
+    "arrivalTerminal": "T2"
+  },
+  "2024-07-02-9c6825": {
+    "date": "2024-07-02",
+    "service": "9C6825",
+    "note": "",
+    "departureTime": "12:35",
+    "arrivalDate": "2024-07-02",
+    "arrivalTime": "16:00",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T2",
+    "timeLabel": "原记录时刻，非实际起降"
+  },
+  "2024-07-14-mu8634": {
+    "date": "2024-07-14",
+    "service": "MU8634",
+    "note": "",
+    "departureTime": "17:10",
+    "arrivalDate": "2024-07-14",
+    "arrivalTime": "19:10",
+    "departureTerminal": "T3",
+    "arrivalTerminal": "T1"
+  },
+  "2024-11-29-nh976": {
+    "date": "2024-11-29",
+    "service": "NH976",
+    "note": "",
+    "departureTime": "19:05",
+    "arrivalDate": "2024-11-29",
+    "arrivalTime": "22:00",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T1",
+    "timeLabel": "原记录时刻，非实际起降"
+  },
+  "2024-12-02-nh973": {
+    "date": "2024-12-02",
+    "service": "NH973",
+    "note": "",
+    "departureTime": "09:15",
+    "arrivalDate": "2024-12-02",
+    "arrivalTime": "11:15",
+    "departureTerminal": "T1",
+    "arrivalTerminal": "T2"
+  },
+  "2025-02-08-ho1601": {
+    "date": "2025-02-08",
+    "service": "HO1601",
+    "note": "",
+    "departureTime": "08:55",
+    "arrivalDate": "2025-02-08",
+    "arrivalTime": "14:35",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T4"
+  },
+  "2025-02-12-ho1602": {
+    "date": "2025-02-12",
+    "service": "HO1602",
+    "note": "",
+    "departureTime": "15:55",
+    "arrivalDate": "2025-02-12",
+    "arrivalTime": "21:00",
+    "departureTerminal": "T4",
+    "arrivalTerminal": "T2"
+  },
+  "2025-04-11-ca157": {
+    "date": "2025-04-11",
+    "service": "CA157",
+    "note": "",
+    "departureTime": "16:20",
+    "arrivalDate": "2025-04-11",
+    "arrivalTime": "20:40",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T1"
+  },
+  "2025-04-13-ca920": {
+    "date": "2025-04-13",
+    "service": "CA920",
+    "note": "",
+    "departureTime": "20:00",
+    "arrivalDate": "2025-04-13",
+    "arrivalTime": "22:25",
+    "departureTerminal": "T1",
+    "arrivalTerminal": "T2"
+  },
+  "2025-06-21-nh972": {
+    "date": "2025-06-21",
+    "service": "NH972",
+    "note": "",
+    "departureTime": "08:25",
+    "arrivalDate": "2025-06-21",
+    "arrivalTime": "12:25",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T2"
+  },
+  "2025-06-27-nh971": {
+    "date": "2025-06-27",
+    "service": "NH971",
+    "note": "",
+    "departureTime": "18:35",
+    "arrivalDate": "2025-06-27",
+    "arrivalTime": "20:40",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T2",
+    "timeLabel": "原记录时刻，非实际起降"
+  },
+  "2025-07-21-mu5117": {
+    "date": "2025-07-21",
+    "service": "MU5117",
+    "note": "",
+    "departureTime": "16:00",
+    "arrivalDate": "2025-07-21",
+    "arrivalTime": "18:15",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T2"
+  },
+  "2025-07-24-cz8885": {
+    "date": "2025-07-24",
+    "service": "CZ8885",
+    "note": "",
+    "departureTime": "16:00",
+    "arrivalDate": "2025-07-24",
+    "arrivalTime": "18:20",
+    "departureTerminal": null,
+    "arrivalTerminal": "T2",
+    "timeLabel": "原记录时刻，非实际起降"
+  },
+  "2025-08-26-fm9293": {
+    "date": "2025-08-26",
+    "service": "FM9293",
+    "note": "",
+    "departureTime": "08:45",
+    "arrivalDate": "2025-08-26",
+    "arrivalTime": "11:00",
+    "departureTerminal": "T2",
+    "arrivalTerminal": null,
+    "timeLabel": "原记录时刻，非实际起降"
+  },
+  "2025-08-29-fm9294": {
+    "date": "2025-08-29",
+    "service": "FM9294",
+    "note": "",
+    "departureTime": "20:00",
+    "arrivalDate": "2025-08-29",
+    "arrivalTime": "22:00",
+    "departureTerminal": null,
+    "arrivalTerminal": "T2"
+  },
+  "2025-09-11-oz364": {
+    "date": "2025-09-11",
+    "service": "OZ364",
+    "note": "",
+    "departureTime": "13:10",
+    "arrivalDate": "2025-09-11",
+    "arrivalTime": "16:00",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T1"
+  },
+  "2025-09-11-oz204": {
+    "date": "2025-09-11",
+    "service": "OZ204",
+    "note": "",
+    "departureTime": "20:40",
+    "arrivalDate": "2025-09-11",
+    "arrivalTime": "16:00",
+    "departureTerminal": "T1",
+    "arrivalTerminal": "B"
+  },
+  "2025-10-27-ua765": {
+    "date": "2025-10-27",
+    "service": "UA765",
+    "note": "",
+    "departureTime": "11:15",
+    "arrivalDate": "2025-10-27",
+    "arrivalTime": "12:37",
+    "departureTerminal": "T3",
+    "arrivalTerminal": "T2"
+  },
+  "2025-11-14-as2217": {
+    "date": "2025-11-14",
+    "service": "AS2217",
+    "note": "",
+    "departureTime": "11:59",
+    "arrivalDate": "2025-11-14",
+    "arrivalTime": "13:19",
+    "departureTerminal": "T6",
+    "arrivalTerminal": "T3"
+  },
+  "2025-11-16-as2227": {
+    "date": "2025-11-16",
+    "service": "AS2227",
+    "note": "",
+    "departureTime": "10:18",
+    "arrivalDate": "2025-11-16",
+    "arrivalTime": "11:38",
+    "departureTerminal": "T3",
+    "arrivalTerminal": "T6"
+  },
+  "2025-11-20-as703": {
+    "date": "2025-11-20",
+    "service": "AS703",
+    "note": "",
+    "departureTime": "14:09",
+    "arrivalDate": "2025-11-20",
+    "arrivalTime": "16:59",
+    "departureTerminal": "B",
+    "arrivalTerminal": "MAIN"
+  },
+  "2025-11-23-as696": {
+    "date": "2025-11-23",
+    "service": "AS696",
+    "note": "",
+    "departureTime": "11:27",
+    "arrivalDate": "2025-11-23",
+    "arrivalTime": "14:12",
+    "departureTerminal": "MAIN",
+    "arrivalTerminal": "T6"
+  },
+  "2025-11-27-ha803": {
+    "date": "2025-11-27",
+    "service": "HA803",
+    "note": "",
+    "departureTime": "10:00",
+    "arrivalDate": "2025-11-27",
+    "arrivalTime": "14:06",
+    "departureTerminal": "T6",
+    "arrivalTerminal": "T2"
+  },
+  "2025-12-01-ha804": {
+    "date": "2025-12-01",
+    "service": "HA804",
+    "note": "",
+    "departureTime": "21:46",
+    "arrivalDate": "2025-12-02",
+    "arrivalTime": "05:00",
+    "departureTerminal": "T1",
+    "arrivalTerminal": "T6"
+  },
+  "2025-12-12-as6": {
+    "date": "2025-12-12",
+    "service": "AS6",
+    "note": "",
+    "departureTime": "11:59",
+    "arrivalDate": "2025-12-12",
+    "arrivalTime": "20:00",
+    "departureTerminal": "T6",
+    "arrivalTerminal": "T2"
+  },
+  "2025-12-13-ua1606": {
+    "date": "2025-12-13",
+    "service": "UA1606",
+    "note": "",
+    "departureTime": "22:35",
+    "arrivalDate": "2025-12-13",
+    "arrivalTime": "23:57",
+    "departureTerminal": "MAIN",
+    "arrivalTerminal": "A"
+  },
+  "2025-12-17-lh411": {
+    "date": "2025-12-17",
+    "service": "LH411",
+    "note": "",
+    "departureTime": "17:30",
+    "arrivalDate": "2025-12-18",
+    "arrivalTime": "07:10",
+    "departureTerminal": "T1",
+    "arrivalTerminal": "T2"
+  },
+  "2025-12-20-lh726": {
+    "date": "2025-12-20",
+    "service": "LH726",
+    "note": "",
+    "departureTime": "22:15",
+    "arrivalDate": "2025-12-21",
+    "arrivalTime": "16:50",
+    "departureTerminal": "T2",
+    "arrivalTerminal": "T2"
+  },
+  "cq-flight-in": {
+    "date": "2023-07-22",
+    "service": "MU9271",
+    "note": ""
+  },
+  "cd-flight-out": {
+    "date": "2023-07-26",
+    "service": "3U8969",
+    "note": ""
+  }
+}

@@ -1,0 +1,503 @@
+[
+  {
+    "id": "yellowstone-y015",
+    "key": "Y015",
+    "stop": "slc",
+    "caption": "抵达盐湖城机场",
+    "date": "2025-09-14",
+    "time": "13:06",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y015-small.webp",
+    "large": "images/yellowstone/y015-large.webp",
+    "mapCoordinates": [
+      40.786,
+      -111.985
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y020",
+    "key": "Y020",
+    "stop": "slc",
+    "caption": "驶离盐湖城，山脉在远处展开",
+    "date": "2025-09-14",
+    "time": "13:34",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/yellowstone/y020-small.webp",
+    "large": "images/yellowstone/y020-large.webp",
+    "mapCoordinates": [
+      40.765,
+      -111.956
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y080",
+    "key": "Y080",
+    "stop": "madison",
+    "caption": "麦迪逊河谷的清晨",
+    "date": "2025-09-15",
+    "time": "08:47",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y080-small.webp",
+    "large": "images/yellowstone/y080-large.webp",
+    "mapCoordinates": [
+      44.641,
+      -110.88
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y085",
+    "key": "Y085",
+    "stop": "madison",
+    "caption": "在草甸里遇到野牛",
+    "date": "2025-09-15",
+    "time": "09:04",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/yellowstone/y085-small.webp",
+    "large": "images/yellowstone/y085-large.webp",
+    "mapCoordinates": [
+      44.648,
+      -110.85
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y103",
+    "key": "Y103",
+    "stop": "gibbon",
+    "caption": "山林中的吉本瀑布",
+    "date": "2025-09-15",
+    "time": "09:41",
+    "width": 3072,
+    "height": 4096,
+    "small": "images/yellowstone/y103-small.webp",
+    "large": "images/yellowstone/y103-large.webp",
+    "mapCoordinates": [
+      44.653,
+      -110.772
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y130",
+    "key": "Y130",
+    "stop": "norris",
+    "caption": "诺里斯栈道旁的蓝色热泉",
+    "date": "2025-09-15",
+    "time": "10:50",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y130-small.webp",
+    "large": "images/yellowstone/y130-large.webp",
+    "mapCoordinates": [
+      44.729,
+      -110.705
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y145",
+    "key": "Y145",
+    "stop": "norris",
+    "caption": "地热盆地升起白色蒸汽",
+    "date": "2025-09-15",
+    "time": "11:00",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y145-small.webp",
+    "large": "images/yellowstone/y145-large.webp",
+    "mapCoordinates": [
+      44.728,
+      -110.702
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-frame1",
+    "key": "3d7d03ac7f0f",
+    "stop": "lamar",
+    "caption": "山谷草地上的野牛群",
+    "date": "2025-09-15",
+    "time": "",
+    "videoFrame": true,
+    "small": "images/yellowstone/frame1-small.webp",
+    "large": "images/yellowstone/frame1-large.webp",
+    "mapCoordinates": [
+      44.876,
+      -110.21
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "yellowstone-y180",
+    "key": "Y180",
+    "stop": "meadows",
+    "caption": "穿过辽阔的草甸",
+    "date": "2025-09-15",
+    "time": "12:32",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y180-small.webp",
+    "large": "images/yellowstone/y180-large.webp",
+    "mapCoordinates": [
+      44.92,
+      -110.733
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y210",
+    "key": "Y210",
+    "stop": "mammoth",
+    "caption": "猛犸热泉的白色台地",
+    "date": "2025-09-15",
+    "time": "14:09",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y210-small.webp",
+    "large": "images/yellowstone/y210-large.webp",
+    "mapCoordinates": [
+      44.973,
+      -110.705
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y224",
+    "key": "Y224",
+    "stop": "mammoth",
+    "caption": "从钙华台地望向山谷",
+    "date": "2025-09-15",
+    "time": "14:27",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/yellowstone/y224-small.webp",
+    "large": "images/yellowstone/y224-large.webp",
+    "mapCoordinates": [
+      44.97,
+      -110.706
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y265",
+    "key": "Y265",
+    "stop": "lamar",
+    "caption": "拉马尔山谷路旁的野牛",
+    "date": "2025-09-15",
+    "time": "17:31",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/yellowstone/y265-small.webp",
+    "large": "images/yellowstone/y265-large.webp",
+    "mapCoordinates": [
+      44.875,
+      -110.21
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y272",
+    "key": "Y272",
+    "stop": "tower",
+    "caption": "塔瀑与峡谷",
+    "date": "2025-09-15",
+    "time": "18:42",
+    "width": 2736,
+    "height": 3648,
+    "small": "images/yellowstone/y272-small.webp",
+    "large": "images/yellowstone/y272-large.webp",
+    "mapCoordinates": [
+      44.897,
+      -110.389
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y318",
+    "key": "Y318",
+    "stop": "canyon",
+    "caption": "沿黄石大峡谷北缘望向下瀑布",
+    "date": "2025-09-16",
+    "time": "09:54",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y318-small.webp",
+    "large": "images/yellowstone/y318-large.webp",
+    "mapCoordinates": [
+      44.718,
+      -110.496
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-frame2",
+    "key": "b8cc530898b5",
+    "stop": "canyon",
+    "caption": "峡谷中倾泻而下的瀑布",
+    "date": "2025-09-16",
+    "time": "",
+    "videoFrame": true,
+    "small": "images/yellowstone/frame2-small.webp",
+    "large": "images/yellowstone/frame2-large.webp",
+    "mapCoordinates": [
+      44.72,
+      -110.496
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "yellowstone-y367",
+    "key": "Y367",
+    "stop": "artist",
+    "caption": "峡谷南缘的瀑布与黄石河",
+    "date": "2025-09-16",
+    "time": "12:12",
+    "width": 2736,
+    "height": 3648,
+    "small": "images/yellowstone/y367-small.webp",
+    "large": "images/yellowstone/y367-large.webp",
+    "mapCoordinates": [
+      44.713,
+      -110.487
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y395",
+    "key": "Y395",
+    "stop": "thumb",
+    "caption": "黄石湖畔，云影铺过水面",
+    "date": "2025-09-16",
+    "time": "15:10",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y395-small.webp",
+    "large": "images/yellowstone/y395-large.webp",
+    "mapCoordinates": [
+      44.416,
+      -110.573
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "yellowstone-y415",
+    "key": "Y415",
+    "stop": "thumb",
+    "caption": "西拇指地热盆地的蓝色池水",
+    "date": "2025-09-16",
+    "time": "15:33",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y415-small.webp",
+    "large": "images/yellowstone/y415-large.webp",
+    "mapCoordinates": [
+      44.416,
+      -110.573
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y425",
+    "key": "Y425",
+    "stop": "prismatic",
+    "caption": "从步道高处俯瞰大棱镜温泉",
+    "date": "2025-09-16",
+    "time": "16:37",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/yellowstone/y425-small.webp",
+    "large": "images/yellowstone/y425-large.webp",
+    "mapCoordinates": [
+      44.525,
+      -110.838
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "yellowstone-y445",
+    "key": "Y445",
+    "stop": "prismatic",
+    "caption": "中途地热盆地的蒸汽与倒影",
+    "date": "2025-09-16",
+    "time": "17:30",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y445-small.webp",
+    "large": "images/yellowstone/y445-large.webp",
+    "mapCoordinates": [
+      44.525,
+      -110.838
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "yellowstone-y460",
+    "key": "Y460",
+    "stop": "faithful",
+    "caption": "傍晚的老忠实泉喷发",
+    "date": "2025-09-16",
+    "time": "18:16",
+    "width": 3072,
+    "height": 4096,
+    "small": "images/yellowstone/y460-small.webp",
+    "large": "images/yellowstone/y460-large.webp",
+    "mapCoordinates": [
+      44.46,
+      -110.828
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "yellowstone-y476",
+    "key": "Y476",
+    "stop": "faithful",
+    "caption": "上地热盆地的颜色与纹理",
+    "date": "2025-09-16",
+    "time": "18:58",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y476-small.webp",
+    "large": "images/yellowstone/y476-large.webp",
+    "mapCoordinates": [
+      44.46,
+      -110.83
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y495",
+    "key": "Y495",
+    "stop": "lake",
+    "caption": "黄石湖区域的夜空",
+    "date": "2025-09-16",
+    "time": "21:51",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y495-small.webp",
+    "large": "images/yellowstone/y495-large.webp",
+    "mapCoordinates": [
+      44.55,
+      -110.4
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "yellowstone-y510",
+    "key": "Y510",
+    "stop": "teton",
+    "caption": "清晨途经大提顿群山",
+    "date": "2025-09-17",
+    "time": "06:50",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y510-small.webp",
+    "large": "images/yellowstone/y510-large.webp",
+    "mapCoordinates": [
+      43.613,
+      -110.722
+    ],
+    "mapLocationType": "area",
+    "inTransit": true,
+    "locationLabel": "大提顿沿途"
+  },
+  {
+    "id": "yellowstone-y530",
+    "key": "Y530",
+    "stop": "idaho",
+    "caption": "离开杰克逊后的返程公路",
+    "date": "2025-09-17",
+    "time": "09:08",
+    "width": 3648,
+    "height": 2736,
+    "small": "images/yellowstone/y530-small.webp",
+    "large": "images/yellowstone/y530-large.webp",
+    "mapCoordinates": [
+      42.992,
+      -111.442
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-frame3",
+    "key": "745b5f0188e5",
+    "stop": "teton",
+    "caption": "晨光中的大提顿群山",
+    "date": "2025-09-17",
+    "time": "",
+    "videoFrame": true,
+    "small": "images/yellowstone/frame3-small.webp",
+    "large": "images/yellowstone/frame3-large.webp",
+    "mapCoordinates": [
+      43.72,
+      -110.66
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "yellowstone-y545",
+    "key": "Y545",
+    "stop": "slc",
+    "caption": "返程舷窗外的湖面与机翼",
+    "date": "2025-09-17",
+    "time": "15:34",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y545-small.webp",
+    "large": "images/yellowstone/y545-large.webp",
+    "locationLabel": "盐湖城起飞后，机上",
+    "mapCoordinates": [
+      40.801,
+      -112.161
+    ],
+    "mapLocationType": "area",
+    "inTransit": true
+  },
+  {
+    "id": "yellowstone-y565",
+    "key": "Y565",
+    "stop": "union",
+    "caption": "回到洛杉矶联合车站",
+    "date": "2025-09-17",
+    "time": "17:53",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y565-small.webp",
+    "large": "images/yellowstone/y565-large.webp",
+    "mapCoordinates": [
+      34.061,
+      -118.247
+    ],
+    "mapLocationType": "area"
+  },
+  {
+    "id": "yellowstone-y570",
+    "key": "Y570",
+    "stop": "union",
+    "caption": "换乘 Metrolink，返回 Riverside",
+    "date": "2025-09-17",
+    "time": "18:13",
+    "width": 4096,
+    "height": 3072,
+    "small": "images/yellowstone/y570-small.webp",
+    "large": "images/yellowstone/y570-large.webp",
+    "locationLabel": "返回 Riverside 的列车",
+    "mapCoordinates": [
+      34.056,
+      -118.234
+    ],
+    "mapLocationType": "area"
+  }
+]

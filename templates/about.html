@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+{% block content %}
+    <section class="card">
+      <div class="section-heading">
+        <p class="section-label">我是谁</p>
+        <h2>正在把兴趣和学习过程留下来的人</h2>
+      </div>
+      <p>
+        我用数学笔记、数值实验和游戏分析记录自己的学习过程，也在用 Python、HTML、CSS 和 JavaScript 维护这个网站。
+      </p>
+      <p>
+        这里收录了数理统计与寿险精算笔记、Monte Carlo 实验、游戏数值分析和网页搭建记录。旅行手记把沿途的照片、行程和游记放在同一张地图上。
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <p class="section-label">关注方向</p>
+        <h2>目前最想持续深入的主题</h2>
+      </div>
+      <ul class="feature-list">
+        <li>游戏数值设计与系统拆解</li>
+        <li>概率、期望与成长曲线分析</li>
+        <li>课程学习笔记整理</li>
+        <li>使用 LaTeX 展示公式与推导</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <p class="section-label">内容规划</p>
+        <h2>这个网站接下来会放什么</h2>
+      </div>
+      <ul class="feature-list">
+        <li>学习笔记：记录网页搭建、Markdown、数学公式等内容。</li>
+        <li>分析文章：拆解游戏系统、资源系统、抽卡期望等主题。</li>
+        <li>作品展示：整理我完成过的练习、文章和项目。</li>
+        <li>旅行手记：用地图、照片和游记，留下旅行中的线路与记忆。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <p class="section-label">联系方式</p>
+        <h2>欢迎交流</h2>
+      </div>
+      {% include 'contact.html' %}
+    </section>
+{% endblock %}

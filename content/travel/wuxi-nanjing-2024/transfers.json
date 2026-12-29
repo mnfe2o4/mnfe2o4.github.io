@@ -1,0 +1,38 @@
+[
+  {
+    "id": "wxnj-k1556",
+    "date": "2024-01-09",
+    "from": "shanghai-station",
+    "to": "wuxi-station",
+    "mode": "train",
+    "service": "K1556",
+    "note": ""
+  },
+  {
+    "id": "wxnj-metro-3-4",
+    "date": "2024-01-09",
+    "from": "beizhakou",
+    "to": "huishan-metro",
+    "mode": "train",
+    "service": "地铁 3 号线 → 4 号线（盛岸换乘）",
+    "note": ""
+  },
+  {
+    "id": "wxnj-g7008",
+    "date": "2024-01-11",
+    "from": "wuxi-station",
+    "to": "nanjing-station",
+    "mode": "train",
+    "service": "G7008",
+    "note": ""
+  },
+  {
+    "id": "wxnj-g9",
+    "date": "2024-01-13",
+    "from": "nanjing-south",
+    "to": "hongqiao-station",
+    "mode": "train",
+    "service": "G9",
+    "note": ""
+  }
+]

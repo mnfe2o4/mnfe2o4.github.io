@@ -1,0 +1,21 @@
+[
+  {
+    "id": "rev-ontario-2025-2025-11-25-0",
+    "date": "2025-11-25",
+    "from": "riverside-transit",
+    "to": "mills",
+    "mode": "bus",
+    "service": "RTA 204",
+    "note": "RTA 公交出发；204 为与 Ontario Mills 对应的线路推定。",
+    "inferred": true
+  },
+  {
+    "id": "rev-ontario-2025-2025-11-25-1",
+    "date": "2025-11-25",
+    "from": "mills",
+    "to": "riverside-transit",
+    "mode": "taxi",
+    "service": "Uber",
+    "note": "返回 Riverside；地图终点取公共公交中心作为城市位置。"
+  }
+]

@@ -1,0 +1,333 @@
+{
+  "title": "无锡 · 南京",
+  "english": "WUXI & NANJING",
+  "country": "中国",
+  "dateStart": "2024-01-09",
+  "dateEnd": "2024-01-13",
+  "intro": "从无锡的惠山古镇、南长街和太湖，走到南京的城墙、秦淮河与玄武湖。",
+  "id": "wuxi-nanjing-2024",
+  "timeZone": "Asia/Shanghai",
+  "region": "中国",
+  "transportLabel": "铁路 · 地铁 · 公交 · 游船",
+  "quote": "从无锡的惠山古镇、南长街和太湖，走到南京的城墙、秦淮河与玄武湖。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "xihui",
+      "name": "锡惠名胜区与惠山古镇",
+      "english": "Xihui Park / Huishan Ancient Town",
+      "coordinates": [
+        31.581,
+        120.268
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "nanchang",
+      "name": "南长街",
+      "english": "Nanchang Street",
+      "coordinates": [
+        31.558,
+        120.3
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "yuantou",
+      "name": "鼋头渚",
+      "english": "Yuantouzhu",
+      "coordinates": [
+        31.514,
+        120.223
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "laomen",
+      "name": "老门东与中华门",
+      "english": "Laomendong / Zhonghua Gate",
+      "coordinates": [
+        32.012,
+        118.784
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "fuzimiao",
+      "name": "夫子庙与秦淮河",
+      "english": "Confucius Temple / Qinhuai River",
+      "coordinates": [
+        32.021,
+        118.788
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "jiming",
+      "name": "鸡鸣寺",
+      "english": "Jiming Temple",
+      "coordinates": [
+        32.061,
+        118.795
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "xuanwu",
+      "name": "台城与玄武湖",
+      "english": "Taicheng / Xuanwu Lake",
+      "coordinates": [
+        32.068,
+        118.797
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "nanjing",
+      "name": "南京城区",
+      "english": "Nanjing",
+      "coordinates": [
+        32.059,
+        118.797
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "nanjing-south",
+      "name": "南京南站",
+      "english": "Nanjing South Railway Station",
+      "coordinates": [
+        31.970797,
+        118.7930516
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shanghai-station",
+      "name": "上海站",
+      "coordinates": [
+        31.2515568,
+        121.4511645
+      ],
+      "note": "",
+      "english": "上海站"
+    },
+    {
+      "id": "wuxi-station",
+      "name": "无锡站",
+      "coordinates": [
+        31.5898087,
+        120.3018066
+      ],
+      "note": "",
+      "english": "无锡站"
+    },
+    {
+      "id": "nanjing-station",
+      "name": "南京站",
+      "coordinates": [
+        32.0887235,
+        118.7917463
+      ],
+      "note": "",
+      "english": "南京站"
+    },
+    {
+      "id": "hongqiao-station",
+      "name": "上海虹桥站",
+      "coordinates": [
+        31.1959782,
+        121.3162004
+      ],
+      "note": "",
+      "english": "上海虹桥站"
+    },
+    {
+      "id": "taihu-fairyland",
+      "name": "太湖仙岛",
+      "coordinates": [
+        31.521726,
+        120.1884098
+      ],
+      "note": "",
+      "english": "Taihu Fairyland"
+    },
+    {
+      "id": "beizhakou",
+      "name": "北栅口站",
+      "english": "Beizhakou",
+      "coordinates": [
+        31.5928499,
+        120.2925022
+      ],
+      "note": ""
+    },
+    {
+      "id": "shengan",
+      "name": "盛岸站",
+      "english": "Sheng’an",
+      "coordinates": [
+        31.5938991,
+        120.266206
+      ],
+      "note": ""
+    },
+    {
+      "id": "huishan-metro",
+      "name": "惠山古镇站",
+      "english": "Huishan Ancient Town",
+      "coordinates": [
+        31.5833907,
+        120.2730693
+      ],
+      "note": ""
+    },
+    {
+      "id": "nanjing-avant-garde",
+      "name": "先锋书店五台山店",
+      "english": "",
+      "coordinates": [
+        32.0519,
+        118.769
+      ],
+      "note": ""
+    },
+    {
+      "id": "nanjing-xinjiekou",
+      "name": "新街口站",
+      "english": "",
+      "coordinates": [
+        32.04359,
+        118.7789
+      ],
+      "note": ""
+    },
+    {
+      "id": "nju-gulou",
+      "name": "南京大学鼓楼校区",
+      "english": "",
+      "coordinates": [
+        32.0556,
+        118.7756
+      ],
+      "note": "中大路与鼓楼校区图书馆"
+    },
+    {
+      "id": "nj-xianmen",
+      "name": "西安门站",
+      "english": "Xi’anmen",
+      "coordinates": [
+        32.041,
+        118.8
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "nj-wudingmen",
+      "name": "武定门站",
+      "english": "Wudingmen",
+      "coordinates": [
+        32.013,
+        118.789
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2024-01-09",
+      "title": "惠山 · 南长街",
+      "summary": "抵达无锡站后先乘地铁 1 号线进城。午后乘 3 号线经过北栅口，在盛岸换 4 号线到惠山古镇。登临锡惠山间，傍晚沿南长街看运河夜色。",
+      "stops": [
+        "wuxi-station",
+        "beizhakou",
+        "shengan",
+        "huishan-metro",
+        "xihui",
+        "nanchang"
+      ],
+      "transport": "铁路、地铁"
+    },
+    {
+      "date": "2024-01-10",
+      "title": "鼋头渚 · 太湖",
+      "summary": "从无锡站搭 1 路到鼋头渚，乘船去太湖仙岛。傍晚回到湖岸，看水杉、海鸥与落日。",
+      "stops": [
+        "wuxi-station",
+        "yuantou",
+        "taihu-fairyland",
+        "yuantou"
+      ],
+      "transport": "公交、游船、步行"
+    },
+    {
+      "date": "2024-01-11",
+      "title": "南京 · 秦淮河 · 玄武湖",
+      "summary": "从无锡乘车到南京站，先到西安门，再经武定门逛老门东、中华门和夫子庙。傍晚乘 3 号线到鸡鸣寺一带，去玄武湖看日落。",
+      "stops": [
+        "wuxi-station",
+        "nanjing-station",
+        "nj-xianmen",
+        "nj-wudingmen",
+        "laomen",
+        "fuzimiao",
+        "xuanwu"
+      ],
+      "transport": "铁路、地铁"
+    },
+    {
+      "date": "2024-01-12",
+      "title": "鸡鸣寺 · 台城 · 玄武湖",
+      "summary": "沿鸡鸣寺与台城登高，从城墙边望向玄武湖。傍晚走过南京大学鼓楼校区中大路，之后在市区吃川菜。",
+      "stops": [
+        "jiming",
+        "xuanwu",
+        "nju-gulou",
+        "nanjing"
+      ],
+      "transport": "地铁、步行"
+    },
+    {
+      "date": "2024-01-13",
+      "title": "南京返程",
+      "summary": "上午到陈家鸭子店买盐水鸭，随后回住处。中午逛先锋书店五台山店，下午搭地铁 1 号线到南京南站，乘 G9 返回上海虹桥。",
+      "stops": [
+        "nanjing",
+        "nanjing-avant-garde",
+        "nanjing-south",
+        "hongqiao-station"
+      ],
+      "transport": "地铁、铁路"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20240109-wuxi-nanjing-0182",
+  "overviewCoordinates": [
+    31.581,
+    120.268
+  ],
+  "dateLabel": "2024.01.09 — 01.13",
+  "mapFocus": [
+    [
+      31.499,
+      118.76400000000001
+    ],
+    [
+      32.083,
+      120.32
+    ]
+  ],
+  "mapTransportLabel": "铁路 · 地铁 · 公交 · 游船"
+}

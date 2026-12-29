@@ -1,0 +1,15 @@
+*.html text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.py text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.webp binary
+*.png binary
+/articles/*.html linguist-generated=true
+/articles/*.md linguist-generated=true
+/travel/*.html linguist-generated=true
+/travel/data/pages/*.js linguist-generated=true
+/assets/js/search-index.js linguist-generated=true

@@ -1,0 +1,49 @@
+[
+  {
+    "flight": "2025-12-17-lh411",
+    "from": "airport-jfk",
+    "to": "muc"
+  },
+  {
+    "id": "munich-airport-in",
+    "date": "2025-12-18",
+    "from": "muc",
+    "to": "petuelring",
+    "mode": "train",
+    "service": "S1 → U3（Moosach 换乘）",
+    "note": ""
+  },
+  {
+    "id": "munich-nuremberg-ground-0",
+    "date": "2025-12-19",
+    "from": "munich-station",
+    "to": "nuremberg-station",
+    "mode": "train",
+    "service": "ICE 880 · 经因戈尔施塔特",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "munich-nuremberg-ground-1",
+    "date": "2025-12-19",
+    "from": "nuremberg-station",
+    "to": "munich-station",
+    "mode": "train",
+    "service": "ICE 601 · 经奥格斯堡",
+    "note": ""
+  },
+  {
+    "id": "munich-airport-out",
+    "date": "2025-12-20",
+    "from": "petuelring",
+    "to": "muc",
+    "mode": "train",
+    "service": "U3 → S1（Moosach 换乘）",
+    "note": ""
+  },
+  {
+    "flight": "2025-12-20-lh726",
+    "from": "muc",
+    "to": "pvg"
+  }
+]

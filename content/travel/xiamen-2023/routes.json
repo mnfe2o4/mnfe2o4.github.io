@@ -1,0 +1,175 @@
+[
+  {
+    "id": "xiamen-rail-in-line",
+    "scope": "transfer",
+    "label": "{service} · 上海虹桥 → 厦门北",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.1959782, 121.3162004],
+      [30.9851033, 121.2259019],
+      [30.6932899, 120.795528],
+      [30.5395874, 120.5636403],
+      [30.4409526, 120.3873789],
+      [30.2935486, 120.2082034],
+      [29.7296617, 120.1805427],
+      [29.3808375, 120.0387041],
+      [29.1142792, 119.6312213],
+      [29.0058398, 119.160109],
+      [28.4941154, 118.0030852],
+      [28.2326117, 118.0409789],
+      [27.7810329, 118.0403584],
+      [27.4758755, 118.0884673],
+      [27.0514556, 118.2746977],
+      [26.5938422, 118.267951],
+      [26.1168094, 119.3156324],
+      [25.3538682, 119.0570588],
+      [24.9768893, 118.5631517],
+      [24.6397375, 118.0686353]
+    ],
+    "inferred": false,
+    "transfer": "xiamen-rail-in"
+  },
+  {
+    "id": "xiamen-rail-out-line",
+    "scope": "transfer",
+    "label": "{service} · 厦门北 → 上海虹桥（经延平）",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [24.6397375, 118.0686353],
+      [24.9768893, 118.5631517],
+      [25.3538682, 119.0570588],
+      [26.1168094, 119.3156324],
+      [26.5938422, 118.267951],
+      [27.0514556, 118.2746977],
+      [27.4758755, 118.0884673],
+      [27.7810329, 118.0403584],
+      [28.2326117, 118.0409789],
+      [28.4941154, 118.0030852],
+      [29.0058398, 119.160109],
+      [29.1142792, 119.6312213],
+      [29.3808375, 120.0387041],
+      [29.7296617, 120.1805427],
+      [30.2935486, 120.2082034],
+      [30.4409526, 120.3873789],
+      [30.5395874, 120.5636403],
+      [30.6932899, 120.795528],
+      [30.9851033, 121.2259019],
+      [31.1959782, 121.3162004]
+    ],
+    "inferred": true,
+    "transfer": "xiamen-rail-out",
+    "mapNote": "保留经延平的既有返程记录。站点连线用于示意，不代表实际经停表。"
+  },
+  {
+    "id": "xiamen-north-coast-coach",
+    "day": "2023-07-30",
+    "scope": "local",
+    "label": "旅行团包车 · 厦门北站 → 厦门海湾",
+    "mode": "coach",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [24.64, 118.0684],
+      [24.588, 118.067],
+      [24.56, 118.081],
+      [24.53, 118.084],
+      [24.493, 118.079],
+      [24.477, 118.07]
+    ],
+    "inferred": false,
+    "from": "xiamen-north",
+    "to": "coast"
+  },
+  {
+    "id": "xiamen-jimei-coach",
+    "day": "2023-07-31",
+    "scope": "local",
+    "label": "旅行团包车 · 海湾 → 集美学村",
+    "mode": "coach",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [24.477, 118.07],
+      [24.504, 118.09],
+      [24.535, 118.102],
+      [24.562, 118.105],
+      [24.572, 118.09]
+    ],
+    "inferred": false,
+    "from": "coast",
+    "to": "jimei"
+  },
+  {
+    "id": "xiamen-garden-ferry-coach",
+    "day": "2023-08-01",
+    "scope": "local",
+    "label": "旅行团包车 · 植物园 → 厦鼓码头",
+    "mode": "coach",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [24.454, 118.094],
+      [24.466, 118.096],
+      [24.48, 118.088],
+      [24.4828557, 118.0697183]
+    ],
+    "inferred": false,
+    "from": "garden",
+    "to": "xiagu-terminal"
+  },
+  {
+    "id": "xiamen-gulangyu-ferry",
+    "scope": "local",
+    "label": "轮渡 · {service}",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [24.4828557, 118.0697183],
+      [24.477, 118.067],
+      [24.468, 118.061],
+      [24.4588, 118.0649],
+      [24.454, 118.066],
+      [24.45284, 118.06475]
+    ],
+    "inferred": false,
+    "transfer": "xiamen-gulangyu-ferry-leg"
+  },
+  {
+    "id": "xiamen-coast-coach",
+    "day": "2023-08-02",
+    "scope": "local",
+    "label": "旅行团包车 · 黄厝海滩 → 环岛路",
+    "mode": "coach",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [24.451, 118.166],
+      [24.456, 118.18],
+      [24.472, 118.185],
+      [24.489, 118.19],
+      [24.495, 118.194]
+    ],
+    "inferred": false,
+    "from": "huangcuo",
+    "to": "island-road"
+  },
+  {
+    "id": "gulangyu-walk",
+    "scope": "local",
+    "label": "步行 · 三丘田码头往返岛上街区",
+    "mode": "walk",
+    "day": "2023-08-01",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [24.45284, 118.06475],
+      [24.447, 118.067]
+    ],
+    "inferred": false,
+    "from": "sanqiutian",
+    "to": "gulangyu",
+    "mapNote": "岛上步行往返，未记录逐条街巷。"
+  }
+]

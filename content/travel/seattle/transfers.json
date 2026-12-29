@@ -1,0 +1,91 @@
+[
+  {
+    "id": "rev-seattle-2025-11-20-4",
+    "date": "2025-11-20",
+    "from": "riverside",
+    "to": "union",
+    "mode": "taxi",
+    "service": "Uber",
+    "note": "前往洛杉矶联合车站。"
+  },
+  {
+    "id": "rev-seattle-2025-11-20-5",
+    "date": "2025-11-20",
+    "from": "union",
+    "to": "bur-north",
+    "mode": "train",
+    "service": "Metrolink · Antelope Valley Line",
+    "note": "在 Burbank Airport–North 下车。"
+  },
+  {
+    "id": "rev-seattle-2025-11-20-6",
+    "date": "2025-11-20",
+    "from": "bur-north",
+    "to": "bur",
+    "mode": "transit",
+    "service": "机场接驳＋步行",
+    "note": "沿 Hollywood Way 前往航站楼；不指定班次。"
+  },
+  {
+    "flight": "2025-11-20-as703",
+    "from": "bur",
+    "to": "sea"
+  },
+  {
+    "id": "seattle-ground-0",
+    "date": "2025-11-22",
+    "from": "colman",
+    "to": "bainbridge",
+    "mode": "ferry",
+    "service": "Seattle–Bainbridge Island Ferry",
+    "note": ""
+  },
+  {
+    "id": "seattle-ground-1",
+    "date": "2025-11-22",
+    "from": "bainbridge",
+    "to": "colman",
+    "mode": "ferry",
+    "service": "Seattle–Bainbridge Island Ferry",
+    "note": ""
+  },
+  {
+    "flight": "2025-11-23-as696",
+    "from": "sea",
+    "to": "lax"
+  },
+  {
+    "id": "rev-seattle-2025-11-23-7",
+    "date": "2025-11-23",
+    "from": "lax",
+    "to": "little-tokyo",
+    "mode": "transit",
+    "service": "步行观机 → {services}",
+    "note": "机场北侧步行观机后乘公交转地铁，步行接续为示意。",
+    "inferred": true,
+    "routeRefs": [
+      "sea-la-bbb-3",
+      "sea-la-k",
+      "sea-la-e"
+    ]
+  },
+  {
+    "id": "rev-seattle-2025-11-23-8",
+    "date": "2025-11-23",
+    "from": "little-tokyo",
+    "to": "union",
+    "mode": "walk",
+    "service": "步行",
+    "note": "从小东京走到联合车站。"
+  },
+  {
+    "id": "rev-seattle-2025-11-23-9",
+    "date": "2025-11-23",
+    "from": "union",
+    "to": "riverside-station",
+    "mode": "train",
+    "service": "Metrolink · 91/Perris Valley Line",
+    "note": "乘 91/Perris Valley Line 直达 Riverside–Downtown。",
+    "inferred": false
+  }
+]

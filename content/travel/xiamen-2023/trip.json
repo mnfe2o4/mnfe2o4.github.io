@@ -1,0 +1,191 @@
+{
+  "title": "厦门",
+  "english": "XIAMEN",
+  "country": "中国",
+  "dateStart": "2023-07-30",
+  "dateEnd": "2023-08-03",
+  "intro": "集美学村、植物园与鼓浪屿，留下海边的清晨和落日。",
+  "id": "xiamen-2023",
+  "timeZone": "Asia/Shanghai",
+  "region": "中国",
+  "transportLabel": "铁路 · 旅行团包车 · 轮渡",
+  "quote": "集美学村、植物园与鼓浪屿，留下海边的清晨和落日。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "shanghai",
+      "name": "上海虹桥站",
+      "english": "Shanghai Hongqiao Railway Station",
+      "coordinates": [
+        31.1959782,
+        121.3162004
+      ],
+      "note": ""
+    },
+    {
+      "id": "xiamen-north",
+      "name": "厦门北站",
+      "english": "Xiamen North Railway Station",
+      "coordinates": [
+        24.64,
+        118.0684
+      ],
+      "note": ""
+    },
+    {
+      "id": "coast",
+      "name": "厦门海湾沿岸",
+      "english": "厦门海湾沿岸",
+      "coordinates": [
+        24.477,
+        118.07
+      ],
+      "note": ""
+    },
+    {
+      "id": "jimei",
+      "name": "集美学村",
+      "english": "集美学村",
+      "coordinates": [
+        24.572,
+        118.09
+      ],
+      "note": ""
+    },
+    {
+      "id": "garden",
+      "name": "厦门园林植物园",
+      "english": "厦门园林植物园",
+      "coordinates": [
+        24.454,
+        118.094
+      ],
+      "note": ""
+    },
+    {
+      "id": "gulangyu",
+      "name": "鼓浪屿",
+      "english": "鼓浪屿",
+      "coordinates": [
+        24.447,
+        118.067
+      ],
+      "note": ""
+    },
+    {
+      "id": "huangcuo",
+      "name": "黄厝海滩",
+      "english": "黄厝海滩",
+      "coordinates": [
+        24.451,
+        118.166
+      ],
+      "note": ""
+    },
+    {
+      "id": "island-road",
+      "name": "环岛路海滨",
+      "english": "环岛路海滨",
+      "coordinates": [
+        24.495,
+        118.194
+      ],
+      "note": ""
+    },
+    {
+      "id": "xiagu-terminal",
+      "name": "厦鼓码头",
+      "coordinates": [
+        24.4828557,
+        118.0697183
+      ],
+      "note": "",
+      "english": "Xiamen International Cruise Terminal"
+    },
+    {
+      "id": "sanqiutian",
+      "name": "鼓浪屿三丘田码头",
+      "english": "Sanqiutian Ferry Terminal",
+      "coordinates": [
+        24.45284,
+        118.06475
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2023-07-30",
+      "title": "上海 · 厦门",
+      "summary": "乘 G1655 从上海虹桥到厦门北，沿途看海湾与城市。",
+      "stops": [
+        "shanghai",
+        "xiamen-north",
+        "coast"
+      ],
+      "transport": "铁路、旅行团包车"
+    },
+    {
+      "date": "2023-07-31",
+      "title": "海湾沿岸 · 集美学村",
+      "summary": "走过海湾步道，再到集美学村与校园周边。",
+      "stops": [
+        "coast",
+        "jimei"
+      ],
+      "transport": "旅行团包车"
+    },
+    {
+      "date": "2023-08-01",
+      "title": "植物园 · 鼓浪屿",
+      "summary": "上午逛植物园，午后从厦鼓码头坐轮渡到三丘田码头，走过鼓浪屿的街巷与海边，再从三丘田码头乘船离岛。",
+      "stops": [
+        "garden",
+        "xiagu-terminal",
+        "sanqiutian",
+        "gulangyu",
+        "sanqiutian"
+      ],
+      "transport": "旅行团包车、轮渡、步行"
+    },
+    {
+      "date": "2023-08-02",
+      "title": "黄厝日出 · 海滨",
+      "summary": "清晨到黄厝海滩看日出，白天参加海上活动，傍晚继续在海边散步。",
+      "stops": [
+        "huangcuo",
+        "island-road"
+      ],
+      "transport": "旅行团包车、出海"
+    },
+    {
+      "date": "2023-08-03",
+      "title": "厦门返程",
+      "summary": "午后从厦门北站搭乘 G1656，经延平返回上海虹桥。",
+      "stops": [
+        "xiamen-north",
+        "shanghai"
+      ],
+      "transport": "旅行团包车、铁路"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20230730-xiamen-0334",
+  "overviewCoordinates": [
+    31.23,
+    121.47
+  ],
+  "dateLabel": "2023.07.30 — 08.03",
+  "mapFocus": [
+    [
+      31.215,
+      121.45
+    ],
+    [
+      31.245,
+      121.49
+    ]
+  ],
+  "mapTransportLabel": "铁路 · 旅行团包车 · 轮渡"
+}

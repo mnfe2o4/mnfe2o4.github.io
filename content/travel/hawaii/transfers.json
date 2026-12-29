@@ -1,0 +1,21 @@
+[
+  {
+    "flight": "2025-11-27-ha803",
+    "from": "lax",
+    "to": "hnl"
+  },
+  {
+    "id": "waikiki-w-airport",
+    "date": "2025-12-01",
+    "from": "waikiki",
+    "to": "hnl-station",
+    "mode": "bus",
+    "service": "TheBus W Line",
+    "note": ""
+  },
+  {
+    "flight": "2025-12-01-ha804",
+    "from": "hnl",
+    "to": "lax"
+  }
+]

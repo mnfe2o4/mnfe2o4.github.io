@@ -1,0 +1,256 @@
+[
+  {
+    "id": "fuji-tokyo-sakura-2025-p-6cb25d0e7d19",
+    "key": "20250411-fuji-tokyo-0017",
+    "stop": "narita",
+    "caption": "晚间抵达成田机场",
+    "date": "2025-04-11",
+    "time": "20:18",
+    "small": "images/fuji-tokyo-sakura-2025/p-6cb25d0e7d19-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-6cb25d0e7d19-large.webp",
+    "mapCoordinates": [
+      35.773,
+      140.388
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-55754c62cee4",
+    "key": "20250411-fuji-tokyo-0036",
+    "stop": "ryuganbuchi",
+    "caption": "龍巌淵河岸的樱花与富士山",
+    "date": "2025-04-12",
+    "time": "10:38",
+    "small": "images/fuji-tokyo-sakura-2025/p-55754c62cee4-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-55754c62cee4-large.webp",
+    "mapCoordinates": [
+      35.184,
+      138.645
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-frame-d97302e7ed69",
+    "key": "d97302e7ed69",
+    "stop": "ryuganbuchi",
+    "caption": "潤井川的碧水与树影",
+    "date": "2025-04-12",
+    "time": "10:59",
+    "videoFrame": true,
+    "small": "images/fuji-tokyo-sakura-2025/frame-d97302e7ed69-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/frame-d97302e7ed69-large.webp",
+    "mapCoordinates": [
+      35.184,
+      138.645
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-73f23cb932ec",
+    "key": "20250411-fuji-tokyo-0048",
+    "stop": "ryuganbuchi",
+    "caption": "潤井川两岸盛开的樱花",
+    "date": "2025-04-12",
+    "time": "11:10",
+    "small": "images/fuji-tokyo-sakura-2025/p-73f23cb932ec-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-73f23cb932ec-large.webp",
+    "mapCoordinates": [
+      35.184,
+      138.645
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-01ec8ec6da5b",
+    "key": "20250411-fuji-tokyo-0060",
+    "stop": "ryuganbuchi",
+    "caption": "在路上望向富士山",
+    "date": "2025-04-12",
+    "time": "12:52",
+    "small": "images/fuji-tokyo-sakura-2025/p-01ec8ec6da5b-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-01ec8ec6da5b-large.webp",
+    "width": 3648,
+    "height": 2736,
+    "locationLabel": "前往本栖湖途中",
+    "inTransit": true
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-frame-4ac22fa6686a",
+    "key": "4ac22fa6686a",
+    "stop": "fuji-lakes",
+    "caption": "本栖湖与富士山相映",
+    "date": "2025-04-12",
+    "time": "13:38",
+    "videoFrame": true,
+    "small": "images/fuji-tokyo-sakura-2025/frame-4ac22fa6686a-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/frame-4ac22fa6686a-large.webp",
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125,
+    "mapCoordinates": [
+      35.478,
+      138.576
+    ]
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-a49d89210e8c",
+    "key": "20250411-fuji-tokyo-0084",
+    "stop": "fuji-lakes",
+    "caption": "本栖湖畔",
+    "date": "2025-04-12",
+    "time": "14:03",
+    "small": "images/fuji-tokyo-sakura-2025/p-a49d89210e8c-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-a49d89210e8c-large.webp",
+    "width": 3072,
+    "height": 4096,
+    "mapCoordinates": [
+      35.478,
+      138.576
+    ],
+    "mapLocationType": "place"
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-ffa688c63ef1",
+    "key": "20250411-fuji-tokyo-0108",
+    "stop": "chureito",
+    "caption": "樱花季的山间街景",
+    "date": "2025-04-12",
+    "time": "15:33",
+    "small": "images/fuji-tokyo-sakura-2025/p-ffa688c63ef1-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-ffa688c63ef1-large.webp",
+    "mapCoordinates": [
+      35.501,
+      138.801
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-6a6bcdd6f88a",
+    "key": "20250411-fuji-tokyo-0120",
+    "stop": "chureito",
+    "caption": "走入开满樱花的步道",
+    "date": "2025-04-12",
+    "time": "15:55",
+    "small": "images/fuji-tokyo-sakura-2025/p-6a6bcdd6f88a-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-6a6bcdd6f88a-large.webp",
+    "mapCoordinates": [
+      35.501,
+      138.801
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-0a3258559489",
+    "key": "20250411-fuji-tokyo-0144",
+    "stop": "chureito",
+    "caption": "樱花掩映下的忠灵塔",
+    "date": "2025-04-12",
+    "time": "16:04",
+    "small": "images/fuji-tokyo-sakura-2025/p-0a3258559489-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-0a3258559489-large.webp",
+    "mapCoordinates": [
+      35.501,
+      138.801
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-f91f0a6fda6a",
+    "key": "20250411-fuji-tokyo-0180",
+    "stop": "chureito",
+    "caption": "透过樱花看富士山",
+    "date": "2025-04-12",
+    "time": "16:20",
+    "small": "images/fuji-tokyo-sakura-2025/p-f91f0a6fda6a-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-f91f0a6fda6a-large.webp",
+    "mapCoordinates": [
+      35.501,
+      138.801
+    ],
+    "mapLocationType": "place",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-253c75126aea",
+    "key": "20250411-fuji-tokyo-0192",
+    "stop": "chureito",
+    "caption": "从山上望向富士吉田街区",
+    "date": "2025-04-12",
+    "time": "16:27",
+    "small": "images/fuji-tokyo-sakura-2025/p-253c75126aea-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-253c75126aea-large.webp",
+    "mapCoordinates": [
+      35.501,
+      138.801
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-e5097d52e115",
+    "key": "20250411-fuji-tokyo-0215",
+    "stop": "fujisan-station",
+    "caption": "富士山站月台上的富士急行列车",
+    "date": "2025-04-13",
+    "time": "11:06",
+    "small": "images/fuji-tokyo-sakura-2025/p-e5097d52e115-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-e5097d52e115-large.webp",
+    "mapCoordinates": [
+      35.483,
+      138.795
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-d39684e6e37c",
+    "key": "20250411-fuji-tokyo-0241",
+    "stop": "tokyo",
+    "caption": "返程前的一餐寿司",
+    "date": "2025-04-13",
+    "time": "14:39",
+    "small": "images/fuji-tokyo-sakura-2025/p-d39684e6e37c-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-d39684e6e37c-large.webp",
+    "mapCoordinates": [
+      35.681,
+      139.767
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "fuji-tokyo-sakura-2025-p-8b309abbfd93",
+    "key": "20250411-fuji-tokyo-0267",
+    "stop": "narita",
+    "caption": "成田机场的彩绘飞机",
+    "date": "2025-04-13",
+    "time": "19:31",
+    "small": "images/fuji-tokyo-sakura-2025/p-8b309abbfd93-small.webp",
+    "large": "images/fuji-tokyo-sakura-2025/p-8b309abbfd93-large.webp",
+    "mapCoordinates": [
+      35.773,
+      140.388
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  }
+]

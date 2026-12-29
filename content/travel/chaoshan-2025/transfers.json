@@ -1,0 +1,57 @@
+[
+  {
+    "flight": "2025-08-26-fm9293",
+    "from": "airport-sha",
+    "to": "airport-swa"
+  },
+  {
+    "id": "chaoshan-g6339",
+    "date": "2025-08-26",
+    "from": "jieyang-airport-station",
+    "to": "chaoshan-station",
+    "mode": "train",
+    "service": "G6339",
+    "note": ""
+  },
+  {
+    "id": "chaoshan-shuttle-out",
+    "date": "2025-08-26",
+    "from": "chaoshan-station",
+    "to": "paifang",
+    "mode": "bus",
+    "service": "高铁站接驳车",
+    "note": ""
+  },
+  {
+    "id": "chaoshan-shuttle-back",
+    "date": "2025-08-27",
+    "from": "paifang",
+    "to": "chaoshan-station",
+    "mode": "bus",
+    "service": "高铁站接驳车",
+    "note": ""
+  },
+  {
+    "id": "chaoshan-d7437",
+    "date": "2025-08-27",
+    "from": "chaoshan-station",
+    "to": "shantou-station",
+    "mode": "train",
+    "service": "D7437",
+    "note": ""
+  },
+  {
+    "id": "shantou-terminal-airport",
+    "date": "2025-08-29",
+    "from": "shantou-city-air-terminal",
+    "to": "airport-swa",
+    "mode": "bus",
+    "service": "机场快线汕头东线",
+    "note": ""
+  },
+  {
+    "flight": "2025-08-29-fm9294",
+    "from": "airport-swa",
+    "to": "airport-sha"
+  }
+]

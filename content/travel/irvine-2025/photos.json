@@ -1,0 +1,101 @@
+[
+  {
+    "id": "irvine-2025-p-ae3a44cad9ad",
+    "key": "20251108-irvine-0003",
+    "stop": "temple",
+    "caption": "树影间的宝法寺",
+    "date": "2025-11-08",
+    "time": "11:33",
+    "small": "images/irvine-2025/p-ae3a44cad9ad-small.webp",
+    "large": "images/irvine-2025/p-ae3a44cad9ad-large.webp",
+    "mapCoordinates": [
+      33.692,
+      -117.829
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "irvine-2025-p-8f861e59c046",
+    "key": "20251108-irvine-0008",
+    "stop": "diamond",
+    "caption": "在尔湾吃一顿火锅",
+    "date": "2025-11-08",
+    "time": "12:03",
+    "small": "images/irvine-2025/p-8f861e59c046-small.webp",
+    "large": "images/irvine-2025/p-8f861e59c046-large.webp",
+    "mapCoordinates": [
+      33.688,
+      -117.834
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "irvine-2025-p-8546476704ee",
+    "key": "20251108-irvine-0012",
+    "stop": "diamond",
+    "caption": "午餐后的甜品",
+    "date": "2025-11-08",
+    "time": "12:11",
+    "small": "images/irvine-2025/p-8546476704ee-small.webp",
+    "large": "images/irvine-2025/p-8546476704ee-large.webp",
+    "mapCoordinates": [
+      33.688,
+      -117.834
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "irvine-2025-p-10c0c965bb10",
+    "key": "20251108-irvine-0018",
+    "stop": "civic",
+    "caption": "尔湾市政中心的入口标识",
+    "date": "2025-11-08",
+    "time": "13:50",
+    "small": "images/irvine-2025/p-10c0c965bb10-small.webp",
+    "large": "images/irvine-2025/p-10c0c965bb10-large.webp",
+    "mapCoordinates": [
+      33.686,
+      -117.828
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "irvine-2025-p-0cab2ff810fe",
+    "key": "20251108-irvine-0021",
+    "stop": "civic",
+    "caption": "市政中心的砖墙与天空",
+    "date": "2025-11-08",
+    "time": "13:54",
+    "small": "images/irvine-2025/p-0cab2ff810fe-small.webp",
+    "large": "images/irvine-2025/p-0cab2ff810fe-large.webp",
+    "mapCoordinates": [
+      33.685,
+      -117.827
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "irvine-2025-p-351c266f2d70",
+    "key": "20251108-irvine-0023",
+    "stop": "pond",
+    "caption": "池塘里的水鸟",
+    "date": "2025-11-08",
+    "time": "14:37",
+    "small": "images/irvine-2025/p-351c266f2d70-small.webp",
+    "large": "images/irvine-2025/p-351c266f2d70-large.webp",
+    "locationLabel": "尔湾水边",
+    "width": 3648,
+    "height": 2736,
+    "inTransit": true
+  }
+]

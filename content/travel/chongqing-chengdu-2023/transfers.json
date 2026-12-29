@@ -1,0 +1,39 @@
+[
+  {
+    "flight": "cq-flight-in",
+    "from": "sha",
+    "to": "ckg"
+  },
+  {
+    "id": "cq-cd-rail",
+    "date": "2023-07-24",
+    "from": "cq-north",
+    "to": "chengdu-east",
+    "mode": "train",
+    "service": "G8628",
+    "note": ""
+  },
+  {
+    "id": "cd-outbound",
+    "date": "2023-07-25",
+    "from": "xipu",
+    "to": "dujiangyan",
+    "mode": "unknown",
+    "service": "公路接续",
+    "note": "途中有高速公路记录，车辆类型和接驳点未确认。"
+  },
+  {
+    "id": "cd-c5576",
+    "date": "2023-07-25",
+    "from": "lidui",
+    "to": "xipu",
+    "mode": "train",
+    "service": "C5576",
+    "note": ""
+  },
+  {
+    "flight": "cd-flight-out",
+    "from": "ctu",
+    "to": "pvg"
+  }
+]

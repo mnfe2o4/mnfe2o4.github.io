@@ -1,0 +1,30 @@
+[
+  {
+    "id": "xiamen-rail-in",
+    "date": "2023-07-30",
+    "from": "shanghai",
+    "to": "xiamen-north",
+    "mode": "train",
+    "service": "G1655",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "xiamen-gulangyu-ferry-leg",
+    "date": "2023-08-01",
+    "from": "xiagu-terminal",
+    "to": "sanqiutian",
+    "mode": "ferry",
+    "service": "厦鼓码头 → 三丘田码头",
+    "note": ""
+  },
+  {
+    "id": "xiamen-rail-out",
+    "date": "2023-08-03",
+    "from": "xiamen-north",
+    "to": "shanghai",
+    "mode": "train",
+    "service": "G1656",
+    "note": "经延平返回上海虹桥。"
+  }
+]

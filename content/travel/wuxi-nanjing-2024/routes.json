@@ -1,0 +1,271 @@
+[
+  {
+    "id": "wxnj-k1556-line",
+    "scope": "transfer",
+    "label": "{service} · 上海 → 无锡",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.2515568, 121.4511645],
+      [31.3068068, 121.1747843],
+      [31.3683044, 120.9535986],
+      [31.3318827, 120.6066762],
+      [31.5898087, 120.3018066]
+    ],
+    "inferred": false,
+    "transfer": "wxnj-k1556"
+  },
+  {
+    "id": "wxnj-g7008-line",
+    "scope": "transfer",
+    "label": "{service} · 无锡 → 南京",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.5898087, 120.3018066],
+      [31.6716041, 120.1963681],
+      [31.7242359, 120.0623742],
+      [31.7866804, 119.9682006],
+      [32.0039885, 119.5885239],
+      [32.1996564, 119.426989],
+      [32.0887235, 118.7917463]
+    ],
+    "inferred": false,
+    "transfer": "wxnj-g7008"
+  },
+  {
+    "id": "wxnj-g9-line",
+    "scope": "transfer",
+    "label": "{service} · 南京南 → 上海虹桥",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.970797, 118.7930516],
+      [32.1544439, 119.4186399],
+      [32.0168009, 119.6662181],
+      [31.8561082, 119.9507159],
+      [31.5988147, 120.4554867],
+      [31.4237197, 120.638926],
+      [31.3551464, 120.946472],
+      [31.1959782, 121.3162004]
+    ],
+    "inferred": false,
+    "transfer": "wxnj-g9"
+  },
+  {
+    "id": "wxnj-xihui-nanchang",
+    "day": "2024-01-09",
+    "scope": "local",
+    "label": "地铁 4 → 2 → 1 号线 · 河埒口、三阳广场换乘",
+    "mode": "train",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.5833907, 120.2730693],
+      [31.5706706, 120.265216],
+      [31.5642469, 120.2579767],
+      [31.5667758, 120.271183],
+      [31.5691817, 120.2816537],
+      [31.5757031, 120.2861485],
+      [31.5776809, 120.2951478],
+      [31.5688247, 120.3019707]
+    ],
+    "inferred": false,
+    "from": "xihui",
+    "to": "nanchang",
+    "mapNote": "按两次换乘顺序连接，末段步行未细分。"
+  },
+  {
+    "id": "wxnj-yuantou-access",
+    "day": "2024-01-10",
+    "scope": "local",
+    "label": "公交 1 路 · 无锡站 → 鼋头渚",
+    "mode": "bus",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.5898087, 120.3018066],
+      [31.579, 120.296],
+      [31.558, 120.287],
+      [31.535, 120.261],
+      [31.523, 120.241],
+      [31.514, 120.223]
+    ],
+    "inferred": false,
+    "from": "wuxi-station",
+    "to": "yuantou",
+    "mapNote": "按线路和景区入口连接，未记录途中每个停靠站。"
+  },
+  {
+    "id": "wxnj-taihu-ferry",
+    "day": "2024-01-10",
+    "scope": "local",
+    "label": "鼋头渚 ↔ 太湖仙岛 · 游船",
+    "mode": "ferry",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.53, 120.214],
+      [31.526, 120.207],
+      [31.523, 120.197],
+      [31.521726, 120.1884098]
+    ],
+    "inferred": false,
+    "from": "yuantou",
+    "to": "taihu-fairyland"
+  },
+  {
+    "id": "wxnj-nj-arrival",
+    "scope": "local",
+    "label": "南京站 → 西安门 · 地铁接续",
+    "mode": "train",
+    "day": "2024-01-11",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [32.0887235, 118.7917463],
+      [32.043, 118.79],
+      [32.041, 118.8]
+    ],
+    "inferred": true,
+    "from": "nanjing-station",
+    "to": "nj-xianmen",
+    "mapNote": "两端站牌有记录，经大行宫的换乘走向为推定。"
+  },
+  {
+    "id": "wxnj-laomen-qinhuai",
+    "day": "2024-01-11",
+    "scope": "local",
+    "label": "中华门 · 老门东 · 夫子庙",
+    "mode": "walk",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [32.012, 118.784],
+      [32.021, 118.788]
+    ],
+    "inferred": false,
+    "from": "laomen",
+    "to": "fuzimiao"
+  },
+  {
+    "id": "wxnj-qinhuai-xuanwu",
+    "day": "2024-01-11",
+    "scope": "local",
+    "label": "地铁 3 号线 · 夫子庙 → 鸡鸣寺",
+    "mode": "train",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [32.0262978, 118.7857444],
+      [32.0356111, 118.7870613],
+      [32.0431408, 118.7896339],
+      [32.0514183, 118.7910251],
+      [32.0591776, 118.7927528]
+    ],
+    "inferred": false,
+    "from": "fuzimiao",
+    "to": "xuanwu",
+    "mapNote": "3 号线至鸡鸣寺站，随后到玄武湖一带，步行路径未细分。"
+  },
+  {
+    "id": "wxnj-temple-wall",
+    "day": "2024-01-12",
+    "scope": "local",
+    "label": "鸡鸣寺 · 台城 · 玄武湖",
+    "mode": "walk",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [32.061, 118.795],
+      [32.068, 118.797]
+    ],
+    "inferred": false,
+    "from": "jiming",
+    "to": "xuanwu"
+  },
+  {
+    "id": "wxnj-3-shengan",
+    "day": "2024-01-09",
+    "from": "beizhakou",
+    "to": "shengan",
+    "scope": "local",
+    "mode": "train",
+    "label": "地铁 3 号线 · 北栅口 → 盛岸",
+    "coordinates": [
+      [31.5928499, 120.2925022],
+      [31.5957516, 120.2812706],
+      [31.5938991, 120.266206]
+    ],
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "inferred": false
+  },
+  {
+    "id": "wxnj-4-xihui",
+    "day": "2024-01-09",
+    "from": "shengan",
+    "to": "huishan-metro",
+    "scope": "local",
+    "mode": "train",
+    "label": "地铁 4 号线 · 盛岸 → 惠山古镇",
+    "coordinates": [
+      [31.5938991, 120.266206],
+      [31.5833907, 120.2730693]
+    ],
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "inferred": false
+  },
+  {
+    "id": "nanjing-line-1-return",
+    "day": "2024-01-13",
+    "from": "nanjing-xinjiekou",
+    "to": "nanjing-south",
+    "scope": "local",
+    "mode": "train",
+    "label": "南京地铁 1 号线 · 市区 → 南京南站（换乘点示意）",
+    "coordinates": [
+      [32.04359, 118.7789],
+      [31.970797, 118.7930516]
+    ],
+    "inferred": true,
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "mapNote": "车内线路图确认乘坐 1 号线。上车站和是否先搭 2 号线仍不确定，新街口为示意点。"
+  },
+  {
+    "id": "nj-wudingmen-access",
+    "scope": "local",
+    "label": "西安门 → 武定门",
+    "mode": "transit",
+    "day": "2024-01-11",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [32.041, 118.8],
+      [32.013, 118.789]
+    ],
+    "inferred": true,
+    "from": "nj-xianmen",
+    "to": "nj-wudingmen",
+    "mapNote": "按先后到访地点连接，途中乘车方式未完整记录。"
+  },
+  {
+    "id": "nj-laomen-access",
+    "scope": "local",
+    "label": "武定门 → 老门东片区",
+    "mode": "walk",
+    "day": "2024-01-11",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [32.013, 118.789],
+      [32.012, 118.784]
+    ],
+    "inferred": true,
+    "from": "nj-wudingmen",
+    "to": "laomen",
+    "mapNote": "通往街区的步行示意。"
+  }
+]

@@ -1,0 +1,399 @@
+{
+  "title": "洛杉矶",
+  "english": "LOS ANGELES",
+  "country": "美国",
+  "dateStart": "2025-09-11",
+  "dateEnd": "2025-10-28",
+  "intro": "好莱坞、海边、天文台与剧院，记录几次往返洛杉矶的城市片段。",
+  "id": "los-angeles",
+  "timeZone": "America/Los_Angeles",
+  "region": "美国",
+  "transportLabel": "航班 · 铁路 · 公共交通 · Uber · 步行",
+  "quote": "洛杉矶对我来说，既熟悉却又那么陌生。",
+  "dateNote": "多次到访：9 月 11、27、28 日，10 月 11、12、28 日。",
+  "stops": [
+    {
+      "id": "pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong Airport",
+      "coordinates": [
+        31.145,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "icn",
+      "name": "首尔仁川机场",
+      "english": "Incheon International Airport",
+      "coordinates": [
+        37.46,
+        126.441
+      ],
+      "note": ""
+    },
+    {
+      "id": "lax",
+      "name": "洛杉矶机场",
+      "english": "Los Angeles International Airport",
+      "coordinates": [
+        33.943,
+        -118.408
+      ],
+      "note": ""
+    },
+    {
+      "id": "la-road",
+      "name": "洛杉矶南部沿途",
+      "english": "South Los Angeles",
+      "coordinates": [
+        33.927,
+        -118.303
+      ],
+      "note": ""
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "english": "Riverside",
+      "coordinates": [
+        33.981,
+        -117.376
+      ],
+      "note": ""
+    },
+    {
+      "id": "hollywood-vine",
+      "name": "好莱坞与藤街站",
+      "english": "Hollywood / Vine",
+      "coordinates": [
+        34.101,
+        -118.325
+      ],
+      "note": ""
+    },
+    {
+      "id": "hollywood",
+      "name": "好莱坞星光大道",
+      "english": "Hollywood Walk of Fame",
+      "coordinates": [
+        34.102,
+        -118.339
+      ],
+      "note": ""
+    },
+    {
+      "id": "chinese-theatre",
+      "name": "中国剧院",
+      "english": "TCL Chinese Theatre",
+      "coordinates": [
+        34.102,
+        -118.341
+      ],
+      "note": ""
+    },
+    {
+      "id": "rodeo",
+      "name": "罗迪欧大道",
+      "english": "Rodeo Drive",
+      "coordinates": [
+        34.068,
+        -118.402
+      ],
+      "note": ""
+    },
+    {
+      "id": "beverly",
+      "name": "比弗利山市政厅",
+      "english": "Beverly Hills City Hall",
+      "coordinates": [
+        34.073,
+        -118.402
+      ],
+      "note": ""
+    },
+    {
+      "id": "getty",
+      "name": "盖蒂中心",
+      "english": "Getty Center",
+      "coordinates": [
+        34.077,
+        -118.474
+      ],
+      "note": ""
+    },
+    {
+      "id": "santa-monica",
+      "name": "圣莫妮卡海滩与码头",
+      "english": "Santa Monica Beach / Pier",
+      "coordinates": [
+        34.011,
+        -118.496
+      ],
+      "note": ""
+    },
+    {
+      "id": "glendale",
+      "name": "格伦代尔",
+      "english": "Glendale / Americana at Brand",
+      "coordinates": [
+        34.144,
+        -118.257
+      ],
+      "note": ""
+    },
+    {
+      "id": "glendale-station",
+      "name": "格伦代尔站",
+      "english": "Glendale Station",
+      "coordinates": [
+        34.126,
+        -118.26
+      ],
+      "note": ""
+    },
+    {
+      "id": "union",
+      "name": "洛杉矶联合车站",
+      "english": "Los Angeles Union Station",
+      "coordinates": [
+        34.056,
+        -118.237
+      ],
+      "note": ""
+    },
+    {
+      "id": "venice",
+      "name": "威尼斯海滩",
+      "english": "Venice Beach",
+      "coordinates": [
+        33.997,
+        -118.482
+      ],
+      "note": ""
+    },
+    {
+      "id": "dolby",
+      "name": "杜比剧院",
+      "english": "Dolby Theatre",
+      "coordinates": [
+        34.103,
+        -118.34
+      ],
+      "note": ""
+    },
+    {
+      "id": "griffith",
+      "name": "格里菲斯天文台",
+      "english": "Griffith Observatory",
+      "coordinates": [
+        34.118,
+        -118.3
+      ],
+      "note": ""
+    },
+    {
+      "id": "koreatown",
+      "name": "韩国城",
+      "english": "Koreatown",
+      "coordinates": [
+        34.062,
+        -118.306
+      ],
+      "note": ""
+    },
+    {
+      "id": "wiltern",
+      "name": "威尔顿剧院",
+      "english": "The Wiltern",
+      "coordinates": [
+        34.062,
+        -118.309
+      ],
+      "note": ""
+    },
+    {
+      "id": "riverside-station",
+      "name": "Riverside–Downtown 站",
+      "english": "Riverside–Downtown 站",
+      "coordinates": [
+        33.975552,
+        -117.369888
+      ],
+      "note": ""
+    },
+    {
+      "id": "westwood-wilshire",
+      "name": "Westwood / Wilshire",
+      "english": "Westwood / Wilshire",
+      "coordinates": [
+        34.05841,
+        -118.44378
+      ],
+      "note": "761 路沿途站，未在这里换车。"
+    },
+    {
+      "id": "getty-entrance",
+      "name": "盖蒂中心山脚入口",
+      "english": "盖蒂中心山脚入口",
+      "coordinates": [
+        34.0881,
+        -118.4757
+      ],
+      "note": ""
+    },
+    {
+      "id": "sm-station",
+      "name": "Downtown Santa Monica 站",
+      "english": "Downtown Santa Monica 站",
+      "coordinates": [
+        34.014,
+        -118.492
+      ],
+      "note": ""
+    },
+    {
+      "id": "seventh-metro",
+      "name": "7th Street / Metro Center",
+      "english": "7th Street / Metro Center",
+      "coordinates": [
+        34.0485,
+        -118.2587
+      ],
+      "note": ""
+    },
+    {
+      "id": "vermont-sunset",
+      "name": "Vermont / Sunset 站",
+      "english": "Vermont / Sunset 站",
+      "coordinates": [
+        34.0983,
+        -118.2917
+      ],
+      "note": ""
+    },
+    {
+      "id": "expo-sepulveda",
+      "name": "Expo / Sepulveda（换乘示意）",
+      "coordinates": [
+        34.03541,
+        -118.43423
+      ],
+      "note": "761 路与 E 线的接续按公开线路示意，具体换乘点未记下。",
+      "english": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-09-11",
+      "title": "上海 · 首尔 · 洛杉矶",
+      "summary": "从上海经首尔仁川中转飞往洛杉矶，抵达后乘出租车前往 Riverside。",
+      "stops": [
+        "pvg",
+        "icn",
+        "lax",
+        "la-road",
+        "riverside"
+      ],
+      "transport": "航班＋出租车"
+    },
+    {
+      "date": "2025-09-27",
+      "title": "好莱坞 · 比弗利山 · 盖蒂中心 · 圣莫妮卡",
+      "summary": "从 Riverside–Downtown 乘 Metrolink 到洛杉矶联合车站，换乘 B 线来到好莱坞，沿星光大道走过中国剧院。下午到罗迪欧大道和比弗利山市政厅，再搭 Uber 去盖蒂中心。傍晚从盖蒂中心山脚搭 761 路换 E 线，到圣莫妮卡海边看晚霞。",
+      "stops": [
+        "riverside-station",
+        "union",
+        "hollywood-vine",
+        "hollywood",
+        "chinese-theatre",
+        "rodeo",
+        "beverly",
+        "getty-entrance",
+        "getty",
+        "westwood-wilshire",
+        "expo-sepulveda",
+        "sm-station",
+        "santa-monica"
+      ],
+      "transport": "Metrolink＋地铁＋Uber＋园区电车＋761 路＋E 线＋步行"
+    },
+    {
+      "date": "2025-09-28",
+      "title": "格伦代尔 · 联合车站",
+      "summary": "上午逛格伦代尔的购物街区，午后经过格伦代尔站与洛杉矶联合车站返回。",
+      "stops": [
+        "glendale",
+        "glendale-station",
+        "union"
+      ],
+      "transport": "公交＋Metrolink＋步行"
+    },
+    {
+      "date": "2025-10-11",
+      "title": "圣莫妮卡 · 威尼斯海滩 · 杜比剧院",
+      "summary": "白天走过圣莫妮卡码头和威尼斯海滩，步行到 Downtown Santa Monica 站，乘 E 线转 B 线去好莱坞。晚上在杜比剧院听 Elden Ring Symphonic Adventure 音乐会。",
+      "stops": [
+        "santa-monica",
+        "venice",
+        "sm-station",
+        "seventh-metro",
+        "dolby"
+      ],
+      "transport": "步行＋Metro E 线、B 线"
+    },
+    {
+      "date": "2025-10-12",
+      "title": "格里菲斯天文台",
+      "summary": "从格里菲斯天文台远望好莱坞标志与洛杉矶，参观天文展厅和望远镜，下午离开。",
+      "stops": [
+        "vermont-sunset",
+        "griffith"
+      ],
+      "transport": "地铁＋DASH 巴士＋步行"
+    },
+    {
+      "date": "2025-10-28",
+      "title": "韩国城 · 威尔希尔大道",
+      "summary": "从联合车站乘 D 线到 Wilshire / Western，午间在韩国城用餐，随后沿威尔希尔大道步行到威尔顿剧院一带。",
+      "stops": [
+        "union",
+        "koreatown",
+        "wiltern"
+      ],
+      "transport": "地铁＋步行"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Metrolink · 91/Perris Valley Line 周末班次资料（2025）",
+      "url": "https://metrolinktrains.com/ticketsOverview/discounts/current-promotions/womens-day-march/"
+    }
+  ],
+  "offlineRegion": "offline-map",
+  "mapLongitudeOrigin": -118,
+  "coverPhoto": "extra-la-20251012-011",
+  "overviewCoordinates": [
+    34.05,
+    -118.25
+  ],
+  "dateLabel": "2025.09—10 · 多次到访",
+  "mapFocus": [
+    [
+      33.912,
+      -118.51599999999999
+    ],
+    [
+      34.159,
+      -118.217
+    ]
+  ],
+  "mapTransportLabel": "交通路线",
+  "essays": [
+    {
+      "id": "essay-04",
+      "title": "LOS ANGELES",
+      "file": "essay.md"
+    }
+  ]
+}

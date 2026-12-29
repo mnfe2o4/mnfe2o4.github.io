@@ -1,0 +1,31 @@
+[
+  {
+    "flight": "2025-09-11-oz364",
+    "from": "pvg",
+    "to": "icn"
+  },
+  {
+    "flight": "2025-09-11-oz204",
+    "from": "icn",
+    "to": "lax"
+  },
+  {
+    "id": "rev-los-angeles-2025-09-11-2",
+    "date": "2025-09-11",
+    "from": "lax",
+    "to": "riverside",
+    "mode": "taxi",
+    "service": "出租车",
+    "note": "经洛杉矶南部前往 Riverside；中间道路为示意。"
+  },
+  {
+    "id": "la-91-in",
+    "date": "2025-09-27",
+    "mode": "train",
+    "service": "Metrolink · 91/Perris Valley Line",
+    "note": "周六从 Riverside–Downtown 出发。站牌时刻和沿途照片与 1753 次相符。",
+    "inferred": false,
+    "from": "riverside-station",
+    "to": "union"
+  }
+]

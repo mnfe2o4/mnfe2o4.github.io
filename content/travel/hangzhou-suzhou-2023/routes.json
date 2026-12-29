@@ -1,0 +1,193 @@
+[
+  {
+    "id": "hz-outward-rail",
+    "scope": "transfer",
+    "label": "{service} · 上海虹桥 → 杭州东",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.1959782, 121.3162004],
+      [30.9851033, 121.2259019],
+      [30.8963212, 121.0848732],
+      [30.7904492, 120.9315348],
+      [30.6932899, 120.795528],
+      [30.5395874, 120.5636403],
+      [30.4409526, 120.3873789],
+      [30.2935486, 120.2082034]
+    ],
+    "inferred": false,
+    "transfer": "hz-g1373"
+  },
+  {
+    "id": "hz-westlake-metro",
+    "day": "2023-08-10",
+    "scope": "local",
+    "label": "地铁 1 号线 · 杭州东站 → 龙翔桥",
+    "mode": "train",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [30.2961749, 120.2117649],
+      [30.2868712, 120.1878158],
+      [30.2878388, 120.1721802],
+      [30.2819552, 120.1609282],
+      [30.2748095, 120.1597122],
+      [30.2654688, 120.1590076],
+      [30.2571141, 120.159392]
+    ],
+    "inferred": false,
+    "from": "hangzhou-east",
+    "to": "westlake",
+    "mapNote": "地铁抵达龙翔桥，景区内步行未细分。"
+  },
+  {
+    "id": "hz-xixi-east-metro",
+    "scope": "local",
+    "label": "西溪湿地南 → 市区 · 先乘 3 号线",
+    "mode": "train",
+    "day": "2023-08-11",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [30.273, 120.068],
+      [30.264, 120.072],
+      [30.262, 120.154]
+    ],
+    "inferred": true,
+    "from": "xixi",
+    "to": "westlake-north",
+    "mapNote": "记录到西溪湿地南侧和湖滨，未确定在哪一站换车。"
+  },
+  {
+    "id": "hz-sz-rail",
+    "scope": "transfer",
+    "label": "{service} · 杭州东 → 苏州",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [30.2935486, 120.2082034],
+      [30.4409526, 120.3873789],
+      [30.5395874, 120.5636403],
+      [30.6932899, 120.795528],
+      [30.7904492, 120.9315348],
+      [30.8963212, 121.0848732],
+      [30.9851033, 121.2259019],
+      [31.1959782, 121.3162004],
+      [31.3163832, 121.1537318],
+      [31.3551464, 120.946472],
+      [31.3822528, 120.8573261],
+      [31.3426521, 120.7066034],
+      [31.3318827, 120.6066762]
+    ],
+    "inferred": false,
+    "transfer": "hangzhou-suzhou-rail"
+  },
+  {
+    "id": "sz-garden-taxi",
+    "day": "2023-08-12",
+    "scope": "local",
+    "label": "出租车 · 静思园 → 拙政园",
+    "mode": "taxi",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.162, 120.684],
+      [31.168, 120.667],
+      [31.186, 120.658],
+      [31.221, 120.649],
+      [31.263, 120.646],
+      [31.296, 120.64],
+      [31.319, 120.631],
+      [31.3264725, 120.6247266]
+    ],
+    "inferred": false,
+    "from": "jingsi",
+    "to": "night-garden"
+  },
+  {
+    "id": "sz-museum-taxi",
+    "day": "2023-08-13",
+    "scope": "local",
+    "label": "出租车 · 苏州博物馆 → 苏州站",
+    "mode": "taxi",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.326, 120.626],
+      [31.33, 120.624],
+      [31.333, 120.613],
+      [31.3318827, 120.6066762]
+    ],
+    "inferred": false,
+    "from": "museum",
+    "to": "suzhou-station"
+  },
+  {
+    "id": "sz-shanghai-rail",
+    "scope": "transfer",
+    "label": "{service} · 苏州 → 上海",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [31.3318827, 120.6066762],
+      [31.3426521, 120.7066034],
+      [31.3822528, 120.8573261],
+      [31.3551464, 120.946472],
+      [31.3163832, 121.1537318],
+      [31.2515568, 121.4511645]
+    ],
+    "inferred": false,
+    "transfer": "sz-g7263"
+  },
+  {
+    "id": "sz-metro-4-pangjin",
+    "label": "{service} · 苏州站 → 庞金路",
+    "scope": "local",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "inferred": false,
+    "coordinates": [
+      [31.33291, 120.60643],
+      [31.32312, 120.61546],
+      [31.31309, 120.61719],
+      [31.30857, 120.61817],
+      [31.3, 120.61951],
+      [31.29431, 120.62036],
+      [31.28766, 120.62136],
+      [31.27864, 120.62298],
+      [31.26934, 120.62427],
+      [31.25553, 120.62541],
+      [31.24007, 120.62519],
+      [31.22327, 120.62845],
+      [31.2059, 120.62864],
+      [31.18038, 120.63565],
+      [31.1718, 120.62835],
+      [31.16488, 120.61482],
+      [31.15693, 120.61175],
+      [31.14784, 120.61064],
+      [31.13842, 120.61147],
+      [31.13366, 120.6196],
+      [31.13551, 120.6395],
+      [31.13928, 120.65873],
+      [31.13963, 120.6752]
+    ],
+    "transfer": "sz-metro-4-pangjin"
+  },
+  {
+    "id": "hz-lakeside-east",
+    "scope": "local",
+    "label": "湖滨 → 杭州东站",
+    "mode": "unknown",
+    "day": "2023-08-11",
+    "status": "schematic",
+    "geometryKind": "station-chain",
+    "coordinates": [
+      [30.262, 120.154],
+      [30.2935486, 120.2082034]
+    ],
+    "inferred": true,
+    "from": "westlake-north",
+    "to": "hangzhou-east",
+    "mapNote": "按离开湖滨后到达车站的顺序连接，交通方式未确认。"
+  }
+]

@@ -1,1353 +1,1053 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="寿险精算数学复习笔记，涵盖单生命生存模型、死亡保险、生存年金、净保费、责任准备金与多生命模型。">
-    <meta name="theme-color" content="#0e3a5d">
-    <title>寿险精算数学复习笔记｜MNFE2O4</title>
-    <link rel="stylesheet" href="../style.css">
-    <script src="../article-math.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="寿险精算数学复习笔记，涵盖单生命生存模型、死亡保险、生存年金、净保费、责任准备金与多生命模型。">
+  <meta name="theme-color" content="#0e3a5d">
+  <title>寿险精算数学复习笔记｜MNFE2O4</title>
+  <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../assets/css/articles.css">  <script src="../article-math.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
-
 <body>
-    <a class="skip-link" href="#main-content">跳转到主要内容</a>
-    <header class="site-header site-header--compact">
-        <div class="top-bar">
-            <a class="site-name" href="../index.html">MNFE2O4</a>
-            <nav class="nav-links" aria-label="主导航">
-                <a href="../index.html">首页</a>
-                <a href="../about.html">关于我</a>
-                <a href="../index.html#works">文章列表</a>
-                <a href="../index.html#contact">联系方式</a>
-            </nav>
-        </div>
-        <div class="hero hero--compact">
-            <p class="eyebrow">Actuarial Notes</p>
-            <h1>寿险精算数学复习笔记</h1>
-            <p class="hero-text">围绕单生命生存模型、死亡保险、生存年金、净保费、责任准备金与多生命模型整理的一份期末复习笔记。</p>
-        </div>
-    </header>
-    <main id="main-content">
-        <article class="article-shell">
-
-<section class="card">
-                <div class="section-heading">
-                    <p class="section-label">文章简介</p>
-                    <h2>这份复习笔记涵盖什么</h2>
-                </div>
-                <p>这份笔记按章节整理了寿险精算数学中最常见的生存模型、死亡保险、生存年金、净保费、责任准备金与多生命模型公式，适合作为期末复习时的提纲。</p>
-            </section>
-<section class="card">
-                <div class="section-heading">
-                    <p class="section-label">基础约定</p>
-                    <h2>0. 通用符号</h2>
-                </div>
-                <p>寿险精算的核心是把未来随机现金流折现到签单时点，然后取期望。</p>
-                <p>常用利息符号：</p>
-                <p>
-                    \[
-                    v=\frac{1}{1+i},\qquad d=\frac{i}{1+i}=1-v,\qquad \delta=\ln(1+i),\qquad v^t=e^{-\delta t}.
-                    \]
-                </p>
-                <p>寿命与未来寿命：</p>
-                <p>
-                    \[
-                    X=\text{新生个体寿命},\qquad T(x)=X-x\mid X&gt;x.
-                    \]
-                </p>
-                <p>其中 \(T(x)\) 是 \((x)\) 的未来寿命。其整值部分和小数部分记为</p>
-                <p>
-                    \[
-                    K(x)=\lfloor T(x)\rfloor,\qquad S(x)=T(x)-K(x).
-                    \]
-                </p>
-                <p>常用符号约定：</p>
-                <ul class="feature-list">
-                    <li>上横线，例如 \(\bar A\)、\(\bar a\)，通常表示连续模型或死亡即刻给付。</li>
-                    <li>无横线的 \(A\)、\(a\)、\(\ddot a\)，通常表示离散模型。</li>
-                    <li>\(\ddot a\) 表示期初付年金，\(a\) 表示期末付年金。</li>
-                    <li>\(A^1_{x:\overline{n}|}\) 表示 \(n\) 年定期死亡保险；\(A_{x:\overline{n}|}\) 表示 \(n\) 年生死合险。</li>
-                    <li>\({}_nE_x=v^n{}_np_x\) 表示 \(n\) 年期纯生存保险的精算现值。</li>
-                </ul>
-            </section>
-            <section class="card">
-                <div class="section-heading">
-                    <p class="section-label">章节内容</p>
-                    <h2>1. 单生命生存模型</h2>
-                </div>
-                <h3>1.1 寿命、生存函数与剩余寿命</h3>
-                <p>设新生个体的寿命为随机变量 \(X\)。其分布函数、密度函数与生存函数分别为</p>
-                <p class="math-block">
-\[
-F_X(x)=\mathbb{P}(0\le X\le x),\qquad f_X(x)=F_X&#39;(x),
-\]
-                </p>
-                <p class="math-block">
-\[
+  <a class="skip-link" href="#main-content">跳转到主要内容</a>
+  <header class="site-header site-header--compact">
+    <div class="top-bar">
+      <a class="site-name" href="../index.html">MNFE2O4</a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../index.html#works">文章与项目</a>
+        <a href="../about.html">关于我</a>
+        <a href="../travel/index.html">旅行手记</a>
+        <a href="../index.html#contact">联系方式</a>
+      </nav>
+    </div>
+    <div class="hero hero--compact">
+      <p class="eyebrow">Actuarial Notes</p>
+      <h1>寿险精算数学复习笔记</h1>
+      <p class="hero-text">围绕单生命生存模型、死亡保险、生存年金、净保费、责任准备金与多生命模型整理的一份期末复习笔记。</p>
+    </div>
+  </header>
+  <main id="main-content">
+<article class="article-shell">
+<section class="card" id="intro">
+<div class="section-heading"><p class="section-label">文章简介</p><h2>这份复习笔记涵盖什么</h2></div>
+<p>这份笔记按章节整理了寿险精算数学中最常见的生存模型、死亡保险、生存年金、净保费、责任准备金与多生命模型公式，适合作为期末复习时的提纲。</p>
+<details class="article-toc"><summary>文章目录</summary><nav aria-label="文章目录"><ul>
+<li class="toc-h2"><a href="#section-0">0. 通用符号</a></li>
+<li class="toc-h2"><a href="#section-1">1. 单生命生存模型</a></li>
+<li class="toc-h3"><a href="#section-1-1">1.1 寿命、生存函数与剩余寿命</a></li>
+<li class="toc-h3"><a href="#section-1-2">1.2 常用生存概率与死亡概率符号</a></li>
+<li class="toc-h3"><a href="#section-1-3">1.3 整值剩余寿命</a></li>
+<li class="toc-h3"><a href="#section-1-4">1.4 死亡力</a></li>
+<li class="toc-h3"><a href="#section-1-5">1.5 剩余寿命期望</a></li>
+<li class="toc-h3"><a href="#section-1-6">1.6 寿命分布参数模型</a></li>
+<li class="toc-h3"><a href="#section-1-7">1.7 随机生存群与生命表</a></li>
+<li class="toc-h3"><a href="#section-1-8">1.8 分数年龄上的分布假设</a></li>
+<li class="toc-h4"><a href="#section-UDD-假设">UDD 假设</a></li>
+<li class="toc-h4"><a href="#section-常数死亡力假设">常数死亡力假设</a></li>
+<li class="toc-h4"><a href="#section-Balducci-假设">Balducci 假设</a></li>
+<li class="toc-h3"><a href="#section-1-9">1.9 选择生命表与终极生命表</a></li>
+<li class="toc-h2"><a href="#section-2">2. 死亡保险</a></li>
+<li class="toc-h3"><a href="#section-2-1">2.1 基本险种与符号</a></li>
+<li class="toc-h3"><a href="#section-2-2">2.2 定期寿险、终身寿险和生存保险</a></li>
+<li class="toc-h3"><a href="#section-2-3">2.3 生死合险</a></li>
+<li class="toc-h3"><a href="#section-2-4">2.4 分解与递推公式</a></li>
+<li class="toc-h3"><a href="#section-2-5">2.5 UDD 假设下不同给付时刻的关系</a></li>
+<li class="toc-h3"><a href="#section-2-6">2.6 矩与方差</a></li>
+<li class="toc-h3"><a href="#section-2-7">2.7 一年划分为 \(m\) 个区间给付</a></li>
+<li class="toc-h2"><a href="#section-3">3. 生存年金</a></li>
+<li class="toc-h3"><a href="#section-3-1">3.1 生存年金分类与符号</a></li>
+<li class="toc-h3"><a href="#section-3-2">3.2 基本精算现值</a></li>
+<li class="toc-h3"><a href="#section-3-3">3.3 年金与寿险的关系</a></li>
+<li class="toc-h3"><a href="#section-3-4">3.4 延期年金、递推与保证期年金</a></li>
+<li class="toc-h3"><a href="#section-3-5">3.5 一年给付 \(m\) 次的年金</a></li>
+<li class="toc-h3"><a href="#section-3-6">3.6 精算终值</a></li>
+<li class="toc-h3"><a href="#section-3-7">3.7 年金模型在金融中的应用</a></li>
+<li class="toc-h2"><a href="#section-4">4. 净保费</a></li>
+<li class="toc-h3"><a href="#section-4-1">4.1 平衡原则与签单损失量</a></li>
+<li class="toc-h3"><a href="#section-4-2">4.2 均衡净保费的一般计算方式</a></li>
+<li class="toc-h3"><a href="#section-4-3">4.3 常用净保费符号</a></li>
+<li class="toc-h3"><a href="#section-4-4">4.4 UDD 假设下的保费关系</a></li>
+<li class="toc-h3"><a href="#section-4-5">4.5 毛保费</a></li>
+<li class="toc-h3"><a href="#section-4-6">4.6 组合百分数原则</a></li>
+<li class="toc-h2"><a href="#section-5">5. 净责任准备金</a></li>
+<li class="toc-h3"><a href="#section-5-1">5.1 净责任准备金的含义</a></li>
+<li class="toc-h3"><a href="#section-5-2">5.2 常用符号</a></li>
+<li class="toc-h3"><a href="#section-5-3">5.3 前瞻法</a></li>
+<li class="toc-h3"><a href="#section-5-4">5.4 未来损失量方差</a></li>
+<li class="toc-h3"><a href="#section-5-5">5.5 其他形式</a></li>
+<li class="toc-h3"><a href="#section-5-6">5.6 后溯公式</a></li>
+<li class="toc-h3"><a href="#section-5-7">5.7 递推公式</a></li>
+<li class="toc-h3"><a href="#section-5-8">5.8 每年缴纳 \(m\) 次保费</a></li>
+<li class="toc-h3"><a href="#section-5-9">5.9 修正责任准备金</a></li>
+<li class="toc-h2"><a href="#section-6">6. 多生命生存模型</a></li>
+<li class="toc-h3"><a href="#section-6-1">6.1 联合分布与联合生存函数</a></li>
+<li class="toc-h3"><a href="#section-6-2">6.2 联合生存状态与最后生存状态</a></li>
+<li class="toc-h3"><a href="#section-6-3">6.3 独立情形下的常用关系</a></li>
+<li class="toc-h3"><a href="#section-6-4">6.4 死亡次序相关概率</a></li>
+<li class="toc-h3"><a href="#section-6-5">6.5 多生命精算现值</a></li>
+<li class="toc-h3"><a href="#section-6-6">6.6 继承年金</a></li>
+</ul></nav></details>
+</section>
+<section class="card" id="section-0">
+<div class="section-heading"><p class="section-label">基础约定</p><h2>0. 通用符号</h2></div>
+<p>寿险精算的核心是把未来随机现金流折现到签单时点，然后取期望。</p>
+<p>常用利息符号：</p>
+<p class="math-block">\[
+v=\frac{1}{1+i},\qquad d=\frac{i}{1+i}=1-v,\qquad \delta=\ln(1+i),\qquad v^t=e^{-\delta t}.
+\]</p>
+<p>寿命与未来寿命：</p>
+<p class="math-block">\[
+X=\text{新生个体寿命},\qquad T(x)=X-x\mid X&gt;x.
+\]</p>
+<p>其中 \(T(x)\) 是 \((x)\) 的未来寿命。其整值部分和小数部分记为</p>
+<p class="math-block">\[
+K(x)=\lfloor T(x)\rfloor,\qquad S(x)=T(x)-K(x).
+\]</p>
+<p>常用符号约定：</p>
+<ul class="feature-list">
+<li>上横线，例如 \(\bar A\)、\(\bar a\)，通常表示连续模型或死亡即刻给付。</li>
+<li>无横线的 \(A\)、\(a\)、\(\ddot a\)，通常表示离散模型。</li>
+<li>\(\ddot a\) 表示期初付年金，\(a\) 表示期末付年金。</li>
+<li>\(A^1_{x:\overline{n}|}\) 表示 \(n\) 年定期死亡保险；\(A_{x:\overline{n}|}\) 表示 \(n\) 年生死合险。</li>
+<li>\({}_nE_x=v^n{}_np_x\) 表示 \(n\) 年期纯生存保险的精算现值。</li>
+</ul>
+</section>
+<section class="card" id="section-1">
+<div class="section-heading"><p class="section-label">章节内容</p><h2>1. 单生命生存模型</h2></div>
+<h3 id="section-1-1">1.1 寿命、生存函数与剩余寿命</h3>
+<p>设新生个体的寿命为随机变量 \(X\)。其分布函数、密度函数与生存函数分别为</p>
+<p class="math-block">\[
+F_X(x)=\mathbb{P}(0\le X\le x),\qquad f_X(x)=F_X&#x27;(x),
+\]</p>
+<p class="math-block">\[
 s(x)=\mathbb{P}(X&gt;x)=1-F_X(x),
-\]
-                </p>
-                <p>因此</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>因此</p>
+<p class="math-block">\[
 f_X(x)=-\frac{d}{dx}s(x).
-\]
-                </p>
-                <p>对已经活到 \(x\) 岁的个体，记为 \((x)\)。其未来生存时间，即剩余寿命，为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>对已经活到 \(x\) 岁的个体，记为 \((x)\)。其未来生存时间，即剩余寿命，为</p>
+<p class="math-block">\[
 T(x)=X-x.
-\]
-                </p>
-                <p>其分布函数、密度函数和生存函数分别记为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>其分布函数、密度函数和生存函数分别记为</p>
+<p class="math-block">\[
 F_{T(x)}(t),\qquad f_{T(x)}(t),\qquad s_{T(x)}(t).
-\]
-                </p>
-                <p>由条件概率可得</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>由条件概率可得</p>
+<p class="math-block">\[
 F_{T(x)}(t)=\mathbb{P}(X-x\le t\mid X&gt;x)
 =\frac{\mathbb{P}(x&lt;X\le x+t)}{\mathbb{P}(X&gt;x)}.
-\]
-                </p>
-                <p>所以</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>所以</p>
+<p class="math-block">\[
 F_{T(x)}(t)=\frac{F_X(x+t)-F_X(x)}{1-F_X(x)}
 =\frac{s(x)-s(x+t)}{s(x)},
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 f_{T(x)}(t)=\frac{f_X(x+t)}{s(x)}.
-\]
-                </p>
-                <blockquote>
-                    <p>注：这里 \(x\) 表示已经达到的年龄，\(t\) 表示从 \(x\) 岁开始向后看的未来时间。</p>
-                </blockquote>
-                <h3>1.2 常用生存概率与死亡概率符号</h3>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>注：这里 \(x\) 表示已经达到的年龄，\(t\) 表示从 \(x\) 岁开始向后看的未来时间。</p>
+</blockquote>
+<h3 id="section-1-2">1.2 常用生存概率与死亡概率符号</h3>
+<p class="math-block">\[
 {}_tp_x=\mathbb{P}(T(x)&gt;t)=\frac{s(x+t)}{s(x)}.
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 {}_tq_x=\mathbb{P}(0&lt;T(x)\le t)
 =\frac{s(x)-s(x+t)}{s(x)}=1-{}_tp_x.
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 {}_{u|t}q_x=\mathbb{P}(u&lt;T(x)\le u+t)
 =\frac{s(x+u)-s(x+u+t)}{s(x)}.
-\]
-                </p>
-                <p>进一步有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>进一步有</p>
+<p class="math-block">\[
 {}_{u|t}q_x={}_up_x\,{}_tq_{x+u}={}_up_x-{}_{u+t}p_x.
-\]
-                </p>
-                <p>当 \(t=1\) 时，简记为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>当 \(t=1\) 时，简记为</p>
+<p class="math-block">\[
 {}_1p_x=p_x,\qquad {}_1q_x=q_x,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 {}_{u|1}q_x={}_{u|}q_x.
-\]
-                </p>
-                <h3>1.3 整值剩余寿命</h3>
-                <p>记 \(K(x)\) 为 \(T(x)\) 的整数部分，\(S(x)\) 为小数部分，则</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-1-3">1.3 整值剩余寿命</h3>
+<p>记 \(K(x)\) 为 \(T(x)\) 的整数部分，\(S(x)\) 为小数部分，则</p>
+<p class="math-block">\[
 T(x)=K(x)+S(x).
-\]
-                </p>
-                <p>对 \(k=0,1,2,\ldots\)，有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>对 \(k=0,1,2,\ldots\)，有</p>
+<p class="math-block">\[
 \mathbb{P}(K(x)=k)=\mathbb{P}(k\le T(x)&lt;k+1)
 ={}_kp_x-{}_{k+1}p_x={}_{k|}q_x.
-\]
-                </p>
-                <p>也可以写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>也可以写为</p>
+<p class="math-block">\[
 \mathbb{P}(K(x)=k)={}_kp_x q_{x+k}.
-\]
-                </p>
-                <h3>1.4 死亡力</h3>
-                <p>死亡力，也称死力、瞬时死亡率，定义为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-1-4">1.4 死亡力</h3>
+<p>死亡力，也称死力、瞬时死亡率，定义为</p>
+<p class="math-block">\[
 \mu_x=\lim_{\Delta x\to 0^+}
 \frac{\mathbb{P}(x&lt;X\le x+\Delta x\mid X&gt;x)}{\Delta x}
 =\frac{f_X(x)}{s(x)}.
-\]
-                </p>
-                <blockquote>
-                    <p>注：\(\mu_xdx\) 可理解为在很短年龄区间 \([x,x+dx]\) 内死亡的人数占 \(x\) 岁生存人数的比例。</p>
-                </blockquote>
-                <p>对 \((x)\) 的剩余寿命，有</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>注：\(\mu_xdx\) 可理解为在很短年龄区间 \([x,x+dx]\) 内死亡的人数占 \(x\) 岁生存人数的比例。</p>
+</blockquote>
+<p>对 \((x)\) 的剩余寿命，有</p>
+<p class="math-block">\[
 f_{T(x)}(t)={}_tp_x\mu_{x+t}.
-\]
-                </p>
-                <p>该式可理解为：“先活到 \(x+t\) 岁”乘以“在 \(x+t\) 附近瞬时死亡”。同时</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>该式可理解为：“先活到 \(x+t\) 岁”乘以“在 \(x+t\) 附近瞬时死亡”。同时</p>
+<p class="math-block">\[
 \frac{d}{dt}({}_tp_x)=-{}_tp_x\mu_{x+t}.
-\]
-                </p>
-                <p>因此</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>因此</p>
+<p class="math-block">\[
 {}_tp_x=\exp\left(-\int_0^t\mu_{x+s}\,ds\right).
-\]
-                </p>
-                <p>若 \(0&lt;h&lt;t\)，则</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>若 \(0&lt;h&lt;t\)，则</p>
+<p class="math-block">\[
 {}_tp_x={}_hp_x\,{}_{t-h}p_{x+h}.
-\]
-                </p>
-                <h3>1.5 剩余寿命期望</h3>
-                <p>完整剩余寿命的期望记为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-1-5">1.5 剩余寿命期望</h3>
+<p>完整剩余寿命的期望记为</p>
+<p class="math-block">\[
 \overset{\circ}{e}_x=\mathbb{E}(T(x)).
-\]
-                </p>
-                <p>整值剩余寿命的期望记为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>整值剩余寿命的期望记为</p>
+<p class="math-block">\[
 e_x=\mathbb{E}(K(x)).
-\]
-                </p>
-                <p>常用计算公式为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>常用计算公式为</p>
+<p class="math-block">\[
 \overset{\circ}{e}_x=\int_0^{\infty}{}_tp_x\,dt,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 e_x=\sum_{n=1}^{\infty}{}_np_x.
-\]
-                </p>
-                <p>递推关系为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>递推关系为</p>
+<p class="math-block">\[
 e_x=p_x(1+e_{x+1}).
-\]
-                </p>
-                <h3>1.6 寿命分布参数模型</h3>
-                                <div class="table-scroll">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>模型</th>
-                                <th>死亡力或生存函数特征</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>de Moivre</td>
-                                <td>生存函数线性，常见形式为 \(s(x)=1-\frac{x}{\omega}\)</td>
-                            </tr>
-                            <tr>
-                                <td>Gompertz</td>
-                                <td>死亡力为指数形式，\(\mu(x)=BC^x\)</td>
-                            </tr>
-                            <tr>
-                                <td>Makeham</td>
-                                <td>在 Gompertz 死亡力基础上加常数项，\(\mu(x)=A+BC^x\)</td>
-                            </tr>
-                            <tr>
-                                <td>Weibull</td>
-                                <td>死亡力为幂函数形式</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <blockquote>
-                    <p>注：参数模型主要用于用简单解析式拟合寿命分布；传统寿险精算中，更常用生命表描述寿命分布。</p>
-                </blockquote>
-                <h3>1.7 随机生存群与生命表</h3>
-                <p>设初始有 \(\ell_0\) 个个体，寿命服从共同生存分布。记实际活到 \(x\) 岁的人数为 \(\mathscr{L}(x)\)，其期望为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-1-6">1.6 寿命分布参数模型</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>死亡力或生存函数特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>de Moivre</td>
+<td>生存函数线性，常见形式为 \(s(x)=1-\frac{x}{\omega}\)</td>
+</tr>
+<tr>
+<td>Gompertz</td>
+<td>死亡力为指数形式，\(\mu(x)=BC^x\)</td>
+</tr>
+<tr>
+<td>Makeham</td>
+<td>在 Gompertz 死亡力基础上加常数项，\(\mu(x)=A+BC^x\)</td>
+</tr>
+<tr>
+<td>Weibull</td>
+<td>死亡力为幂函数形式</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>注：参数模型主要用于用简单解析式拟合寿命分布；传统寿险精算中，更常用生命表描述寿命分布。</p>
+</blockquote>
+<h3 id="section-1-7">1.7 随机生存群与生命表</h3>
+<p>设初始有 \(\ell_0\) 个个体，寿命服从共同生存分布。记实际活到 \(x\) 岁的人数为 \(\mathscr{L}(x)\)，其期望为</p>
+<p class="math-block">\[
 \ell_x=\mathbb{E}(\mathscr{L}(x)).
-\]
-                </p>
-                <p>记 \([x,x+t)\) 内死亡人数为 \({}_t\mathscr{D}_x\)，其期望为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>记 \([x,x+t)\) 内死亡人数为 \({}_t\mathscr{D}_x\)，其期望为</p>
+<p class="math-block">\[
 {}_td_x=\mathbb{E}({}_t\mathscr{D}_x).
-\]
-                </p>
-                <p>则</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>则</p>
+<p class="math-block">\[
 {}_td_x=\ell_x-\ell_{x+t}.
-\]
-                </p>
-                <blockquote>
-                    <p>易错点：死亡人数应为期初生存人数减期末生存人数，即 \(\ell_x-\ell_{x+t}\)，不是 \(\ell_{x+t}-\ell_x\)。</p>
-                </blockquote>
-                <p>生命表中的常用关系为</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>易错点：死亡人数应为期初生存人数减期末生存人数，即 \(\ell_x-\ell_{x+t}\)，不是 \(\ell_{x+t}-\ell_x\)。</p>
+</blockquote>
+<p>生命表中的常用关系为</p>
+<p class="math-block">\[
 {}_tp_x=\frac{\ell_{x+t}}{\ell_x},\qquad
 {}_tq_x=\frac{{}_td_x}{\ell_x}.
-\]
-                </p>
-                <p>死亡力与生命表函数满足</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>死亡力与生命表函数满足</p>
+<p class="math-block">\[
 \frac{d\ell_x}{dx}=-\ell_x\mu_x.
-\]
-                </p>
-                <p>生命表的历史脉络可简记为：约翰&#183;格朗特于 1662 年提出生命表思想，哈雷于 1693 年构造第一张完整生命表。</p>
-                <h3>1.8 分数年龄上的分布假设</h3>
-                <p>生命表通常只给出整数年龄处的信息。对于 \(x+t\) 这样的分数年龄，需要额外假设。</p>
-                <h4>UDD 假设</h4>
-                <p>UDD，即死亡均匀分布假设，也可理解为生存函数在整数年龄之间线性插值：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>生命表的历史脉络可简记为：约翰·格朗特于 1662 年提出生命表思想，哈雷于 1693 年构造第一张完整生命表。</p>
+<h3 id="section-1-8">1.8 分数年龄上的分布假设</h3>
+<p>生命表通常只给出整数年龄处的信息。对于 \(x+t\) 这样的分数年龄，需要额外假设。</p>
+<h4 id="section-UDD-假设">UDD 假设</h4>
+<p>UDD，即死亡均匀分布假设，也可理解为生存函数在整数年龄之间线性插值：</p>
+<p class="math-block">\[
 s(x+t)=(1-t)s(x)+t s(x+1),\qquad 0&lt;t&lt;1.
-\]
-                </p>
-                <p>此时</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>此时</p>
+<p class="math-block">\[
 \ell_{x+t}=(1-t)\ell_x+t\ell_{x+1},
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 {}_td_x=t d_x,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 {}_tq_x=tq_x,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 {}_tp_x=1-tq_x,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 f_{T(x)}(t)=q_x,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 \mu_{x+t}=\frac{q_x}{1-tq_x}.
-\]
-                </p>
-                <p>若每一年龄年都满足 UDD，则 \(K(x)\) 与 \(S(x)\) 相互独立，且 \(S(x)\sim U(0,1)\)。因此</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>若每一年龄年都满足 UDD，则 \(K(x)\) 与 \(S(x)\) 相互独立，且 \(S(x)\sim U(0,1)\)。因此</p>
+<p class="math-block">\[
 \overset{\circ}{e}_x=e_x+\frac12.
-\]
-                </p>
-                <h4>常数死亡力假设</h4>
-                <p>常数死亡力假设是指在 \([x,x+1)\) 上 \(\ln s(x+t)\) 线性：</p>
-                <p class="math-block">
-\[
+\]</p>
+<h4 id="section-常数死亡力假设">常数死亡力假设</h4>
+<p>常数死亡力假设是指在 \([x,x+1)\) 上 \(\ln s(x+t)\) 线性：</p>
+<p class="math-block">\[
 \ln s(x+t)=(1-t)\ln s(x)+t\ln s(x+1).
-\]
-                </p>
-                <p>此时死亡力为常数：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>此时死亡力为常数：</p>
+<p class="math-block">\[
 \mu_{x+t}=-\ln p_x.
-\]
-                </p>
-                <p>并且</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>并且</p>
+<p class="math-block">\[
 {}_tp_x=p_x^t,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 {}_tq_x=1-p_x^t,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 f_{T(x)}(t)=-p_x^t\ln p_x.
-\]
-                </p>
-                <h4>Balducci 假设</h4>
-                <p>Balducci 假设是指 \(1/s(x+t)\) 在整数年龄之间线性：</p>
-                <p class="math-block">
-\[
+\]</p>
+<h4 id="section-Balducci-假设">Balducci 假设</h4>
+<p>Balducci 假设是指 \(1/s(x+t)\) 在整数年龄之间线性：</p>
+<p class="math-block">\[
 \frac1{s(x+t)}=\frac{1-t}{s(x)}+\frac{t}{s(x+1)}.
-\]
-                </p>
-                <p>此时</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>此时</p>
+<p class="math-block">\[
 {}_tp_x=\frac{p_x}{1-(1-t)q_x},
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 {}_tq_x=\frac{tq_x}{1-(1-t)q_x},
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 \mu_{x+t}=\frac{q_x}{1-(1-t)q_x}.
-\]
-                </p>
-                <blockquote>
-                    <p>对比记忆：UDD 下死亡力随 \(t\) 上升；常数死亡力假设下死亡力不变；Balducci 假设下死亡力随 \(t\) 下降。</p>
-                </blockquote>
-                <h3>1.9 选择生命表与终极生命表</h3>
-                <p>若投保前需要体检，新参保人群短期死亡率通常低于已参保人群。为了刻画这种“选择效应”，可使用选择-终极生命表：在选择期内采用选择死亡率；选择期结束后，死亡率回到终极生命表状态。</p>
-                <blockquote>
-                    <p>记忆：选择期内死亡率较低；选择期过后回到普通的终极表。</p>
-                </blockquote>
-            </section>
-            <section class="card">
-                <div class="section-heading">
-                    <p class="section-label">章节内容</p>
-                    <h2>2. 死亡保险</h2>
-                </div>
-                <h3>2.1 基本险种与符号</h3>
-                <p>死亡保险以被保险人在保险期限内死亡为给付条件。常见险种包括定期寿险、终身寿险、延期寿险、生存保险和生死合险。</p>
-                                <div class="table-scroll">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>险种</th>
-                                <th>年末给付符号</th>
-                                <th>死亡即刻给付符号或说明</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>\(n\) 年期定期寿险</td>
-                                <td>\(A^1_{x:\overline{n}|}\)</td>
-                                <td>\(\bar A^1_{x:\overline{n}|}\)</td>
-                            </tr>
-                            <tr>
-                                <td>终身寿险</td>
-                                <td>\(A_x\)</td>
-                                <td>\(\bar A_x\)</td>
-                            </tr>
-                            <tr>
-                                <td>延期 \(m\) 年 \(n\) 年期寿险</td>
-                                <td>\({}_{m|n}A_x\)</td>
-                                <td>\({}_{m|n}\bar A_x\)</td>
-                            </tr>
-                            <tr>
-                                <td>延期 \(m\) 年终身寿险</td>
-                                <td>\({}_{m|}A_x\)</td>
-                                <td>\({}_{m|}\bar A_x\)</td>
-                            </tr>
-                            <tr>
-                                <td>\(n\) 年期生存保险</td>
-                                <td>\({}_nE_x\)</td>
-                                <td>生存给付在 \(n\) 年末</td>
-                            </tr>
-                            <tr>
-                                <td>\(n\) 年期生死合险</td>
-                                <td>\(A_{x:\overline{n}|}\)</td>
-                                <td>\(\bar A_{x:\overline{n}|}\)</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <blockquote>
-                    <p>注：\({}_nE_x=v^n{}_np_x\) 同时包含贴现因子和生存概率。它在寿险中也可看作 \(n\) 年期生存保险的精算现值。</p>
-                </blockquote>
-                <h3>2.2 定期寿险、终身寿险和生存保险</h3>
-                <p>死亡即刻给付的 \(n\) 年期定期寿险：</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>对比记忆：UDD 下死亡力随 \(t\) 上升；常数死亡力假设下死亡力不变；Balducci 假设下死亡力随 \(t\) 下降。</p>
+</blockquote>
+<h3 id="section-1-9">1.9 选择生命表与终极生命表</h3>
+<p>若投保前需要体检，新参保人群短期死亡率通常低于已参保人群。为了刻画这种“选择效应”，可使用选择-终极生命表：在选择期内采用选择死亡率；选择期结束后，死亡率回到终极生命表状态。</p>
+<blockquote>
+<p>记忆：选择期内死亡率较低；选择期过后回到普通的终极表。</p>
+</blockquote>
+</section>
+<section class="card" id="section-2">
+<div class="section-heading"><p class="section-label">章节内容</p><h2>2. 死亡保险</h2></div>
+<h3 id="section-2-1">2.1 基本险种与符号</h3>
+<p>死亡保险以被保险人在保险期限内死亡为给付条件。常见险种包括定期寿险、终身寿险、延期寿险、生存保险和生死合险。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>险种</th>
+<th>年末给付符号</th>
+<th>死亡即刻给付符号或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(n\) 年期定期寿险</td>
+<td>\(A^1_{x:\overline{n}|}\)</td>
+<td>\(\bar A^1_{x:\overline{n}|}\)</td>
+</tr>
+<tr>
+<td>终身寿险</td>
+<td>\(A_x\)</td>
+<td>\(\bar A_x\)</td>
+</tr>
+<tr>
+<td>延期 \(m\) 年 \(n\) 年期寿险</td>
+<td>\({}_{m|n}A_x\)</td>
+<td>\({}_{m|n}\bar A_x\)</td>
+</tr>
+<tr>
+<td>延期 \(m\) 年终身寿险</td>
+<td>\({}_{m|}A_x\)</td>
+<td>\({}_{m|}\bar A_x\)</td>
+</tr>
+<tr>
+<td>\(n\) 年期生存保险</td>
+<td>\({}_nE_x\)</td>
+<td>生存给付在 \(n\) 年末</td>
+</tr>
+<tr>
+<td>\(n\) 年期生死合险</td>
+<td>\(A_{x:\overline{n}|}\)</td>
+<td>\(\bar A_{x:\overline{n}|}\)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>注：\({}_nE_x=v^n{}_np_x\) 同时包含贴现因子和生存概率。它在寿险中也可看作 \(n\) 年期生存保险的精算现值。</p>
+</blockquote>
+<h3 id="section-2-2">2.2 定期寿险、终身寿险和生存保险</h3>
+<p>死亡即刻给付的 \(n\) 年期定期寿险：</p>
+<p class="math-block">\[
 \bar A^1_{x:\overline{n}|}=\int_0^n v^t{}_tp_x\mu_{x+t}\,dt.
-\]
-                </p>
-                <p>死亡保单年度末给付的 \(n\) 年期定期寿险：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>死亡保单年度末给付的 \(n\) 年期定期寿险：</p>
+<p class="math-block">\[
 A^1_{x:\overline{n}|}=\sum_{k=0}^{n-1}v^{k+1}{}_{k|}q_x.
-\]
-                </p>
-                <p>终身寿险为定期寿险期限趋于无穷时的情形：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>终身寿险为定期寿险期限趋于无穷时的情形：</p>
+<p class="math-block">\[
 \bar A_x=\int_0^{\infty}v^t{}_tp_x\mu_{x+t}\,dt,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 A_x=\sum_{k=0}^{\infty}v^{k+1}{}_{k|}q_x.
-\]
-                </p>
-                <p>生存保险为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>生存保险为</p>
+<p class="math-block">\[
 {}_nE_x=v^n{}_np_x.
-\]
-                </p>
-                <h3>2.3 生死合险</h3>
-                <p>\(n\) 年期生死合险由 \(n\) 年期定期寿险和 \(n\) 年期生存保险组成。</p>
-                <p>死亡即刻给付时：</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-2-3">2.3 生死合险</h3>
+<p>\(n\) 年期生死合险由 \(n\) 年期定期寿险和 \(n\) 年期生存保险组成。</p>
+<p>死亡即刻给付时：</p>
+<p class="math-block">\[
 \bar A_{x:\overline{n}|}=\bar A^1_{x:\overline{n}|}+{}_nE_x.
-\]
-                </p>
-                <p>死亡保单年度末给付时：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>死亡保单年度末给付时：</p>
+<p class="math-block">\[
 A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+{}_nE_x.
-\]
-                </p>
-                <blockquote>
-                    <p>易错点：定期寿险 \(A^1_{x:\overline{n}|}\) 不包含生存给付；生死合险 \(A_{x:\overline{n}|}\) 包含期满生存给付。</p>
-                </blockquote>
-                <h3>2.4 分解与递推公式</h3>
-                <p>对 \(0&lt;m&lt;n\)，死亡即刻给付的定期寿险有</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>易错点：定期寿险 \(A^1_{x:\overline{n}|}\) 不包含生存给付；生死合险 \(A_{x:\overline{n}|}\) 包含期满生存给付。</p>
+</blockquote>
+<h3 id="section-2-4">2.4 分解与递推公式</h3>
+<p>对 \(0&lt;m&lt;n\)，死亡即刻给付的定期寿险有</p>
+<p class="math-block">\[
 \bar A^1_{x:\overline{n}|}=\bar A^1_{x:\overline{m}|}+{}_mE_x\bar A^1_{x+m:\overline{n-m}|}.
-\]
-                </p>
-                <p>死亡保单年度末给付的定期寿险有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>死亡保单年度末给付的定期寿险有</p>
+<p class="math-block">\[
 A^1_{x:\overline{n}|}=A^1_{x:\overline{m}|}+{}_mE_xA^1_{x+m:\overline{n-m}|}.
-\]
-                </p>
-                <p>生死合险有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>生死合险有</p>
+<p class="math-block">\[
 A_{x:\overline{n}|}=A^1_{x:\overline{m}|}+{}_mE_xA_{x+m:\overline{n-m}|}.
-\]
-                </p>
-                <p>终身寿险可分解为前 \(n\) 年定期寿险和 \(n\) 年后延期终身寿险：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>终身寿险可分解为前 \(n\) 年定期寿险和 \(n\) 年后延期终身寿险：</p>
+<p class="math-block">\[
 A_x=A^1_{x:\overline{n}|}+{}_nE_xA_{x+n}.
-\]
-                </p>
-                <p>延期 \(m\) 年、期限 \(n\) 年的寿险可写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>延期 \(m\) 年、期限 \(n\) 年的寿险可写为</p>
+<p class="math-block">\[
 {}_{m|n}A_x=A^1_{x:\overline{m+n}|}-A^1_{x:\overline{m}|}.
-\]
-                </p>
-                <h3>2.5 UDD 假设下不同给付时刻的关系</h3>
-                <p>在每一年龄年 UDD 假设成立时，死亡即刻给付和死亡年末给付之间有</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-2-5">2.5 UDD 假设下不同给付时刻的关系</h3>
+<p>在每一年龄年 UDD 假设成立时，死亡即刻给付和死亡年末给付之间有</p>
+<p class="math-block">\[
 \bar A_x=\frac{i}{\delta}A_x,
-\]
-                </p>
-                <p>等价地</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>等价地</p>
+<p class="math-block">\[
 \delta\bar A_x=iA_x.
-\]
-                </p>
-                <p>类似地，定期寿险也有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>类似地，定期寿险也有</p>
+<p class="math-block">\[
 \bar A^1_{x:\overline{n}|}=\frac{i}{\delta}A^1_{x:\overline{n}|}.
-\]
-                </p>
-                <blockquote>
-                    <p>易错点：\(\frac{i}{\delta}\) 转换适用于“死亡给付”部分。生死合险包含期满生存给付，所以不能把整个 \(A_{x:\overline{n}|}\) 直接乘 \(\frac{i}{\delta}\)。</p>
-                </blockquote>
-                <p>生死合险在 UDD 假设下应写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>易错点：\(\frac{i}{\delta}\) 转换适用于“死亡给付”部分。生死合险包含期满生存给付，所以不能把整个 \(A_{x:\overline{n}|}\) 直接乘 \(\frac{i}{\delta}\)。</p>
+</blockquote>
+<p>生死合险在 UDD 假设下应写为</p>
+<p class="math-block">\[
 \bar A_{x:\overline{n}|}=\frac{i}{\delta}A^1_{x:\overline{n}|}+{}_nE_x.
-\]
-                </p>
-                <h3>2.6 矩与方差</h3>
-                <p>若保险给付现值为 \(Z\)，且给付额为 1，\(Z\) 的 \(j\) 阶矩通常可以通过把利息力 \(\delta\) 替换为 \(j\delta\) 来计算：</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-2-6">2.6 矩与方差</h3>
+<p>若保险给付现值为 \(Z\)，且给付额为 1，\(Z\) 的 \(j\) 阶矩通常可以通过把利息力 \(\delta\) 替换为 \(j\delta\) 来计算：</p>
+<p class="math-block">\[
 \mathbb{E}(Z^j)@\delta=\mathbb{E}(Z)@j\delta.
-\]
-                </p>
-                <p>例如，死亡即刻给付的定期寿险有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>例如，死亡即刻给付的定期寿险有</p>
+<p class="math-block">\[
 \mathbb{E}(Z^j)={}^{j}\bar A^1_{x:\overline{n}|},
-\]
-                </p>
-                <p>其中左上标 \(j\) 表示计算时采用利息力 \(j\delta\)，不是保额的 \(j\) 次方。</p>
-                <p>因此</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>其中左上标 \(j\) 表示计算时采用利息力 \(j\delta\)，不是保额的 \(j\) 次方。</p>
+<p>因此</p>
+<p class="math-block">\[
 \operatorname{Var}(Z)=\mathbb{E}(Z^2)-[\mathbb{E}(Z)]^2.
-\]
-                </p>
-                <p>对生死合险，若 \(Z=Z_D+Z_S\)，其中 \(Z_D\) 为死亡给付现值，\(Z_S\) 为生存给付现值，由于二者不能同时发生，\(Z_DZ_S=0\)，故</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>对生死合险，若 \(Z=Z_D+Z_S\)，其中 \(Z_D\) 为死亡给付现值，\(Z_S\) 为生存给付现值，由于二者不能同时发生，\(Z_DZ_S=0\)，故</p>
+<p class="math-block">\[
 \operatorname{Var}(Z)=\operatorname{Var}(Z_D)+\operatorname{Var}(Z_S)-2\mathbb{E}(Z_D)\mathbb{E}(Z_S).
-\]
-                </p>
-                <p>这说明两全保险的方差小于对应死亡保险方差与生存保险方差之和。</p>
-                <h3>2.7 一年划分为 \(m\) 个区间给付</h3>
-                <p>设一年分为 \(m\) 个等间隔区间，死亡在所在区间末给付。在 UDD 假设下，终身寿险有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>这说明两全保险的方差小于对应死亡保险方差与生存保险方差之和。</p>
+<h3 id="section-2-7">2.7 一年划分为 \(m\) 个区间给付</h3>
+<p>设一年分为 \(m\) 个等间隔区间，死亡在所在区间末给付。在 UDD 假设下，终身寿险有</p>
+<p class="math-block">\[
 A_x^{(m)}=\frac{i}{i^{(m)}}A_x.
-\]
-                </p>
-                <p>当 \(m\to\infty\) 时，区间末给付趋近于死亡即刻给付：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>当 \(m\to\infty\) 时，区间末给付趋近于死亡即刻给付：</p>
+<p class="math-block">\[
 A_x^{(m)}\to \bar A_x.
-\]
-                </p>
-            </section>
-            <section class="card">
-                <div class="section-heading">
-                    <p class="section-label">章节内容</p>
-                    <h2>3. 生存年金</h2>
-                </div>
-                <h3>3.1 生存年金分类与符号</h3>
-                <p>生存年金是以年金领取人生存为给付条件的一系列给付。</p>
-                                <div class="table-scroll">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>类别</th>
-                                <th>连续给付</th>
-                                <th>期初给付</th>
-                                <th>期末给付</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>终身生存年金</td>
-                                <td>\(\bar a_x\)</td>
-                                <td>\(\ddot a_x\)</td>
-                                <td>\(a_x\)</td>
-                            </tr>
-                            <tr>
-                                <td>\(n\) 年定期生存年金</td>
-                                <td>\(\bar a_{x:\overline{n}|}\)</td>
-                                <td>\(\ddot a_{x:\overline{n}|}\)</td>
-                                <td>\(a_{x:\overline{n}|}\)</td>
-                            </tr>
-                            <tr>
-                                <td>延期 \(m\) 年终身生存年金</td>
-                                <td>\({}_{m|}\bar a_x\)</td>
-                                <td>\({}_{m|}\ddot a_x\)</td>
-                                <td>\({}_{m|}a_x\)</td>
-                            </tr>
-                            <tr>
-                                <td>延期 \(m\) 年、给付 \(n\) 年生存年金</td>
-                                <td>\({}_{m|}\bar a_{x:\overline{n}|}\)</td>
-                                <td>\({}_{m|}\ddot a_{x:\overline{n}|}\)</td>
-                                <td>\({}_{m|}a_{x:\overline{n}|}\)</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <h3>3.2 基本精算现值</h3>
-                <p>连续终身生存年金：</p>
-                <p class="math-block">
-\[
+\]</p>
+</section>
+<section class="card" id="section-3">
+<div class="section-heading"><p class="section-label">章节内容</p><h2>3. 生存年金</h2></div>
+<h3 id="section-3-1">3.1 生存年金分类与符号</h3>
+<p>生存年金是以年金领取人生存为给付条件的一系列给付。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>连续给付</th>
+<th>期初给付</th>
+<th>期末给付</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>终身生存年金</td>
+<td>\(\bar a_x\)</td>
+<td>\(\ddot a_x\)</td>
+<td>\(a_x\)</td>
+</tr>
+<tr>
+<td>\(n\) 年定期生存年金</td>
+<td>\(\bar a_{x:\overline{n}|}\)</td>
+<td>\(\ddot a_{x:\overline{n}|}\)</td>
+<td>\(a_{x:\overline{n}|}\)</td>
+</tr>
+<tr>
+<td>延期 \(m\) 年终身生存年金</td>
+<td>\({}_{m|}\bar a_x\)</td>
+<td>\({}_{m|}\ddot a_x\)</td>
+<td>\({}_{m|}a_x\)</td>
+</tr>
+<tr>
+<td>延期 \(m\) 年、给付 \(n\) 年生存年金</td>
+<td>\({}_{m|}\bar a_{x:\overline{n}|}\)</td>
+<td>\({}_{m|}\ddot a_{x:\overline{n}|}\)</td>
+<td>\({}_{m|}a_{x:\overline{n}|}\)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-3-2">3.2 基本精算现值</h3>
+<p>连续终身生存年金：</p>
+<p class="math-block">\[
 \bar a_x=\int_0^{\infty}v^t{}_tp_x\,dt.
-\]
-                </p>
-                <p>期初终身生存年金：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>期初终身生存年金：</p>
+<p class="math-block">\[
 \ddot a_x=\sum_{k=0}^{\infty}v^k{}_kp_x.
-\]
-                </p>
-                <p>期末终身生存年金：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>期末终身生存年金：</p>
+<p class="math-block">\[
 a_x=\sum_{k=1}^{\infty}v^k{}_kp_x.
-\]
-                </p>
-                <p>定期年金只需把求和或积分的范围限制在给付期限内。</p>
-                <h3>3.3 年金与寿险的关系</h3>
-                <p>连续终身生存年金与死亡即刻给付终身寿险满足</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>定期年金只需把求和或积分的范围限制在给付期限内。</p>
+<h3 id="section-3-3">3.3 年金与寿险的关系</h3>
+<p>连续终身生存年金与死亡即刻给付终身寿险满足</p>
+<p class="math-block">\[
 \delta\bar a_x+\bar A_x=1.
-\]
-                </p>
-                <p>期初终身生存年金与死亡年末给付终身寿险满足</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>期初终身生存年金与死亡年末给付终身寿险满足</p>
+<p class="math-block">\[
 d\ddot a_x+A_x=1.
-\]
-                </p>
-                <p>\(n\) 年定期期初生存年金与 \(n\) 年期生死合险满足</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>\(n\) 年定期期初生存年金与 \(n\) 年期生死合险满足</p>
+<p class="math-block">\[
 d\ddot a_{x:\overline{n}|}+A_{x:\overline{n}|}=1.
-\]
-                </p>
-                <blockquote>
-                    <p>易错点：定期年金关系式中对应的是生死合险 \(A_{x:\overline{n}|}\)，不是定期寿险 \(A^1_{x:\overline{n}|}\)。原因是年金停止时对应“死亡或期满”两种终止方式。</p>
-                </blockquote>
-                <p>期末终身年金也可以写出关系。由于 \(\ddot a_x=1+a_x\)，由 \(d\ddot a_x+A_x=1\) 可得</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>易错点：定期年金关系式中对应的是生死合险 \(A_{x:\overline{n}|}\)，不是定期寿险 \(A^1_{x:\overline{n}|}\)。原因是年金停止时对应“死亡或期满”两种终止方式。</p>
+</blockquote>
+<p>期末终身年金也可以写出关系。由于 \(\ddot a_x=1+a_x\)，由 \(d\ddot a_x+A_x=1\) 可得</p>
+<p class="math-block">\[
 1=ia_x+(1+i)A_x.
-\]
-                </p>
-                <p>同理，定期期末年金有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>同理，定期期末年金有</p>
+<p class="math-block">\[
 a_{x:\overline{n}|}=\ddot a_{x:\overline{n}|}-1+{}_nE_x
 =\ddot a_{x:\overline{n+1}|}-1.
-\]
-                </p>
-                <h3>3.4 延期年金、递推与保证期年金</h3>
-                <p>延期 \(m\) 年终身连续生存年金满足</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-3-4">3.4 延期年金、递推与保证期年金</h3>
+<p>延期 \(m\) 年终身连续生存年金满足</p>
+<p class="math-block">\[
 {}_{m|}\bar a_x={}_mE_x\bar a_{x+m}.
-\]
-                </p>
-                <p>也可以写成</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>也可以写成</p>
+<p class="math-block">\[
 {}_{m|}\bar a_x=\bar a_x-\bar a_{x:\overline{m}|}.
-\]
-                </p>
-                <p>定期连续生存年金递推公式为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>定期连续生存年金递推公式为</p>
+<p class="math-block">\[
 \bar a_{x:\overline{n}|}=\bar a_{x:\overline{m}|}+{}_mE_x\bar a_{x+m:\overline{n-m}|}.
-\]
-                </p>
-                <p>对有 \(n\) 年保证期的终身连续年金，前 \(n\) 年为确定年金，之后若仍生存才继续给付：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>对有 \(n\) 年保证期的终身连续年金，前 \(n\) 年为确定年金，之后若仍生存才继续给付：</p>
+<p class="math-block">\[
 \bar a_{\overline{n}|}+{}_nE_x\bar a_{x+n}.
-\]
-                </p>
-                <h3>3.5 一年给付 \(m\) 次的年金</h3>
-                <p>一年给付 \(m\) 次的期初年金记为 \(\ddot a_x^{(m)}\)。与寿险的关系为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-3-5">3.5 一年给付 \(m\) 次的年金</h3>
+<p>一年给付 \(m\) 次的期初年金记为 \(\ddot a_x^{(m)}\)。与寿险的关系为</p>
+<p class="math-block">\[
 d^{(m)}\ddot a_x^{(m)}+A_x^{(m)}=1.
-\]
-                </p>
-                <p>其中</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>其中</p>
+<p class="math-block">\[
 d^{(m)}=m(1-v^{1/m}),
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 i^{(m)}=m((1+i)^{1/m}-1).
-\]
-                </p>
-                <h3>3.6 精算终值</h3>
-                <p>定期生存年金的精算终值可理解为：在已生存到期末的条件下，把年金现值折算到期末的价值。常用形式为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-3-6">3.6 精算终值</h3>
+<p>定期生存年金的精算终值可理解为：在已生存到期末的条件下，把年金现值折算到期末的价值。常用形式为</p>
+<p class="math-block">\[
 S_{x:\overline{n}|}=\frac{a_{x:\overline{n}|}}{{}_nE_x}.
-\]
-                </p>
-                <blockquote>
-                    <p>直观理解：分母 \({}_nE_x\) 是从现在到第 \(n\) 年末且生存的精算折现因子；除以它相当于把现值转到第 \(n\) 年末的生存状态下。</p>
-                </blockquote>
-                <h3>3.7 年金模型在金融中的应用</h3>
-                <p>生存年金思想可用于含随机终止时间的金融现金流建模，例如：</p>
-                <ul class="feature-list">
-                    <li>包含违约风险的债券模型；</li>
-                    <li>包含提前赎回风险的债券模型。</li>
-                </ul>
-            </section>
-            <section class="card">
-                <div class="section-heading">
-                    <p class="section-label">章节内容</p>
-                    <h2>4. 净保费</h2>
-                </div>
-                <h3>4.1 平衡原则与签单损失量</h3>
-                <p>净保费由平衡原则确定：</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>直观理解：分母 \({}_nE_x\) 是从现在到第 \(n\) 年末且生存的精算折现因子；除以它相当于把现值转到第 \(n\) 年末的生存状态下。</p>
+</blockquote>
+<h3 id="section-3-7">3.7 年金模型在金融中的应用</h3>
+<p>生存年金思想可用于含随机终止时间的金融现金流建模，例如：</p>
+<ul class="feature-list">
+<li>包含违约风险的债券模型；</li>
+<li>包含提前赎回风险的债券模型。</li>
+</ul>
+</section>
+<section class="card" id="section-4">
+<div class="section-heading"><p class="section-label">章节内容</p><h2>4. 净保费</h2></div>
+<h3 id="section-4-1">4.1 平衡原则与签单损失量</h3>
+<p>净保费由平衡原则确定：</p>
+<p class="math-block">\[
 \text{投保人缴纳保费的精算现值}=\text{保险人未来给付的精算现值}.
-\]
-                </p>
-                <p>设保险人的签单损失量为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>设保险人的签单损失量为</p>
+<p class="math-block">\[
 L=\text{保险人未来给付现值}-\text{投保人缴纳净保费现值}.
-\]
-                </p>
-                <p>平衡原则等价于</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>平衡原则等价于</p>
+<p class="math-block">\[
 \mathbb{E}(L)=0.
-\]
-                </p>
-                <p>趸交净保费即一次性缴纳的净保费，数值上等于给付责任的精算现值。</p>
-                <h3>4.2 均衡净保费的一般计算方式</h3>
-                <p>若每年期初缴纳均衡净保费，则</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>趸交净保费即一次性缴纳的净保费，数值上等于给付责任的精算现值。</p>
+<h3 id="section-4-2">4.2 均衡净保费的一般计算方式</h3>
+<p>若每年期初缴纳均衡净保费，则</p>
+<p class="math-block">\[
 \text{均衡净保费}=\frac{\text{给付责任精算现值}}{\text{缴费期内期初生存年金精算现值}}.
-\]
-                </p>
-                <p>例如，完全离散终身寿险的净保费为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>例如，完全离散终身寿险的净保费为</p>
+<p class="math-block">\[
 P_x=\frac{A_x}{\ddot a_x}.
-\]
-                </p>
-                <p>半连续终身寿险，即死亡即刻给付、保费年初缴纳，有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>半连续终身寿险，即死亡即刻给付、保费年初缴纳，有</p>
+<p class="math-block">\[
 P(\bar A_x)=\frac{\bar A_x}{\ddot a_x}.
-\]
-                </p>
-                <p>完全连续终身寿险，即死亡即刻给付、保费连续缴纳，有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>完全连续终身寿险，即死亡即刻给付、保费连续缴纳，有</p>
+<p class="math-block">\[
 \bar P(\bar A_x)=\frac{\bar A_x}{\bar a_x}.
-\]
-                </p>
-                <h3>4.3 常用净保费符号</h3>
-                                <div class="table-scroll">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>类别</th>
-                                <th>完全连续</th>
-                                <th>半连续：保费年初缴，死亡即刻给付</th>
-                                <th>完全离散</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>定期寿险</td>
-                                <td>\(\bar P(\bar A^1_{x:\overline{n}|})\)</td>
-                                <td>\(P(\bar A^1_{x:\overline{n}|})\)</td>
-                                <td>\(P^1_{x:\overline{n}|}\)</td>
-                            </tr>
-                            <tr>
-                                <td>终身寿险</td>
-                                <td>\(\bar P(\bar A_x)\)</td>
-                                <td>\(P(\bar A_x)\)</td>
-                                <td>\(P_x\)</td>
-                            </tr>
-                            <tr>
-                                <td>两全保险</td>
-                                <td>\(\bar P(\bar A_{x:\overline{n}|})\)</td>
-                                <td>\(P(\bar A_{x:\overline{n}|})\)</td>
-                                <td>\(P_{x:\overline{n}|}\)</td>
-                            </tr>
-                            <tr>
-                                <td>缴费期 \(h\) 年终身寿险</td>
-                                <td>\({}_h\bar P(\bar A_x)\)</td>
-                                <td>\({}_hP(\bar A_x)\)</td>
-                                <td>\({}_hP_x\)</td>
-                            </tr>
-                            <tr>
-                                <td>缴费期 \(h\) 年定期寿险</td>
-                                <td>\({}_h\bar P(\bar A^1_{x:\overline{n}|})\)</td>
-                                <td>\({}_hP(\bar A^1_{x:\overline{n}|})\)</td>
-                                <td>\({}_hP^1_{x:\overline{n}|}\)</td>
-                            </tr>
-                            <tr>
-                                <td>延期终身生存年金保费</td>
-                                <td>\(\bar P({}_{m|}\bar a_x)\)</td>
-                                <td>\(P({}_{m|}\bar a_x)\)</td>
-                                <td>\(P({}_{m|}\ddot a_x)\)</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <h3>4.4 UDD 假设下的保费关系</h3>
-                <p>在 UDD 假设下，死亡即刻给付与死亡年末给付满足 \(\bar A=(i/\delta)A\)。若缴费方式相同，则对应净保费也满足类似关系。例如</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-4-3">4.3 常用净保费符号</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>完全连续</th>
+<th>半连续：保费年初缴，死亡即刻给付</th>
+<th>完全离散</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定期寿险</td>
+<td>\(\bar P(\bar A^1_{x:\overline{n}|})\)</td>
+<td>\(P(\bar A^1_{x:\overline{n}|})\)</td>
+<td>\(P^1_{x:\overline{n}|}\)</td>
+</tr>
+<tr>
+<td>终身寿险</td>
+<td>\(\bar P(\bar A_x)\)</td>
+<td>\(P(\bar A_x)\)</td>
+<td>\(P_x\)</td>
+</tr>
+<tr>
+<td>两全保险</td>
+<td>\(\bar P(\bar A_{x:\overline{n}|})\)</td>
+<td>\(P(\bar A_{x:\overline{n}|})\)</td>
+<td>\(P_{x:\overline{n}|}\)</td>
+</tr>
+<tr>
+<td>缴费期 \(h\) 年终身寿险</td>
+<td>\({}_h\bar P(\bar A_x)\)</td>
+<td>\({}_hP(\bar A_x)\)</td>
+<td>\({}_hP_x\)</td>
+</tr>
+<tr>
+<td>缴费期 \(h\) 年定期寿险</td>
+<td>\({}_h\bar P(\bar A^1_{x:\overline{n}|})\)</td>
+<td>\({}_hP(\bar A^1_{x:\overline{n}|})\)</td>
+<td>\({}_hP^1_{x:\overline{n}|}\)</td>
+</tr>
+<tr>
+<td>延期终身生存年金保费</td>
+<td>\(\bar P({}_{m|}\bar a_x)\)</td>
+<td>\(P({}_{m|}\bar a_x)\)</td>
+<td>\(P({}_{m|}\ddot a_x)\)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-4-4">4.4 UDD 假设下的保费关系</h3>
+<p>在 UDD 假设下，死亡即刻给付与死亡年末给付满足 \(\bar A=(i/\delta)A\)。若缴费方式相同，则对应净保费也满足类似关系。例如</p>
+<p class="math-block">\[
 P(\bar A^1_{x:\overline{n}|})=\frac{i}{\delta}P^1_{x:\overline{n}|},
-\]
-                </p>
-                <p>即</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>即</p>
+<p class="math-block">\[
 \delta P(\bar A^1_{x:\overline{n}|})=iP^1_{x:\overline{n}|}.
-\]
-                </p>
-                <p>若一年缴费 \(m\) 次，完全离散终身寿险的年缴总额记为 \(P_x^{(m)}\)，则</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>若一年缴费 \(m\) 次，完全离散终身寿险的年缴总额记为 \(P_x^{(m)}\)，则</p>
+<p class="math-block">\[
 P_x^{(m)}=\frac{A_x}{\ddot a_x^{(m)}}
 =\frac{P_x\ddot a_x}{\ddot a_x^{(m)}}.
-\]
-                </p>
-                <h3>4.5 毛保费</h3>
-                <p>毛保费是在净保费基础上加入费用因素后得到的保费。基本思想为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-4-5">4.5 毛保费</h3>
+<p>毛保费是在净保费基础上加入费用因素后得到的保费。基本思想为</p>
+<p class="math-block">\[
 \text{毛保费收入现值}=\text{给付现值}+\text{费用现值}.
-\]
-                </p>
-                <p>费用通常包括初始费用、续期费用、缴费费用、理赔费用和投资费用等。</p>
-                <p>若毛保费为 \(G\)，且每期保费中有比例费用，则计算时要把“每期随保费变化的费用”从保费年金中扣除，再列平衡方程。</p>
-                <h3>4.6 组合百分数原则</h3>
-                <p>组合百分数原则用于考虑一组同质且相互独立的保单。设单张保单签单损失量均值为 \(\mu\)，方差为 \(\sigma^2\)，组合规模为 \(n\)。记组合总损失为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>费用通常包括初始费用、续期费用、缴费费用、理赔费用和投资费用等。</p>
+<p>若毛保费为 \(G\)，且每期保费中有比例费用，则计算时要把“每期随保费变化的费用”从保费年金中扣除，再列平衡方程。</p>
+<h3 id="section-4-6">4.6 组合百分数原则</h3>
+<p>组合百分数原则用于考虑一组同质且相互独立的保单。设单张保单签单损失量均值为 \(\mu\)，方差为 \(\sigma^2\)，组合规模为 \(n\)。记组合总损失为</p>
+<p class="math-block">\[
 L_{\mathrm{agg}}=L_1+L_2+\cdots+L_n.
-\]
-                </p>
-                <p>由中心极限定理，近似有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>由中心极限定理，近似有</p>
+<p class="math-block">\[
 L_{\mathrm{agg}}\sim N(n\mu,n\sigma^2).
-\]
-                </p>
-                <p>若要求破产或亏损概率不超过 \(\alpha\)，即</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>若要求破产或亏损概率不超过 \(\alpha\)，即</p>
+<p class="math-block">\[
 \mathbb{P}(L_{\mathrm{agg}}&gt;0)\le \alpha,
-\]
-                </p>
-                <p>等价于</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>等价于</p>
+<p class="math-block">\[
 \mathbb{P}(L_{\mathrm{agg}}\le 0)\ge 1-\alpha.
-\]
-                </p>
-                <p>标准化得到</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>标准化得到</p>
+<p class="math-block">\[
 \mathbb{P}\left(
 \frac{L_{\mathrm{agg}}-n\mu}{\sqrt n\sigma}
 \le
 \frac{-n\mu}{\sqrt n\sigma}
 \right)
 \ge 1-\alpha.
-\]
-                </p>
-                <p>因此通常令</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>因此通常令</p>
+<p class="math-block">\[
 \frac{-\sqrt n\mu}{\sigma}=z_{1-\alpha},
-\]
-                </p>
-                <p>从而确定安全附加水平。</p>
-                <blockquote>
-                    <p>注：若 \(L\) 定义为“未来给付现值减保费现值”，加入安全附加后通常会使 \(\mu&lt;0\)。</p>
-                </blockquote>
-            </section>
-            <section class="card">
-                <div class="section-heading">
-                    <p class="section-label">章节内容</p>
-                    <h2>5. 净责任准备金</h2>
-                </div>
-                <h3>5.1 净责任准备金的含义</h3>
-                <p>净责任准备金是在保单生效后某一时刻，为覆盖未来净责任而需要提取的准备金。其基本思想是</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>从而确定安全附加水平。</p>
+<blockquote>
+<p>注：若 \(L\) 定义为“未来给付现值减保费现值”，加入安全附加后通常会使 \(\mu&lt;0\)。</p>
+</blockquote>
+</section>
+<section class="card" id="section-5">
+<div class="section-heading"><p class="section-label">章节内容</p><h2>5. 净责任准备金</h2></div>
+<h3 id="section-5-1">5.1 净责任准备金的含义</h3>
+<p>净责任准备金是在保单生效后某一时刻，为覆盖未来净责任而需要提取的准备金。其基本思想是</p>
+<p class="math-block">\[
 \text{准备金}=\text{未来给付现值}-\text{未来保费现值}.
-\]
-                </p>
-                <p>设 \({}_tL\) 为 \(t\) 时刻保险人的未来损失量，则净责任准备金为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>设 \({}_tL\) 为 \(t\) 时刻保险人的未来损失量，则净责任准备金为</p>
+<p class="math-block">\[
 {}_tV=\mathbb{E}({}_tL).
-\]
-                </p>
-                <h3>5.2 常用符号</h3>
-                                <div class="table-scroll">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>类别</th>
-                                <th>完全连续</th>
-                                <th>半连续</th>
-                                <th>完全离散</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>终身寿险 \(t\) 时刻准备金</td>
-                                <td>\({}_t\bar V(\bar A_x)\)</td>
-                                <td>\({}_tV(\bar A_x)\)</td>
-                                <td>\({}_tV_x\)</td>
-                            </tr>
-                            <tr>
-                                <td>缴费期 \(h\) 年终身寿险</td>
-                                <td>\({}_t^h\bar V(\bar A_x)\)</td>
-                                <td>\({}_t^hV(\bar A_x)\)</td>
-                                <td>\({}_t^hV_x\)</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <h3>5.3 前瞻法</h3>
-                <p>完全离散终身寿险在第 \(t\) 年末的准备金为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-5-2">5.2 常用符号</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>完全连续</th>
+<th>半连续</th>
+<th>完全离散</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>终身寿险 \(t\) 时刻准备金</td>
+<td>\({}_t\bar V(\bar A_x)\)</td>
+<td>\({}_tV(\bar A_x)\)</td>
+<td>\({}_tV_x\)</td>
+</tr>
+<tr>
+<td>缴费期 \(h\) 年终身寿险</td>
+<td>\({}_t^h\bar V(\bar A_x)\)</td>
+<td>\({}_t^hV(\bar A_x)\)</td>
+<td>\({}_t^hV_x\)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-5-3">5.3 前瞻法</h3>
+<p>完全离散终身寿险在第 \(t\) 年末的准备金为</p>
+<p class="math-block">\[
 {}_tV_x=A_{x+t}-P_x\ddot a_{x+t}.
-\]
-                </p>
-                <p>若为 \(n\) 年期两全保险，则第 \(t\) 年末准备金为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>若为 \(n\) 年期两全保险，则第 \(t\) 年末准备金为</p>
+<p class="math-block">\[
 {}_tV_{x:\overline{n}|}=A_{x+t:\overline{n-t}|}-P_{x:\overline{n}|}\ddot a_{x+t:\overline{n-t}|}.
-\]
-                </p>
-                <p>若缴费期已满，则未来保费现值为 0，准备金只等于未来给付责任的精算现值。</p>
-                <h3>5.4 未来损失量方差</h3>
-                <p>以完全连续终身寿险为例，在 \(t\) 时刻且被保险人仍生存的条件下，未来损失量可写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>若缴费期已满，则未来保费现值为 0，准备金只等于未来给付责任的精算现值。</p>
+<h3 id="section-5-4">5.4 未来损失量方差</h3>
+<p>以完全连续终身寿险为例，在 \(t\) 时刻且被保险人仍生存的条件下，未来损失量可写为</p>
+<p class="math-block">\[
 {}_tL=v^{T(x)-t}-\bar P(\bar A_x)\bar a_{\overline{T(x)-t}|}.
-\]
-                </p>
-                <p>其中</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>其中</p>
+<p class="math-block">\[
 \bar a_{\overline{T(x)-t}|}=\frac{1-v^{T(x)-t}}{\delta}.
-\]
-                </p>
-                <p>因此</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>因此</p>
+<p class="math-block">\[
 {}_tL=v^{T(x)-t}-\bar P(\bar A_x)\frac{1-v^{T(x)-t}}{\delta}.
-\]
-                </p>
-                <p>整理得</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>整理得</p>
+<p class="math-block">\[
 {}_tL=\left(1+\frac{\bar P(\bar A_x)}{\delta}\right)v^{T(x)-t}-\frac{\bar P(\bar A_x)}{\delta}.
-\]
-                </p>
-                <p>常数项不影响方差，所以</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>常数项不影响方差，所以</p>
+<p class="math-block">\[
 \operatorname{Var}({}_tL)
 =\left(1+\frac{\bar P(\bar A_x)}{\delta}\right)^2
 \left({}^2\bar A_{x+t}-\bar A_{x+t}^{\,2}\right).
-\]
-                </p>
-                <p>由于</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>由于</p>
+<p class="math-block">\[
 \bar P(\bar A_x)=\frac{\bar A_x}{\bar a_x},\qquad \delta\bar a_x+\bar A_x=1,
-\]
-                </p>
-                <p>所以也可写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>所以也可写为</p>
+<p class="math-block">\[
 \operatorname{Var}({}_tL)=
 \frac{{}^2\bar A_{x+t}-\bar A_{x+t}^{\,2}}{(\delta\bar a_x)^2}.
-\]
-                </p>
-                <h3>5.5 其他形式</h3>
-                <p>完全离散终身寿险准备金还可写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-5-5">5.5 其他形式</h3>
+<p>完全离散终身寿险准备金还可写为</p>
+<p class="math-block">\[
 {}_tV_x=(P_{x+t}-P_x)\ddot a_{x+t}.
-\]
-                </p>
-                <p>也可写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>也可写为</p>
+<p class="math-block">\[
 {}_tV_x=\left(1-\frac{P_x}{P_{x+t}}\right)A_{x+t}.
-\]
-                </p>
-                <blockquote>
-                    <p>注：这两式常用于利用保费符号快速表达准备金。</p>
-                </blockquote>
-                <h3>5.6 后溯公式</h3>
-                <p>完全离散终身寿险的后溯准备金为</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>注：这两式常用于利用保费符号快速表达准备金。</p>
+</blockquote>
+<h3 id="section-5-6">5.6 后溯公式</h3>
+<p>完全离散终身寿险的后溯准备金为</p>
+<p class="math-block">\[
 {}_tV_x=\frac{P_x\ddot a_{x:\overline{t}|}-A^1_{x:\overline{t}|}}{{}_tE_x}.
-\]
-                </p>
-                <p>也可写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>也可写为</p>
+<p class="math-block">\[
 {}_tV_x=P_x\ddot s_{x:\overline{t}|}-{}_t\kappa_x,
-\]
-                </p>
-                <p>其中</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>其中</p>
+<p class="math-block">\[
 {}_t\kappa_x=\frac{A^1_{x:\overline{t}|}}{{}_tE_x}.
-\]
-                </p>
-                <blockquote>
-                    <p>注：后溯法从过去累积角度看准备金，分子是过去保费累积值减过去保险责任累积值，再除以生存到 \(t\) 时刻的精算折现因子。</p>
-                </blockquote>
-                <h3>5.7 递推公式</h3>
-                <p>完全离散终身寿险的递推公式为</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>注：后溯法从过去累积角度看准备金，分子是过去保费累积值减过去保险责任累积值，再除以生存到 \(t\) 时刻的精算折现因子。</p>
+</blockquote>
+<h3 id="section-5-7">5.7 递推公式</h3>
+<p>完全离散终身寿险的递推公式为</p>
+<p class="math-block">\[
 {}_tV_x+P_x=vq_{x+t}+vp_{x+t}{}_{t+1}V_x.
-\]
-                </p>
-                <blockquote>
-                    <p>易错点：若死亡保险金在年末给付，第一项应为 \(vq_{x+t}\)，因为死亡给付发生在下一年年末，需要贴现一年。</p>
-                </blockquote>
-                <h3>5.8 每年缴纳 \(m\) 次保费</h3>
-                <p>若每年缴费 \(m\) 次，准备金仍按同一原则计算：</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>易错点：若死亡保险金在年末给付，第一项应为 \(vq_{x+t}\)，因为死亡给付发生在下一年年末，需要贴现一年。</p>
+</blockquote>
+<h3 id="section-5-8">5.8 每年缴纳 \(m\) 次保费</h3>
+<p>若每年缴费 \(m\) 次，准备金仍按同一原则计算：</p>
+<p class="math-block">\[
 \text{准备金}=\text{未来给付精算现值}-\text{未来保费精算现值}.
-\]
-                </p>
-                <p>例如在保费尚未缴满时，\(n\) 年期两全保险可按形式写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>例如在保费尚未缴满时，\(n\) 年期两全保险可按形式写为</p>
+<p class="math-block">\[
 {}_tV^{(m)}_{x:\overline{n}|}
 =A_{x+t:\overline{n-t}|}-P^{(m)}_{x:\overline{n}|}\ddot a^{(m)}_{x+t:\overline{n-t}|}.
-\]
-                </p>
-                <p>若缴费期为 \(h\) 年，则未来保费年金的期限应取剩余缴费期，而不是剩余保障期。</p>
-                <h3>5.9 修正责任准备金</h3>
-                <p>实际业务中，保险公司签单初期费用较高。若仍按均衡净保费提取准备金，第一年准备金压力可能偏大。因此可采用修正净保费方法：降低第一年用于准备金计算的净保费，增加后续年度用于准备金计算的净保费。</p>
-                <p>设第一年修正净保费为 \(\alpha\)，以后各年修正净保费为 \(\beta\)。则修正准备金通常写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>若缴费期为 \(h\) 年，则未来保费年金的期限应取剩余缴费期，而不是剩余保障期。</p>
+<h3 id="section-5-9">5.9 修正责任准备金</h3>
+<p>实际业务中，保险公司签单初期费用较高。若仍按均衡净保费提取准备金，第一年准备金压力可能偏大。因此可采用修正净保费方法：降低第一年用于准备金计算的净保费，增加后续年度用于准备金计算的净保费。</p>
+<p>设第一年修正净保费为 \(\alpha\)，以后各年修正净保费为 \(\beta\)。则修正准备金通常写为</p>
+<p class="math-block">\[
 {}_tV^{\mathrm{MOD}}=\text{未来给付现值}-\beta\times\text{未来保费年金现值}.
-\]
-                </p>
-                <p>对 \(n\) 年期两全保险，可写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>对 \(n\) 年期两全保险，可写为</p>
+<p class="math-block">\[
 {}_tV^{\mathrm{MOD}}
 =A_{x+t:\overline{n-t}|}-\beta\ddot a_{x+t:\overline{n-t}|}.
-\]
-                </p>
-                <p>完全初年定期法，即 FPT 法，常取</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>完全初年定期法，即 FPT 法，常取</p>
+<p class="math-block">\[
 \alpha=A^1_{x:\overline{1}|}.
-\]
-                </p>
-                <p>对 \(n\) 年期两全保险，\(\beta\) 由等价原则确定：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>对 \(n\) 年期两全保险，\(\beta\) 由等价原则确定：</p>
+<p class="math-block">\[
 \alpha+\beta\,{}_1E_x\ddot a_{x+1:\overline{n-1}|}=A_{x:\overline{n}|}.
-\]
-                </p>
-                <blockquote>
-                    <p>记忆：FPT 法把第一年看成一年期定期寿险，第一年只为第一年死亡风险筹资；后续年度再承担剩余责任。</p>
-                </blockquote>
-            </section>
-            <section class="card">
-                <div class="section-heading">
-                    <p class="section-label">章节内容</p>
-                    <h2>6. 多生命生存模型</h2>
-                </div>
-                <h3>6.1 联合分布与联合生存函数</h3>
-                <p>设 \((x)\)、\((y)\) 的未来生存时间分别为 \(T(x)\)、\(T(y)\)。其联合分布函数为</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>记忆：FPT 法把第一年看成一年期定期寿险，第一年只为第一年死亡风险筹资；后续年度再承担剩余责任。</p>
+</blockquote>
+</section>
+<section class="card" id="section-6">
+<div class="section-heading"><p class="section-label">章节内容</p><h2>6. 多生命生存模型</h2></div>
+<h3 id="section-6-1">6.1 联合分布与联合生存函数</h3>
+<p>设 \((x)\)、\((y)\) 的未来生存时间分别为 \(T(x)\)、\(T(y)\)。其联合分布函数为</p>
+<p class="math-block">\[
 F_{T(x),T(y)}(s,t)=\mathbb{P}(T(x)\le s,T(y)\le t).
-\]
-                </p>
-                <p>联合生存函数为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>联合生存函数为</p>
+<p class="math-block">\[
 S_{T(x),T(y)}(s,t)=\mathbb{P}(T(x)&gt;s,T(y)&gt;t).
-\]
-                </p>
-                <p>二者满足</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>二者满足</p>
+<p class="math-block">\[
 F_{T(x),T(y)}(s,t)
 =1-S_{T(x)}(s)-S_{T(y)}(t)+S_{T(x),T(y)}(s,t).
-\]
-                </p>
-                <p>联合密度函数可写为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>联合密度函数可写为</p>
+<p class="math-block">\[
 f_{T(x),T(y)}(s,t)
 =\frac{\partial^2F_{T(x),T(y)}(s,t)}{\partial s\partial t}
 =\frac{\partial^2S_{T(x),T(y)}(s,t)}{\partial s\partial t}.
-\]
-                </p>
-                <h3>6.2 联合生存状态与最后生存状态</h3>
-                <p>联合生存状态 \((xy)\) 表示“两人都生存”。其未来生存时间为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-6-2">6.2 联合生存状态与最后生存状态</h3>
+<p>联合生存状态 \((xy)\) 表示“两人都生存”。其未来生存时间为</p>
+<p class="math-block">\[
 T(xy)=\min\{T(x),T(y)\}.
-\]
-                </p>
-                <p>最后生存状态 \(\overline{xy}\) 表示“至少一人生存”。其未来生存时间为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>最后生存状态 \(\overline{xy}\) 表示“至少一人生存”。其未来生存时间为</p>
+<p class="math-block">\[
 T(\overline{xy})=\max\{T(x),T(y)\}.
-\]
-                </p>
-                <p>由于</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>由于</p>
+<p class="math-block">\[
 \{T(xy),T(\overline{xy})\}=\{T(x),T(y)\},
-\]
-                </p>
-                <p>对任意对称函数 \(g\)，有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>对任意对称函数 \(g\)，有</p>
+<p class="math-block">\[
 g(T(x),T(y))=g(T(xy),T(\overline{xy})).
-\]
-                </p>
-                <h3>6.3 独立情形下的常用关系</h3>
-                <p>若 \(T(x)\) 与 \(T(y)\) 独立，则</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-6-3">6.3 独立情形下的常用关系</h3>
+<p>若 \(T(x)\) 与 \(T(y)\) 独立，则</p>
+<p class="math-block">\[
 {}_tp_{xy}={}_tp_x\,{}_tp_y.
-\]
-                </p>
-                <p>最后生存状态满足</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>最后生存状态满足</p>
+<p class="math-block">\[
 {}_tp_{\overline{xy}}={}_tp_x+{}_tp_y-{}_tp_x{}_tp_y.
-\]
-                </p>
-                <p>死亡概率对应为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>死亡概率对应为</p>
+<p class="math-block">\[
 {}_tq_{xy}=1-{}_tp_x{}_tp_y.
-\]
-                </p>
-                <p>联合生存状态的死亡力为</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>联合生存状态的死亡力为</p>
+<p class="math-block">\[
 \mu_{xy}(t)=\mu_{x+t}+\mu_{y+t}.
-\]
-                </p>
-                <p>完整期望余命之间有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>完整期望余命之间有</p>
+<p class="math-block">\[
 \overset{\circ}{e}_{xy}+\overset{\circ}{e}_{\overline{xy}}
 =\overset{\circ}{e}_{x}+\overset{\circ}{e}_{y}.
-\]
-                </p>
-                <p>整值期望余命也有类似关系：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>整值期望余命也有类似关系：</p>
+<p class="math-block">\[
 e_{xy}+e_{\overline{xy}}=e_x+e_y.
-\]
-                </p>
-                <h3>6.4 死亡次序相关概率</h3>
-                <p>记 \({}_nq^1_{xy}\) 为：\((x)\) 先于 \((y)\) 死亡，且 \((x)\) 在未来 \(n\) 年内死亡的概率。若两人独立，则</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-6-4">6.4 死亡次序相关概率</h3>
+<p>记 \({}_nq^1_{xy}\) 为：\((x)\) 先于 \((y)\) 死亡，且 \((x)\) 在未来 \(n\) 年内死亡的概率。若两人独立，则</p>
+<p class="math-block">\[
 {}_nq^1_{xy}=\int_0^n{}_tp_x\mu_{x+t}{}_tp_y\,dt.
-\]
-                </p>
-                <p>记 \({}_nq^2_{xy}\) 为：\((x)\) 后于 \((y)\) 死亡，且 \((x)\) 在未来 \(n\) 年内死亡的概率。若两人独立，则</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>记 \({}_nq^2_{xy}\) 为：\((x)\) 后于 \((y)\) 死亡，且 \((x)\) 在未来 \(n\) 年内死亡的概率。若两人独立，则</p>
+<p class="math-block">\[
 {}_nq^2_{xy}=\int_0^n{}_tp_x\mu_{x+t}{}_tq_y\,dt.
-\]
-                </p>
-                <p>二者满足</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>二者满足</p>
+<p class="math-block">\[
 {}_nq^1_{xy}+{}_nq^2_{xy}={}_nq_x.
-\]
-                </p>
-                <p>并且</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>并且</p>
+<p class="math-block">\[
 {}_nq^1_{xy}={}_nq^2_{yx}+{}_np_y{}_nq_x.
-\]
-                </p>
-                <blockquote>
-                    <p>注：\({}_nq^1_{xy}\) 和 \({}_nq^2_{xy}\) 的上标是死亡次序，不是幂次。</p>
-                </blockquote>
-                <h3>6.5 多生命精算现值</h3>
-                <p>多生命模型中的寿险和年金符号与单生命类似，只是把单生命状态 \((x)\) 换成联合生存状态 \((xy)\) 或最后生存状态 \(\overline{xy}\)。</p>
-                <p>例如，联合生存状态终身寿险现值可记为 \(A_{xy}\) 或 \(\bar A_{xy}\)；最后生存状态终身寿险现值可记为 \(A_{\overline{xy}}\) 或 \(\bar A_{\overline{xy}}\)。</p>
-                <p>死亡即刻给付下，常用关系为</p>
-                <p class="math-block">
-\[
+\]</p>
+<blockquote>
+<p>注：\({}_nq^1_{xy}\) 和 \({}_nq^2_{xy}\) 的上标是死亡次序，不是幂次。</p>
+</blockquote>
+<h3 id="section-6-5">6.5 多生命精算现值</h3>
+<p>多生命模型中的寿险和年金符号与单生命类似，只是把单生命状态 \((x)\) 换成联合生存状态 \((xy)\) 或最后生存状态 \(\overline{xy}\)。</p>
+<p>例如，联合生存状态终身寿险现值可记为 \(A_{xy}\) 或 \(\bar A_{xy}\)；最后生存状态终身寿险现值可记为 \(A_{\overline{xy}}\) 或 \(\bar A_{\overline{xy}}\)。</p>
+<p>死亡即刻给付下，常用关系为</p>
+<p class="math-block">\[
 \bar A_{xy}+\bar A_{\overline{xy}}=\bar A_x+\bar A_y.
-\]
-                </p>
-                <p>年末给付下，类似地有</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>年末给付下，类似地有</p>
+<p class="math-block">\[
 A_{xy}+A_{\overline{xy}}=A_x+A_y.
-\]
-                </p>
-                <p>年金也有对应关系：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>年金也有对应关系：</p>
+<p class="math-block">\[
 \bar a_{xy}+\bar a_{\overline{xy}}=\bar a_x+\bar a_y,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 \ddot a_{xy}+\ddot a_{\overline{xy}}=\ddot a_x+\ddot a_y,
-\]
-                </p>
-                <p class="math-block">
-\[
+\]</p>
+<p class="math-block">\[
 a_{xy}+a_{\overline{xy}}=a_x+a_y.
-\]
-                </p>
-                <h3>6.6 继承年金</h3>
-                <p>继承年金是指：对某一人给付年金，但给付以另一人死亡为前提。</p>
-                <p>例如，连续终身继承年金 \(\bar a_{x|y}\) 表示：当 \((x)\) 死亡后，只要 \((y)\) 仍生存，就向 \((y)\) 连续给付年金；若 \((y)\) 先于 \((x)\) 死亡，则不给付。</p>
-                <p>其给付区间为</p>
-                <p class="math-block">
-\[
+\]</p>
+<h3 id="section-6-6">6.6 继承年金</h3>
+<p>继承年金是指：对某一人给付年金，但给付以另一人死亡为前提。</p>
+<p>例如，连续终身继承年金 \(\bar a_{x|y}\) 表示：当 \((x)\) 死亡后，只要 \((y)\) 仍生存，就向 \((y)\) 连续给付年金；若 \((y)\) 先于 \((x)\) 死亡，则不给付。</p>
+<p>其给付区间为</p>
+<p class="math-block">\[
 [\min\{T(x),T(y)\},T(y)).
-\]
-                </p>
-                <p>因此现值可看作“\((y)\) 的终身年金”减去“\((x)\) 与 \((y)\) 都生存时的联合年金”：</p>
-                <p class="math-block">
-\[
+\]</p>
+<p>因此现值可看作“\((y)\) 的终身年金”减去“\((x)\) 与 \((y)\) 都生存时的联合年金”：</p>
+<p class="math-block">\[
 \bar a_{x|y}=\bar a_y-\bar a_{xy}.
-\]
-                </p>
-                <blockquote>
-                    <p>记忆：继承年金是“对 \((y)\) 的年金”中，扣掉 \((x)\) 还活着时不能给的那一段。</p>
-                </blockquote>
-            </section>
-<section class="card">
-                <div class="section-heading">
-                    <p class="section-label">回到首页</p>
-                    <h2>继续浏览其他内容</h2>
-                </div>
-                <p><a class="text-link" href="../index.html">返回首页</a></p>
-            </section>
-</article>
-    </main>
-    <footer class="site-footer">
-        <p>© 2026 MNFE2O4 的作品集</p>
-    </footer>
+\]</p>
+<blockquote>
+<p>记忆：继承年金是“对 \((y)\) 的年金”中，扣掉 \((x)\) 还活着时不能给的那一段。</p>
+</blockquote>
+</section>
+<section class="card"><div class="section-heading"><p class="section-label">回到首页</p><h2>继续浏览其他内容</h2></div><p><a class="text-link" href="../index.html">返回首页</a></p></section>
+</article>  </main>
+  <footer class="site-footer"><p>© 2026 MNFE2O4 的作品集</p></footer>
 </body>
-
 </html>

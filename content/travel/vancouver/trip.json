@@ -1,0 +1,587 @@
+{
+  "id": "vancouver",
+  "title": "温哥华",
+  "english": "VANCOUVER",
+  "country": "加拿大",
+  "region": "加拿大 · 不列颠哥伦比亚省",
+  "dateStart": "2025-10-17",
+  "dateEnd": "2025-10-21",
+  "dateLabel": "2025.10.17 — 10.21",
+  "transportLabel": "航班 · 铁路 · 公共交通 · 骑行",
+  "intro": "从 Riverside 乘列车和机场巴士出发，经西雅图中转抵达温哥华。三天的公交、海湾与环园骑行之后，返程还留了一段洛杉矶机场观机的时间。",
+  "quote": "爱上温哥华，如此简单。",
+  "stops": [
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "english": "Riverside",
+      "coordinates": [
+        33.9806,
+        -117.3755
+      ],
+      "note": "出发与返回的城市。"
+    },
+    {
+      "id": "union",
+      "name": "洛杉矶联合车站",
+      "english": "Los Angeles Union Station",
+      "coordinates": [
+        34.0561,
+        -118.2365
+      ],
+      "note": "FlyAway 与 Metrolink 换乘。"
+    },
+    {
+      "id": "lax",
+      "name": "洛杉矶机场",
+      "english": "Los Angeles International Airport · LAX",
+      "coordinates": [
+        33.9425,
+        -118.4081
+      ],
+      "note": "洛杉矶国际机场。"
+    },
+    {
+      "id": "sea",
+      "name": "西雅图机场中转",
+      "english": "Seattle–Tacoma International Airport · SEA",
+      "coordinates": [
+        47.4502,
+        -122.3088
+      ],
+      "note": "去程和返程均在西雅图机场中转。"
+    },
+    {
+      "id": "yvr",
+      "name": "温哥华机场",
+      "english": "Vancouver International Airport",
+      "coordinates": [
+        49.195,
+        -123.179
+      ],
+      "note": "10 月 18 日凌晨抵达，20 日离开。"
+    },
+    {
+      "id": "queen",
+      "name": "伊丽莎白女王公园",
+      "english": "Queen Elizabeth Park",
+      "coordinates": [
+        49.241,
+        -123.114
+      ],
+      "note": "伊丽莎白女王公园与布洛德尔温室。"
+    },
+    {
+      "id": "granville",
+      "name": "格兰维尔岛",
+      "english": "Granville Island",
+      "coordinates": [
+        49.272,
+        -123.135
+      ],
+      "note": "公共市场、海港与酥皮蛤蜊汤。"
+    },
+    {
+      "id": "lookout",
+      "name": "温哥华观景塔",
+      "english": "Vancouver Lookout",
+      "coordinates": [
+        49.2846,
+        -123.112
+      ],
+      "note": "从观景塔俯瞰港湾。"
+    },
+    {
+      "id": "gastown",
+      "name": "煤气镇",
+      "english": "Gastown",
+      "coordinates": [
+        49.2844,
+        -123.109
+      ],
+      "note": "蒸汽钟与雨中的老街。"
+    },
+    {
+      "id": "chinatown",
+      "name": "唐人街",
+      "english": "Chinatown",
+      "coordinates": [
+        49.2804,
+        -123.1043
+      ],
+      "note": "傍晚的街道与牌楼。"
+    },
+    {
+      "id": "richmond",
+      "name": "列治文",
+      "english": "Richmond",
+      "coordinates": [
+        49.1697,
+        -123.1334
+      ],
+      "note": "市场、中文招牌与午餐。"
+    },
+    {
+      "id": "capilano",
+      "name": "卡皮拉诺吊桥",
+      "english": "Capilano Suspension Bridge Park",
+      "coordinates": [
+        49.3428,
+        -123.114
+      ],
+      "note": "乘常规公交前往吊桥。"
+    },
+    {
+      "id": "harbour",
+      "name": "加拿大广场与海港",
+      "english": "Canada Place / Coal Harbour",
+      "coordinates": [
+        49.2886,
+        -123.1138
+      ],
+      "note": "加拿大广场、港湾与城市天际线。"
+    },
+    {
+      "id": "stanley",
+      "name": "史丹利公园",
+      "english": "Stanley Park",
+      "coordinates": [
+        49.302,
+        -123.131
+      ],
+      "note": "19 日下午租车环骑，20 日清晨再访。"
+    },
+    {
+      "id": "english",
+      "name": "英吉利湾",
+      "english": "English Bay",
+      "coordinates": [
+        49.2875,
+        -123.142
+      ],
+      "note": "海边与落日。"
+    },
+    {
+      "id": "lonsdale",
+      "name": "北岸朗斯代尔码头",
+      "english": "Lonsdale Quay",
+      "coordinates": [
+        49.3109,
+        -123.084
+      ],
+      "note": "乘公交去北岸，再坐 SeaBus 返回市中心。"
+    },
+    {
+      "id": "waterfront",
+      "name": "滨海站",
+      "english": "Waterfront",
+      "coordinates": [
+        49.2868,
+        -123.1116
+      ],
+      "note": "SeaBus 由 Lonsdale Quay 抵达的车站。"
+    },
+    {
+      "id": "ubc",
+      "name": "不列颠哥伦比亚大学",
+      "english": "University of British Columbia",
+      "coordinates": [
+        49.2661,
+        -123.2464
+      ],
+      "note": "校园与成排红叶。"
+    },
+    {
+      "id": "lax-spotting",
+      "name": "洛杉矶机场周边观机",
+      "english": "Aircraft spotting near LAX",
+      "coordinates": [
+        33.953,
+        -118.397
+      ],
+      "note": "10 月 21 日早上至中午在 LAX 周边观机。"
+    },
+    {
+      "id": "industry",
+      "name": "列车途经 Industry",
+      "english": "Industry station · Riverside Line",
+      "coordinates": [
+        34.007927,
+        -117.845581
+      ],
+      "note": "返程列车途经 Industry。"
+    },
+    {
+      "id": "riverside-station",
+      "name": "Riverside–Downtown 站",
+      "english": "Riverside–Downtown 站",
+      "coordinates": [
+        33.975552,
+        -117.369888
+      ],
+      "note": ""
+    },
+    {
+      "id": "king-edward",
+      "name": "King Edward 站",
+      "english": "King Edward 站",
+      "coordinates": [
+        49.2491,
+        -123.1156
+      ],
+      "note": ""
+    },
+    {
+      "id": "olympic-village",
+      "name": "Olympic Village 站",
+      "english": "Olympic Village 站",
+      "coordinates": [
+        49.2665,
+        -123.1151
+      ],
+      "note": ""
+    },
+    {
+      "id": "richmond-brighouse",
+      "name": "Richmond–Brighouse 站",
+      "english": "Richmond–Brighouse 站",
+      "coordinates": [
+        49.168,
+        -123.1363
+      ],
+      "note": ""
+    },
+    {
+      "id": "city-centre",
+      "name": "Vancouver City Centre 站",
+      "english": "Vancouver City Centre 站",
+      "coordinates": [
+        49.2824,
+        -123.1183
+      ],
+      "note": ""
+    },
+    {
+      "id": "georgia-denman",
+      "name": "Georgia / Denman 公交站",
+      "english": "Georgia / Denman 公交站",
+      "coordinates": [
+        49.292951,
+        -123.134018
+      ],
+      "note": ""
+    },
+    {
+      "id": "capilano-ridgewood",
+      "name": "Ridgewood Drive / Norcross Way 站",
+      "english": "Ridgewood Dr / Norcross Way · Capilano Road",
+      "coordinates": [
+        49.339449,
+        -123.112906
+      ],
+      "note": "从这站步行去卡皮拉诺吊桥。"
+    },
+    {
+      "id": "marine-fell",
+      "name": "Marine Drive / Fell Avenue 公交站",
+      "english": "Marine Drive / Fell Avenue 公交站",
+      "coordinates": [
+        49.321178,
+        -123.094959
+      ],
+      "note": ""
+    },
+    {
+      "id": "hornby-aquabus",
+      "name": "Hornby Street 轮渡码头",
+      "english": "Hornby Street Dock",
+      "coordinates": [
+        49.27424,
+        -123.13415
+      ],
+      "note": ""
+    },
+    {
+      "id": "marine-bewicke",
+      "name": "Marine Drive / Bewicke Avenue 站（候选）",
+      "english": "Marine Dr / Bewicke Ave",
+      "coordinates": [
+        49.3204,
+        -123.092847
+      ],
+      "note": ""
+    },
+    {
+      "id": "granville-drake",
+      "name": "Granville Street / Drake Street 站（候选）",
+      "english": "Granville St / Drake St",
+      "coordinates": [
+        49.275854,
+        -123.128375
+      ],
+      "note": ""
+    },
+    {
+      "id": "langara-49",
+      "name": "Langara–49th Avenue 站",
+      "english": "Langara–49th Avenue",
+      "coordinates": [
+        49.225743,
+        -123.116752
+      ],
+      "note": ""
+    },
+    {
+      "id": "granville-anderson",
+      "name": "West 2nd Avenue / Anderson Street 站",
+      "english": "West 2nd Ave / Anderson St",
+      "coordinates": [
+        49.26952,
+        -123.138092
+      ],
+      "note": ""
+    },
+    {
+      "id": "waterfront-50",
+      "name": "Waterfront Station 巴士站",
+      "english": "Waterfront Station Bay 2",
+      "coordinates": [
+        49.285599,
+        -123.112074
+      ],
+      "note": ""
+    },
+    {
+      "id": "stanley-loop",
+      "name": "Stanley Park Loop",
+      "english": "",
+      "coordinates": [
+        49.300494,
+        -123.133742
+      ],
+      "note": ""
+    },
+    {
+      "id": "pender-thurlow",
+      "name": "W Pender / Thurlow 巴士站",
+      "english": "",
+      "coordinates": [
+        49.287293,
+        -123.119931
+      ],
+      "note": ""
+    },
+    {
+      "id": "lax-in-n-out",
+      "name": "In-N-Out Burger · Sepulveda Blvd",
+      "english": "",
+      "coordinates": [
+        33.95368,
+        -118.39675
+      ],
+      "note": "观机途中午餐"
+    },
+    {
+      "id": "yaletown-roundhouse",
+      "name": "Yaletown–Roundhouse 站",
+      "english": "",
+      "coordinates": [
+        49.274492,
+        -123.122079
+      ],
+      "note": ""
+    },
+    {
+      "id": "denman-dinner",
+      "name": "Denman Street 一带",
+      "english": "",
+      "coordinates": [
+        49.29165,
+        -123.13515
+      ],
+      "note": "晚餐"
+    },
+    {
+      "id": "georgia-denman-east",
+      "name": "W Georgia / Denman 东向站",
+      "english": "",
+      "coordinates": [
+        49.292217,
+        -123.133397
+      ],
+      "note": "TransLink 50972"
+    },
+    {
+      "id": "stanley-entry",
+      "name": "史丹利公园南侧入口",
+      "english": "Stanley Park · south entrance",
+      "coordinates": [
+        49.2948,
+        -123.136
+      ],
+      "note": "与骑行环线的接续位置为示意。"
+    }
+  ],
+  "coverPhoto": "V360",
+  "mapFocus": [
+    [
+      49.15,
+      -123.27
+    ],
+    [
+      49.36,
+      -123.06
+    ]
+  ],
+  "dateNote": "温哥华停留：10 月 18—20 日。",
+  "days": [
+    {
+      "date": "2025-10-17",
+      "title": "洛杉矶 · 西雅图转机",
+      "summary": "在 Riverside–Downtown 搭乘 Metrolink 91/Perris Valley Line 到洛杉矶联合车站，转 FlyAway 到 LAX；搭 AS1093 到西雅图，再转 AS2100，于 18 日凌晨抵达 YVR。",
+      "stops": [
+        "riverside-station",
+        "union",
+        "lax",
+        "sea",
+        "yvr"
+      ],
+      "transport": "铁路＋机场巴士＋两段航班"
+    },
+    {
+      "date": "2025-10-18",
+      "title": "女王公园 · 格兰维尔岛 · 市中心",
+      "summary": "从机场搭 Canada Line 到 King Edward，先逛伊丽莎白女王公园与温室，再搭 Canada Line 到 Olympic Village。再搭 Canada Line 到 Yaletown–Roundhouse，步行回市区放好行李，再从 Hornby Street 码头坐 Aquabus 到格兰维尔岛，之后乘 50 路到 Waterfront 一带，走到观景塔，再沿煤气镇走到唐人街，晚些时候在市中心南段吃饭。",
+      "stops": [
+        "yvr",
+        "king-edward",
+        "queen",
+        "king-edward",
+        "olympic-village",
+        "yaletown-roundhouse",
+        "hornby-aquabus",
+        "granville",
+        "lookout",
+        "gastown",
+        "chinatown"
+      ],
+      "transport": "Canada Line＋Aquabus＋公交＋步行"
+    },
+    {
+      "date": "2025-10-19",
+      "title": "列治文 · 吊桥 · 史丹利公园 · 北岸",
+      "summary": "在列治文公共市场吃过午饭，搭 Canada Line 回市中心，乘 246 路到 Ridgewood Drive，下车步行去卡皮拉诺吊桥，再坐 246 路返回。下午租自行车环骑史丹利公园，在英吉利湾看日落。在 Denman Street 一带吃过晚饭，再从 Georgia / Denman 搭 240 路去北岸，在 Marine Drive 换 R2 到朗斯代尔码头，坐 SeaBus 返回市区。",
+      "stops": [
+        "richmond",
+        "richmond-brighouse",
+        "city-centre",
+        "georgia-denman",
+        "capilano-ridgewood",
+        "capilano",
+        "capilano-ridgewood",
+        "georgia-denman",
+        "harbour",
+        "stanley-entry",
+        "stanley",
+        "stanley-entry",
+        "english",
+        "denman-dinner",
+        "georgia-denman",
+        "marine-fell",
+        "marine-bewicke",
+        "lonsdale",
+        "waterfront"
+      ],
+      "transport": "Canada Line＋常规公交＋自行车＋SeaBus"
+    },
+    {
+      "date": "2025-10-20",
+      "title": "史丹利公园 · UBC",
+      "summary": "清晨再到史丹利公园，在 W Georgia / Denman 一带搭 19 路回市区取行李，换 14 路过 Granville Bridge 去 UBC。随后搭 49 路到 Langara–49th Avenue，转 Canada Line 到机场，在 Tim Hortons 吃东西。经西雅图飞回洛杉矶，中转时在机场吃了河粉。",
+      "stops": [
+        "stanley",
+        "georgia-denman-east",
+        "granville-drake",
+        "ubc",
+        "langara-49",
+        "yvr",
+        "sea",
+        "lax"
+      ],
+      "transport": "公交＋Canada Line＋步行＋两段航班"
+    },
+    {
+      "date": "2025-10-21",
+      "title": "洛杉矶机场观机",
+      "summary": "上午在洛杉矶机场周边观机，午餐在 Sepulveda Boulevard 的 In-N-Out Burger。之后搭 FlyAway 到联合车站，换乘 Metrolink Riverside Line，经过 Industry 返回 Riverside。",
+      "stops": [
+        "lax",
+        "lax-spotting",
+        "lax-in-n-out",
+        "union",
+        "industry",
+        "riverside-station",
+        "riverside"
+      ],
+      "transport": "观机＋机场巴士＋铁路"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TransLink · 公共交通网络",
+      "url": "https://www.translink.ca/schedules-and-maps"
+    },
+    {
+      "title": "TransLink · SeaBus",
+      "url": "https://www.translink.ca/schedules-and-maps/seabus"
+    },
+    {
+      "title": "温哥华市 · 伊丽莎白女王公园",
+      "url": "https://vancouver.ca/parks-recreation-culture/queen-elizabeth-park.aspx"
+    },
+    {
+      "title": "温哥华市 · 史丹利公园地图",
+      "url": "https://vancouver.ca/parks-recreation-culture/printable-map-of-stanley-park.aspx"
+    },
+    {
+      "title": "LAX · FlyAway 联合车站接驳",
+      "url": "https://www.flylax.com/flyaway-bus/union-station"
+    },
+    {
+      "title": "Metrolink · Riverside Downtown",
+      "url": "https://metrolinktrains.com/rider-info/general-info/stations/riverside---downtown/"
+    },
+    {
+      "title": "Metrolink · Industry 站与 Riverside Line",
+      "url": "https://metrolinktrains.com/rider-info/general-info/stations/industry/"
+    },
+    {
+      "title": "Metrolink · Riverside Line",
+      "url": "https://metrolinktrains.com/schedules/?lineName=Riverside+Line&type=line"
+    }
+  ],
+  "cover": "images/vancouver/v360-large.webp",
+  "homeBase": "Riverside",
+  "overviewCoordinates": [
+    49.28,
+    -123.13
+  ],
+  "mapTransportLabel": "交通路线",
+  "legends": [
+    [
+      "bike",
+      "环园骑行"
+    ],
+    [
+      "ferry",
+      "SeaBus 返程"
+    ]
+  ],
+  "essays": [
+    {
+      "id": "essay-08",
+      "title": "",
+      "file": "essay.md"
+    }
+  ]
+}

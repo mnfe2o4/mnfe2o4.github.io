@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+{% block content %}
+  <section id="works" class="card">
+    <div class="section-heading">
+      <p class="section-label">知识积累</p>
+      <h2>文章与项目</h2>
+    </div>
+    <form id="article-filters" role="search" hidden>
+      <input type="search" name="q" aria-label="搜索标题、标签和正文" placeholder="搜索文章、标签和正文">
+      <select name="category" aria-label="文章分类">
+        <option value="">全部分类</option>
+        {% for value in categories %}<option>{{ value }}</option>{% endfor %}
+      </select>
+      <button type="reset">重置</button>
+    </form>
+    <p id="search-count" role="status" hidden></p>
+    <div class="work-list portfolio">
+      {% for article in articles %}
+      {% set card = site.highlights.get(article.slug) %}
+      {% set url = 'articles/' ~ article.slug ~ '.html' %}
+      <article class="work-card{% if card %} featured{% endif %}" data-slug="{{ article.slug }}" data-category="{{ article.category }}">
+        <div class="work-card-header">
+          <span class="tag">{{ article.category }}</span>
+          <span class="status-tag">{{ card.status if card else article.status }}</span>
+        </div>
+        <h3><a href="{{ url }}">{{ card.title if card else article.card_title }}</a></h3>
+        {% if card %}
+        <p>{{ card.method }}</p>
+        <p><strong>{{ card.finding }}</strong></p>
+        <p class="next-step">下一步想{{ card.next }}</p>
+        {% if article.slug == 'monte_carlo' %}
+        <details class="experiment" hidden>
+          <summary>试跑一次 Monte Carlo 估计</summary>
+          <p>在 [−4, 4]² 内均匀取点，用文章中的密度函数估计积分。每次重新抽样，结果会变化。</p>
+          <label>样本数
+            <select id="sample-size">
+              <option>100</option><option selected>10000</option><option>100000</option>
+            </select>
+          </label>
+          <button type="button">运行</button>
+          <output aria-live="polite">完整积分的真值为 π。</output>
+        </details>
+        {% endif %}
+        {% else %}
+        <p>{{ article.description }}</p>
+        {% endif %}
+        <div class="article-links">
+          {% if card %}{% for anchor, label in card.links %}
+          <a class="text-link" href="{{ url }}#{{ anchor }}">{{ label }}</a>
+          {% endfor %}{% endif %}
+          {% if article.get('project_url') %}<a class="text-link" href="{{ article.project_url }}" target="_blank" rel="noreferrer">项目代码 ↗</a>{% endif %}
+          <a class="text-link" href="{{ url }}">阅读全文</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="credits">项目介绍按本人署名的代码与文章整理。首页摘要、交互演示及数据复核有 AI 辅助。现有记录未区分原项目中的独立工作、团队协作与 AI 辅助。</p>
+  </section>
+  <section id="current" class="card">
+    <div class="section-heading">
+      <p class="section-label">学习进度</p>
+      <h2>当前正在推进的方向</h2>
+    </div>
+    <div class="progress-grid">
+      <article class="progress-item">
+        <h3>课程笔记整理</h3>
+        <p>整理数理统计与寿险精算中的公式、分布关系和例题思路。</p>
+      </article>
+      <article class="progress-item">
+        <h3>数值实验与复现</h3>
+        <p>从 Monte Carlo 实验的原始结果出发，比较估计误差，保留图表和复现步骤。</p>
+      </article>
+      <article class="progress-item">
+        <h3>游戏数值分析</h3>
+        <p>从卡牌价值计算入手，继续补充具体游戏的系统拆解、概率分析和数值体验观察。</p>
+      </article>
+    </div>
+  </section>
+  <section class="card" aria-labelledby="travel-heading">
+    <div class="section-heading">
+      <p class="section-label">旅行手记</p>
+      <h2 id="travel-heading">把走过的路，慢慢留下来</h2>
+    </div>
+    <p>用地图、沿途的照片和旅行时写下的文字，重新走过一段旅程。</p>
+    <div class="work-list">
+      {% for pick in picks %}
+      <article class="work-card">
+        <a href="travel/{{ pick.id }}.html"><img class="travel-preview" src="travel/{{ pick.image.small }}" width="640" height="480" alt="{{ pick.alt }}" loading="lazy" decoding="async"></a>
+        <h3><a href="travel/{{ pick.id }}.html">{{ pick.title }}</a></h3>
+        <p>{{ pick.summary }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    <a class="text-link" href="travel/index.html">打开旅行手记 →</a>
+  </section>
+  <section id="contact" class="card">
+    <div class="section-heading">
+      <p class="section-label">联系方式</p>
+      <h2>可以在这些地方找到我</h2>
+    </div>
+    {% include 'contact.html' %}
+  </section>
+{% endblock %}

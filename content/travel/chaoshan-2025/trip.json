@@ -1,0 +1,296 @@
+{
+  "title": "潮州 · 汕头 · 南澳",
+  "english": "CHAOZHOU, SHANTOU & NAN'AO",
+  "country": "中国",
+  "dateStart": "2025-08-26",
+  "dateEnd": "2025-08-29",
+  "intro": "潮州古城的寺院与桥，汕头的骑楼街区，再到南澳岛的海岸与灯塔。",
+  "id": "chaoshan-2025",
+  "timeZone": "Asia/Shanghai",
+  "region": "中国",
+  "transportLabel": "航班 · 铁路 · 公交 · 缆车",
+  "quote": "潮州古城的寺院与桥，汕头的骑楼街区，再到南澳岛的海岸与灯塔。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "paifang",
+      "name": "潮州古城与牌坊街",
+      "english": "Chaozhou Old Town / Paifang Street",
+      "coordinates": [
+        23.67,
+        116.646
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kaiyuan",
+      "name": "潮州开元寺",
+      "english": "Kaiyuan Temple",
+      "coordinates": [
+        23.665,
+        116.645
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "guanggilou",
+      "name": "广济楼与广济桥",
+      "english": "Guangji Tower / Guangji Bridge",
+      "coordinates": [
+        23.666,
+        116.648
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "westlake",
+      "name": "潮州西湖",
+      "english": "Chaozhou West Lake",
+      "coordinates": [
+        23.673,
+        116.64
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "chaoshan-station",
+      "name": "潮汕站",
+      "english": "Chaoshan Railway Station",
+      "coordinates": [
+        23.542,
+        116.587
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shantou",
+      "name": "汕头市区",
+      "english": "Shantou",
+      "coordinates": [
+        23.367,
+        116.675
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "xiaogongyuan",
+      "name": "汕头小公园与骑楼街区",
+      "english": "Shantou Little Park",
+      "coordinates": [
+        23.357,
+        116.67
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "nanao",
+      "name": "南澳岛海岸",
+      "english": "Nan'ao Island Coast",
+      "coordinates": [
+        23.444,
+        117.132
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "qianao",
+      "name": "钱澳湾灯塔",
+      "english": "Qian'ao Bay Lighthouse",
+      "coordinates": [
+        23.421,
+        116.996
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "bridge",
+      "name": "南澳大桥",
+      "english": "Nan'ao Bridge",
+      "coordinates": [
+        23.432,
+        116.941
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "queshi",
+      "name": "礐石风景区",
+      "english": "Queshi Scenic Area",
+      "coordinates": [
+        23.335,
+        116.674
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "airport-sha",
+      "name": "上海虹桥机场",
+      "english": "Shanghai Hongqiao International Airport · SHA",
+      "coordinates": [
+        31.1981,
+        121.3343
+      ],
+      "note": ""
+    },
+    {
+      "id": "airport-swa",
+      "name": "揭阳潮汕机场",
+      "english": "Jieyang Chaoshan International Airport · SWA",
+      "coordinates": [
+        23.552,
+        116.5033
+      ],
+      "note": ""
+    },
+    {
+      "id": "jieyang-airport-station",
+      "name": "揭阳机场站",
+      "coordinates": [
+        23.5489,
+        116.5048
+      ],
+      "note": "",
+      "english": "Jieyang Airport Railway Station"
+    },
+    {
+      "id": "shantou-station",
+      "name": "汕头站",
+      "coordinates": [
+        23.3733,
+        116.7517
+      ],
+      "note": "",
+      "english": "Shantou Railway Station"
+    },
+    {
+      "id": "shantou-city-air-terminal",
+      "name": "汕头城市候机楼",
+      "english": "Shantou City Air Terminal",
+      "coordinates": [
+        23.37579,
+        116.7477
+      ],
+      "note": ""
+    },
+    {
+      "id": "changshanwei",
+      "name": "长山尾灯塔与启航广场",
+      "english": "Changshanwei Lighthouse",
+      "coordinates": [
+        23.434,
+        116.942
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shantou-east",
+      "name": "汕头东部街区",
+      "english": "Eastern Shantou",
+      "coordinates": [
+        23.379,
+        116.728
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-08-26",
+      "title": "潮州古城",
+      "summary": "抵达揭阳潮汕机场后步行去揭阳机场站，搭 G6339 到潮汕站，换接驳车进古城。下午走过牌坊街、开元寺和广济楼，晚上到西湖边。",
+      "stops": [
+        "airport-sha",
+        "airport-swa",
+        "jieyang-airport-station",
+        "chaoshan-station",
+        "paifang",
+        "kaiyuan",
+        "guanggilou",
+        "westlake"
+      ],
+      "transport": "航班、铁路、接驳车、步行"
+    },
+    {
+      "date": "2025-08-27",
+      "title": "潮州 · 汕头",
+      "summary": "上午继续逛潮州古城，下午乘接驳车回潮汕站，再搭 D7437 到汕头。出站后乘公交进城，晚上走过小公园骑楼街区。",
+      "stops": [
+        "paifang",
+        "chaoshan-station",
+        "shantou-station",
+        "shantou",
+        "xiaogongyuan"
+      ],
+      "transport": "接驳车、铁路、公交、步行"
+    },
+    {
+      "date": "2025-08-28",
+      "title": "南澳海岸",
+      "summary": "上午从汕头站一带经南澳大桥上岛，午后沿青澳湾、南岸和钱澳湾前行。傍晚回到大桥附近，在长山尾看红色灯塔，再搭公交过桥回汕头。",
+      "stops": [
+        "shantou-station",
+        "bridge",
+        "nanao",
+        "qianao",
+        "bridge",
+        "changshanwei",
+        "bridge",
+        "shantou-station"
+      ],
+      "transport": "公交、步行"
+    },
+    {
+      "date": "2025-08-29",
+      "title": "礐石 · 汕头返程",
+      "summary": "在礐石看海湾，乘公交经礐石大桥回到小公园街区。下午往东吃蚝烙，再从汕头城市候机楼乘班车到揭阳潮汕机场。",
+      "stops": [
+        "queshi",
+        "xiaogongyuan",
+        "shantou-east",
+        "shantou-city-air-terminal",
+        "airport-swa",
+        "airport-sha"
+      ],
+      "transport": "缆车、公交、步行、机场班车、航班"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20250826-chaoshan-0282",
+  "overviewCoordinates": [
+    23.67,
+    116.646
+  ],
+  "dateLabel": "2025.08.26 — 08.29",
+  "mapFocus": [
+    [
+      23.32,
+      116.56700000000001
+    ],
+    [
+      23.688,
+      117.152
+    ]
+  ],
+  "mapTransportLabel": "航班 · 铁路 · 公交 · 缆车",
+  "essays": [
+    {
+      "id": "essay-11",
+      "title": "潮州&汕头",
+      "file": "essay.md"
+    }
+  ]
+}

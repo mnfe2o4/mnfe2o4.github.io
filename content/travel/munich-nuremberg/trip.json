@@ -1,0 +1,325 @@
+{
+  "title": "慕尼黑与纽伦堡",
+  "english": "MÜNCHEN & NÜRNBERG",
+  "country": "德国",
+  "dateStart": "2025-12-17",
+  "dateEnd": "2025-12-21",
+  "intro": "王宫、教堂与圣诞集市之间的三天，乘列车往返慕尼黑与纽伦堡。",
+  "id": "munich-nuremberg",
+  "timeZone": "Europe/Berlin",
+  "region": "德国",
+  "transportLabel": "航班 · ICE · S-Bahn · 地铁 · 有轨电车",
+  "quote": "王宫、教堂与圣诞集市之间的三天，乘列车往返慕尼黑与纽伦堡。",
+  "dateNote": "德国停留：12月18—20日；12月21日抵达上海。",
+  "stops": [
+    {
+      "id": "muc",
+      "name": "慕尼黑机场",
+      "english": "Munich Airport",
+      "coordinates": [
+        48.354,
+        11.786
+      ],
+      "note": ""
+    },
+    {
+      "id": "residenz",
+      "name": "慕尼黑王宫",
+      "english": "Munich Residenz",
+      "coordinates": [
+        48.141,
+        11.579
+      ],
+      "note": ""
+    },
+    {
+      "id": "max-joseph",
+      "name": "马克斯约瑟夫广场",
+      "english": "Max Joseph Platz",
+      "coordinates": [
+        48.14,
+        11.578
+      ],
+      "note": ""
+    },
+    {
+      "id": "munich-station",
+      "name": "慕尼黑中央车站",
+      "english": "Munich Hauptbahnhof",
+      "coordinates": [
+        48.141,
+        11.559
+      ],
+      "note": ""
+    },
+    {
+      "id": "nuremberg-station",
+      "name": "纽伦堡中央车站",
+      "english": "Nuremberg Hauptbahnhof",
+      "coordinates": [
+        49.446,
+        11.083
+      ],
+      "note": ""
+    },
+    {
+      "id": "lorenz",
+      "name": "圣劳伦茨教堂",
+      "english": "St Lorenz Nuremberg",
+      "coordinates": [
+        49.451,
+        11.079
+      ],
+      "note": ""
+    },
+    {
+      "id": "market",
+      "name": "纽伦堡圣诞集市",
+      "english": "Nuremberg Christkindlesmarkt",
+      "coordinates": [
+        49.454,
+        11.078
+      ],
+      "note": ""
+    },
+    {
+      "id": "castle",
+      "name": "纽伦堡皇帝堡",
+      "english": "Nuremberg Imperial Castle",
+      "coordinates": [
+        49.458,
+        11.077
+      ],
+      "note": ""
+    },
+    {
+      "id": "bmw",
+      "name": "宝马博物馆与宝马世界",
+      "english": "BMW Museum and BMW Welt",
+      "coordinates": [
+        48.177,
+        11.558
+      ],
+      "note": ""
+    },
+    {
+      "id": "theatiner",
+      "name": "铁阿提纳教堂",
+      "english": "Theatinerkirche",
+      "coordinates": [
+        48.142,
+        11.577
+      ],
+      "note": ""
+    },
+    {
+      "id": "cuvillies",
+      "name": "屈维利埃剧院",
+      "english": "Cuvillies Theatre",
+      "coordinates": [
+        48.141,
+        11.579
+      ],
+      "note": ""
+    },
+    {
+      "id": "marien",
+      "name": "玛利亚广场与新市政厅",
+      "english": "Marienplatz and New Town Hall",
+      "coordinates": [
+        48.137,
+        11.576
+      ],
+      "note": ""
+    },
+    {
+      "id": "pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong Airport",
+      "coordinates": [
+        31.145,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "old-town",
+      "name": "慕尼黑老城",
+      "english": "Munich Old Town",
+      "coordinates": [
+        48.139,
+        11.576
+      ],
+      "note": ""
+    },
+    {
+      "id": "old-nuremberg",
+      "name": "纽伦堡老城城墙一带",
+      "english": "Nuremberg Old Town walls",
+      "coordinates": [
+        49.448,
+        11.08
+      ],
+      "note": ""
+    },
+    {
+      "id": "airport-jfk",
+      "name": "纽约肯尼迪机场",
+      "english": "John F. Kennedy International Airport · JFK",
+      "coordinates": [
+        40.6394,
+        -73.7793
+      ],
+      "note": ""
+    },
+    {
+      "id": "petuelring",
+      "name": "佩图尔环路站",
+      "english": "Petuelring",
+      "coordinates": [
+        48.175454,
+        11.566573
+      ],
+      "note": ""
+    },
+    {
+      "id": "moosach",
+      "name": "莫萨赫站",
+      "english": "Moosach",
+      "coordinates": [
+        48.180534,
+        11.506565
+      ],
+      "note": ""
+    },
+    {
+      "id": "ingolstadt-station",
+      "name": "因戈尔施塔特中央车站",
+      "english": "Ingolstadt Hbf",
+      "coordinates": [
+        48.74443,
+        11.43735
+      ],
+      "note": "去程 ICE 880 停靠。"
+    },
+    {
+      "id": "augsburg-station",
+      "name": "奥格斯堡中央车站",
+      "english": "Augsburg Hbf",
+      "coordinates": [
+        48.36549,
+        10.88592
+      ],
+      "note": "返程 ICE 601 停靠。"
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-12-17",
+      "title": "慕尼黑机场",
+      "summary": "搭乘 LH411，纽约肯尼迪机场 → 慕尼黑机场。",
+      "stops": [
+        "airport-jfk",
+        "muc"
+      ],
+      "transport": "航班"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "王宫 · 慕尼黑老城",
+      "summary": "清晨抵达慕尼黑，乘 S1 到 Moosach 换 U3，抵达 Petuelring。午前到了王宫一带，走过长廊和大厅，夜里再逛马克斯约瑟夫广场与老城。",
+      "stops": [
+        "muc",
+        "moosach",
+        "petuelring",
+        "residenz",
+        "max-joseph",
+        "old-town"
+      ],
+      "transport": "S-Bahn＋地铁＋市区接续＋步行"
+    },
+    {
+      "date": "2025-12-19",
+      "title": "纽伦堡老城 · 圣诞集市",
+      "summary": "从慕尼黑乘 ICE 880，经因戈尔施塔特到纽伦堡。走过老城、圣劳伦茨教堂、圣诞集市和皇帝堡，随后步行回中央车站，乘 ICE 601 经奥格斯堡回慕尼黑。",
+      "stops": [
+        "munich-station",
+        "ingolstadt-station",
+        "nuremberg-station",
+        "old-nuremberg",
+        "lorenz",
+        "market",
+        "castle",
+        "nuremberg-station",
+        "augsburg-station",
+        "munich-station"
+      ],
+      "transport": "ICE＋地铁＋步行"
+    },
+    {
+      "date": "2025-12-20",
+      "title": "宝马 · 教堂 · 市政厅",
+      "summary": "上午到宝马园区一带，乘 U3 返回老城，下午参观铁阿提纳教堂与屈维利埃剧院，再去玛利亚广场看新市政厅。经 Petuelring 和 Moosach 前往机场，夜间搭机返程。",
+      "stops": [
+        "bmw",
+        "old-town",
+        "theatiner",
+        "cuvillies",
+        "marien",
+        "petuelring",
+        "moosach",
+        "muc",
+        "pvg"
+      ],
+      "transport": "U3＋步行＋S-Bahn＋航班"
+    },
+    {
+      "date": "2025-12-21",
+      "title": "抵达上海",
+      "summary": "下午抵达上海浦东机场。",
+      "stops": [
+        "pvg"
+      ],
+      "transport": "航班"
+    }
+  ],
+  "sources": [
+    {
+      "title": "慕尼黑市 · 铁阿提纳教堂",
+      "url": "https://www.muenchen.de/sehenswuerdigkeiten/kirchen-und-kloester/theatinerkirche-st-kajetan"
+    },
+    {
+      "title": "巴伐利亚宫殿管理局 · 屈维利埃剧院",
+      "url": "https://www.residenz-muenchen.de/englisch/cuv/"
+    },
+    {
+      "title": "MVG · 2025 年 12 月换图后时刻表",
+      "url": "https://www.mvg.de/dam/jcr%3A6ec4cb8c-46c8-4f87-90ec-b1578c56b0df/mvv-gesamtfahrplan-2026.pdf"
+    }
+  ],
+  "offlineRegion": "offline-europe",
+  "coverPhoto": "20251218-munich-nuremberg-0200",
+  "overviewCoordinates": [
+    48.137,
+    11.576
+  ],
+  "dateLabel": "2025.12.17 — 12.21",
+  "mapFocus": [
+    [
+      48.122,
+      11.057
+    ],
+    [
+      49.473,
+      11.599
+    ]
+  ],
+  "mapTransportLabel": "市内接续",
+  "essays": [
+    {
+      "id": "essay-02",
+      "title": "MÜNCHEN & NÜRNBERG",
+      "file": "essay.md"
+    }
+  ]
+}

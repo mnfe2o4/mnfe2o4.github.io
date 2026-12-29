@@ -1,0 +1,108 @@
+[
+  {
+    "flight": "2025-04-11-ca157",
+    "from": "airport-pvg",
+    "to": "narita"
+  },
+  {
+    "id": "narita-sobu-arrival",
+    "date": "2025-04-11",
+    "from": "narita",
+    "to": "tokyo-station",
+    "mode": "train",
+    "service": "JR 成田线、总武快速",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "kodama-shinfuji",
+    "date": "2025-04-12",
+    "from": "tokyo-station",
+    "to": "shin-fuji",
+    "mode": "train",
+    "service": "Kodama",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "charter-ryuganbuchi",
+    "date": "2025-04-12",
+    "from": "shin-fuji",
+    "to": "ryuganbuchi",
+    "mode": "charter",
+    "service": "包车",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "charter-motosu",
+    "date": "2025-04-12",
+    "from": "ryuganbuchi",
+    "to": "fuji-lakes",
+    "mode": "charter",
+    "service": "包车",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "charter-chureito",
+    "date": "2025-04-12",
+    "from": "fuji-lakes",
+    "to": "chureito",
+    "mode": "charter",
+    "service": "包车",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "fujisan-otsuki-rail",
+    "date": "2025-04-13",
+    "from": "fujisan-station",
+    "to": "otsuki",
+    "mode": "train",
+    "service": "富士急行 · 富士山 → 大月",
+    "note": ""
+  },
+  {
+    "id": "otsuki-shinjuku-rail",
+    "date": "2025-04-13",
+    "from": "otsuki",
+    "to": "shinjuku-station",
+    "mode": "train",
+    "service": "Kaiji 20 号 · JR 中央线",
+    "note": "",
+    "departureTime": "12:06"
+  },
+  {
+    "id": "shinjuku-bakuro-metro",
+    "date": "2025-04-13",
+    "from": "shinjuku-station",
+    "to": "bakuro-yokoyama",
+    "mode": "train",
+    "service": "都营新宿线 · 新宿 → 马喰横山",
+    "note": ""
+  },
+  {
+    "id": "bakuro-higashi-interchange",
+    "date": "2025-04-13",
+    "from": "bakuro-yokoyama",
+    "to": "higashi-nihombashi",
+    "mode": "walk",
+    "service": "站内换乘通道",
+    "note": ""
+  },
+  {
+    "id": "higashi-nihombashi-access",
+    "date": "2025-04-13",
+    "from": "higashi-nihombashi",
+    "to": "narita-airport-rail",
+    "mode": "train",
+    "service": "机场快特 · 东日本桥 → 成田机场 T1",
+    "note": ""
+  },
+  {
+    "flight": "2025-04-13-ca920",
+    "from": "narita",
+    "to": "airport-pvg"
+  }
+]

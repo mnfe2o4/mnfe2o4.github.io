@@ -1,0 +1,743 @@
+{
+  "title": "东京 · 富士山 · 北海道",
+  "english": "TOKYO, FUJI & HOKKAIDO",
+  "country": "日本",
+  "dateStart": "2024-01-25",
+  "dateEnd": "2024-02-07",
+  "intro": "东京的街区与夜景、河口湖的富士山，再到小樽、洞爷湖与札幌的雪景。",
+  "id": "tokyo-hokkaido-2024",
+  "timeZone": "Asia/Tokyo",
+  "region": "日本",
+  "transportLabel": "航班 · 新干线 · 铁路 · 巴士 · 索道",
+  "quote": "东京的街区与夜景、河口湖的富士山，再到小樽、洞爷湖与札幌的雪景。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "tokyo",
+      "name": "东京",
+      "english": "Tokyo",
+      "coordinates": [
+        35.682,
+        139.767
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "akiba",
+      "name": "秋叶原",
+      "english": "Akihabara",
+      "coordinates": [
+        35.698,
+        139.774
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "marunouchi",
+      "name": "丸之内与东京站",
+      "english": "Marunouchi / Tokyo Station",
+      "coordinates": [
+        35.681,
+        139.765
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "ochano",
+      "name": "御茶之水",
+      "english": "Ochanomizu",
+      "coordinates": [
+        35.7,
+        139.766
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shinjuku",
+      "name": "新宿御苑与新宿街区",
+      "english": "Shinjuku Gyoen / Shinjuku",
+      "coordinates": [
+        35.685,
+        139.71
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "asakusa",
+      "name": "浅草寺与仲见世",
+      "english": "Senso-ji / Nakamise",
+      "coordinates": [
+        35.714,
+        139.796
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "skytree",
+      "name": "东京晴空塔",
+      "english": "Tokyo Skytree",
+      "coordinates": [
+        35.71,
+        139.811
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "tower",
+      "name": "东京塔",
+      "english": "Tokyo Tower",
+      "coordinates": [
+        35.659,
+        139.745
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kawaguchi",
+      "name": "河口湖",
+      "english": "Lake Kawaguchi",
+      "coordinates": [
+        35.518,
+        138.75
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "otaru",
+      "name": "小樽",
+      "english": "Otaru",
+      "coordinates": [
+        43.199,
+        141.0
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "toya",
+      "name": "洞爷湖",
+      "english": "Lake Toya",
+      "coordinates": [
+        42.566,
+        140.819
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "sapporo",
+      "name": "札幌市区",
+      "english": "Sapporo",
+      "coordinates": [
+        43.061,
+        141.354
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "moiwa",
+      "name": "藻岩山",
+      "english": "Mount Moiwa",
+      "coordinates": [
+        43.022,
+        141.322
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "jingu",
+      "name": "北海道神宫",
+      "english": "Hokkaido Shrine",
+      "coordinates": [
+        43.054,
+        141.308
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "cts",
+      "name": "新千岁机场",
+      "english": "New Chitose Airport",
+      "coordinates": [
+        42.787,
+        141.681
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "imperial",
+      "name": "皇居外苑",
+      "english": "Imperial Palace Outer Gardens",
+      "coordinates": [
+        35.68,
+        139.758
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "ginza",
+      "name": "银座",
+      "english": "Ginza",
+      "coordinates": [
+        35.672,
+        139.765
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "hakodate",
+      "name": "函馆朝市与港区",
+      "english": "Hakodate Morning Market / Waterfront",
+      "coordinates": [
+        41.769,
+        140.726
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shiroi",
+      "name": "白色恋人公园",
+      "english": "Shiroi Koibito Park",
+      "coordinates": [
+        43.089,
+        141.271
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "airport-pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong International Airport · PVG",
+      "coordinates": [
+        31.1434,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "airport-nrt",
+      "name": "东京成田机场",
+      "english": "Narita International Airport · NRT",
+      "coordinates": [
+        35.7686,
+        140.3887
+      ],
+      "note": ""
+    },
+    {
+      "id": "shinjuku-station",
+      "name": "新宿站",
+      "english": "",
+      "coordinates": [
+        35.69011,
+        139.70061
+      ],
+      "note": ""
+    },
+    {
+      "id": "otsuki",
+      "name": "大月站",
+      "english": "",
+      "coordinates": [
+        35.61308,
+        138.94215
+      ],
+      "note": ""
+    },
+    {
+      "id": "kawaguchiko-station",
+      "name": "河口湖站",
+      "english": "",
+      "coordinates": [
+        35.49798,
+        138.76938
+      ],
+      "note": ""
+    },
+    {
+      "id": "tokyo-station",
+      "name": "东京站",
+      "english": "",
+      "coordinates": [
+        35.6811,
+        139.76788
+      ],
+      "note": ""
+    },
+    {
+      "id": "shin-hakodate",
+      "name": "新函馆北斗站",
+      "english": "",
+      "coordinates": [
+        41.90482,
+        140.6489
+      ],
+      "note": ""
+    },
+    {
+      "id": "hakodate-station",
+      "name": "函馆站",
+      "english": "",
+      "coordinates": [
+        41.774,
+        140.72641
+      ],
+      "note": ""
+    },
+    {
+      "id": "sapporo-station",
+      "name": "札幌站",
+      "english": "",
+      "coordinates": [
+        43.06837,
+        141.34999
+      ],
+      "note": ""
+    },
+    {
+      "id": "otaru-station",
+      "name": "小樽站",
+      "english": "",
+      "coordinates": [
+        43.19712,
+        140.99368
+      ],
+      "note": ""
+    },
+    {
+      "id": "toya-station",
+      "name": "洞爷站",
+      "english": "",
+      "coordinates": [
+        42.55105,
+        140.76345
+      ],
+      "note": ""
+    },
+    {
+      "id": "ropeway-iriguchi",
+      "name": "Ropeway入口市电站",
+      "english": "",
+      "coordinates": [
+        43.03396,
+        141.33728
+      ],
+      "note": ""
+    },
+    {
+      "id": "moiwa-base",
+      "name": "藻岩山索道山麓站",
+      "english": "",
+      "coordinates": [
+        43.03185,
+        141.32982
+      ],
+      "note": ""
+    },
+    {
+      "id": "moiwa-mid",
+      "name": "藻岩山中腹站",
+      "english": "",
+      "coordinates": [
+        43.02245,
+        141.326
+      ],
+      "note": ""
+    },
+    {
+      "id": "toya-pier",
+      "name": "洞爷湖温泉街游船码头",
+      "english": "",
+      "coordinates": [
+        42.5659,
+        140.8212
+      ],
+      "note": ""
+    },
+    {
+      "id": "narita-t2t3-rail",
+      "name": "成田机场第 2 航站楼站",
+      "english": "Narita Airport Terminal 2·3 Station",
+      "coordinates": [
+        35.77296,
+        140.38761
+      ],
+      "note": ""
+    },
+    {
+      "id": "keisei-ueno",
+      "name": "京成上野站",
+      "english": "Keisei-Ueno",
+      "coordinates": [
+        35.71131,
+        139.77351
+      ],
+      "note": ""
+    },
+    {
+      "id": "ueno-ginza",
+      "name": "上野站（银座线）",
+      "english": "Ueno · Ginza Line",
+      "coordinates": [
+        35.71176,
+        139.77536
+      ],
+      "note": ""
+    },
+    {
+      "id": "inaricho-station",
+      "name": "稻荷町站",
+      "english": "Inaricho",
+      "coordinates": [
+        35.7114,
+        139.78212
+      ],
+      "note": ""
+    },
+    {
+      "id": "iidabashi",
+      "name": "饭田桥站",
+      "english": "Iidabashi",
+      "coordinates": [
+        35.701,
+        139.745
+      ],
+      "note": ""
+    },
+    {
+      "id": "ikebukuro",
+      "name": "池袋站",
+      "english": "Ikebukuro",
+      "coordinates": [
+        35.729,
+        139.711
+      ],
+      "note": ""
+    },
+    {
+      "id": "mejiro",
+      "name": "目白站",
+      "english": "Mejiro",
+      "coordinates": [
+        35.721,
+        139.706
+      ],
+      "note": ""
+    },
+    {
+      "id": "takao",
+      "name": "高尾站",
+      "english": "Takao",
+      "coordinates": [
+        35.642,
+        139.282
+      ],
+      "note": ""
+    },
+    {
+      "id": "toya-motomachi",
+      "name": "元町巴士站（洞爷湖）",
+      "english": "Motomachi",
+      "coordinates": [
+        42.566,
+        140.826
+      ],
+      "note": ""
+    },
+    {
+      "id": "toya-nishiyama",
+      "name": "西山游步道一带",
+      "english": "Nishiyama",
+      "coordinates": [
+        42.56,
+        140.803
+      ],
+      "note": ""
+    },
+    {
+      "id": "tx-higashi-nihombashi",
+      "name": "东日本桥站（推定换乘）",
+      "english": "Higashi-nihombashi Station",
+      "coordinates": [
+        35.69206,
+        139.78482
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": "从晴空塔到马喰横山的接续按浅草线示意，实际乘车站和换乘点待核。"
+    },
+    {
+      "id": "tx-bakuro",
+      "name": "马喰横山站",
+      "english": "Bakuro-yokoyama Station",
+      "coordinates": [
+        35.69194,
+        139.783
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "tx-kabukicho",
+      "name": "新宿歌舞伎町一番街",
+      "english": "Kabukicho Ichibangai",
+      "coordinates": [
+        35.694,
+        139.701
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "tx-shinjuku-west",
+      "name": "新宿西口站",
+      "english": "Shinjuku-nishiguchi Station",
+      "coordinates": [
+        35.69398,
+        139.69901
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "tx-shin-okachi",
+      "name": "新御徒町站",
+      "english": "Shin-okachimachi Station",
+      "coordinates": [
+        35.70183,
+        139.78505
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "tx-asakusa",
+      "name": "浅草站（筑波快线）",
+      "english": "Asakusa Station (TX)",
+      "coordinates": [
+        35.71404,
+        139.79252
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": "车内屏幕显示即将到达浅草，记录到此，未核实下车站。"
+    }
+  ],
+  "days": [
+    {
+      "date": "2024-01-25",
+      "title": "抵达东京",
+      "summary": "抵达成田后在机场第 2 航站楼站搭 20:04 的 Skyliner 70 号到京成上野，再换东京地铁银座线往浅草方向，经过稻荷町。",
+      "stops": [
+        "airport-pvg",
+        "airport-nrt",
+        "narita-t2t3-rail",
+        "keisei-ueno",
+        "ueno-ginza",
+        "inaricho-station",
+        "tokyo"
+      ],
+      "transport": "航班、京成 Skyliner、地铁"
+    },
+    {
+      "date": "2024-01-26",
+      "title": "秋叶原",
+      "summary": "穿过秋叶原的商店与街区，看入夜后的城市。",
+      "stops": [
+        "akiba"
+      ],
+      "transport": ""
+    },
+    {
+      "date": "2024-01-27",
+      "title": "皇居 · 池袋 · 目白 · 御茶之水 · 银座",
+      "summary": "从丸之内走到皇居外苑。午后在饭田桥搭有乐町线到池袋，沿铁路一带走到目白，再坐山手线回池袋。傍晚在御茶之水看电车越过神田川，随后搭丸之内线去银座。",
+      "stops": [
+        "marunouchi",
+        "imperial",
+        "iidabashi",
+        "ikebukuro",
+        "mejiro",
+        "ikebukuro",
+        "ochano",
+        "ginza"
+      ],
+      "transport": "步行、有乐町线、JR 山手线、丸之内线"
+    },
+    {
+      "date": "2024-01-28",
+      "title": "新宿御苑 · 新宿",
+      "summary": "冬日的新宿御苑与傍晚的新宿街区。",
+      "stops": [
+        "shinjuku"
+      ],
+      "transport": ""
+    },
+    {
+      "date": "2024-01-29",
+      "title": "浅草 · 晴空塔 · 新宿",
+      "summary": "走过浅草寺与仲见世，在隅田川边看晴空塔，再登塔俯瞰东京。晚上从马喰横山乘都营新宿线到新宿，逛歌舞伎町一番街。回程在新宿西口乘大江户线，到新御徒町换筑波快线，列车驶向浅草。",
+      "stops": [
+        "asakusa",
+        "skytree",
+        "tx-higashi-nihombashi",
+        "tx-bakuro",
+        "shinjuku-station",
+        "tx-kabukicho",
+        "tx-shinjuku-west",
+        "tx-shin-okachi",
+        "tx-asakusa"
+      ],
+      "transport": "步行、都营新宿线、大江户线、筑波快线"
+    },
+    {
+      "date": "2024-01-30",
+      "title": "东京塔",
+      "summary": "在日落前后来到东京塔，等到塔身亮灯。",
+      "stops": [
+        "tower"
+      ],
+      "transport": ""
+    },
+    {
+      "date": "2024-01-31",
+      "title": "河口湖 · 富士山",
+      "summary": "从新宿搭乘 Kaiji 7 到大月换乘富士急行，来到河口湖。",
+      "stops": [
+        "shinjuku-station",
+        "otsuki",
+        "kawaguchiko-station",
+        "kawaguchi"
+      ],
+      "transport": "Kaiji 7、富士急行"
+    },
+    {
+      "date": "2024-02-01",
+      "title": "富士山 · 新干线 · 函馆",
+      "summary": "从河口湖乘富士急行特急到大月，搭 JR 列车经高尾，再乘中央线快速回东京。搭 Hayabusa 27 到新函馆北斗，换特急北斗到函馆，步行经过朝市到港区。",
+      "stops": [
+        "kawaguchi",
+        "kawaguchiko-station",
+        "otsuki",
+        "takao",
+        "tokyo-station",
+        "shin-hakodate",
+        "hakodate-station",
+        "hakodate"
+      ],
+      "transport": "富士急行特急、中央本线、中央线快速、Hayabusa 27、特急北斗"
+    },
+    {
+      "date": "2024-02-02",
+      "title": "函馆 · 小樽",
+      "summary": "上午走过函馆朝市、红砖仓库与港边街道，午后乘列车北上，夜间来到小樽。",
+      "stops": [
+        "hakodate",
+        "hakodate-station",
+        "sapporo-station",
+        "otaru-station",
+        "otaru"
+      ],
+      "transport": "市电、特急北斗、快速 Airport"
+    },
+    {
+      "date": "2024-02-03",
+      "title": "小樽 · 洞爷湖",
+      "summary": "从小樽乘快速列车到札幌，换特急北斗到洞爷站，再搭道南巴士到洞爷湖温泉街，在元町下车。",
+      "stops": [
+        "otaru",
+        "otaru-station",
+        "sapporo-station",
+        "toya-station",
+        "toya-motomachi",
+        "toya"
+      ],
+      "transport": "快速列车、特急北斗、道南巴士"
+    },
+    {
+      "date": "2024-02-04",
+      "title": "洞爷湖 · 札幌",
+      "summary": "从洞爷湖温泉街码头乘船看湖景，随后搭道南巴士到西山游步道一带看雪。下午从元町坐巴士到洞爷站，换特急北斗 13 号到札幌，再搭南北线进城。",
+      "stops": [
+        "toya",
+        "toya-pier",
+        "toya-nishiyama",
+        "toya-motomachi",
+        "toya-station",
+        "sapporo-station",
+        "sapporo"
+      ],
+      "transport": "洞爷湖游船、道南巴士、特急北斗 13 号、南北线"
+    },
+    {
+      "date": "2024-02-05",
+      "title": "札幌雪祭 · 藻岩山",
+      "summary": "在大通公园看雪祭，再乘市电到 Ropeway 入口站，步行约 8 分钟到藻岩山索道山麓站，乘索道和山顶小缆车上山。",
+      "stops": [
+        "sapporo",
+        "ropeway-iriguchi",
+        "moiwa-base",
+        "moiwa-mid",
+        "moiwa"
+      ],
+      "transport": "市电、步行、藻岩山索道、山顶小缆车"
+    },
+    {
+      "date": "2024-02-06",
+      "title": "白色恋人公园 · 北海道神宫",
+      "summary": "走进白色恋人公园，再到北海道神宫的雪中参道，夜间回到札幌市区。",
+      "stops": [
+        "shiroi",
+        "jingu",
+        "sapporo"
+      ],
+      "transport": "东西线、步行"
+    },
+    {
+      "date": "2024-02-07",
+      "title": "新千岁返程",
+      "summary": "从札幌乘铁路到新千岁机场，下午三点左右登机，傍晚抵达上海浦东。",
+      "stops": [
+        "sapporo",
+        "sapporo-station",
+        "cts",
+        "airport-pvg"
+      ],
+      "transport": "快速 Airport、航班"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20240125-tokyo-hokkaido-0758",
+  "overviewCoordinates": [
+    35.682,
+    139.767
+  ],
+  "dateLabel": "2024.01.25 — 02.07",
+  "mapFocus": [
+    [
+      35.503,
+      138.73
+    ],
+    [
+      43.214,
+      141.37400000000002
+    ]
+  ],
+  "mapTransportLabel": "行程接续"
+}

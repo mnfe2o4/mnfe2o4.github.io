@@ -1,0 +1,63 @@
+[
+  {
+    "id": "y-out-car",
+    "date": "2025-09-14",
+    "from": "riverside",
+    "to": "lax",
+    "mode": "taxi",
+    "service": "打车接驳",
+    "note": "清晨从 Riverside 前往洛杉矶机场。",
+    "status": "confirmed"
+  },
+  {
+    "flight": "y-flight-out",
+    "from": "lax",
+    "to": "slc"
+  },
+  {
+    "id": "y-drive",
+    "date": "2025-09-14",
+    "from": "slc",
+    "to": "west",
+    "mode": "car",
+    "service": "自驾",
+    "note": "北上西黄石镇，随后经西入口进入园区。",
+    "status": "confirmed"
+  },
+  {
+    "id": "y-drive-back",
+    "date": "2025-09-17",
+    "from": "lake",
+    "to": "slc",
+    "mode": "car",
+    "service": "自驾",
+    "note": "途经大提顿、杰克逊与爱达荷州山路，返回盐湖城。",
+    "status": "confirmed"
+  },
+  {
+    "flight": "y-flight-back",
+    "from": "slc",
+    "to": "lax"
+  },
+  {
+    "id": "y-flyaway",
+    "date": "2025-09-17",
+    "from": "lax",
+    "to": "union",
+    "mode": "bus",
+    "service": "FlyAway",
+    "note": "从机场前往联合车站换乘列车。",
+    "status": "confirmed"
+  },
+  {
+    "id": "y-train-back",
+    "date": "2025-09-17",
+    "from": "union",
+    "to": "riverside-station",
+    "mode": "train",
+    "service": "Metrolink · Riverside Line",
+    "note": "当晚返回 Riverside。",
+    "status": "confirmed",
+    "inferred": false
+  }
+]

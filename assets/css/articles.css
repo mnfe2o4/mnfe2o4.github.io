@@ -1,0 +1,67 @@
+/* Long inline TeX and code paths still fit when the renderer is offline. */
+.article-shell :where(p, li, blockquote, h2, h3, h4) {
+  overflow-wrap: anywhere;
+}
+.article-shell mjx-container[jax="CHTML"]:not([display="true"]) {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: middle;
+  padding-block: 0.25em;
+}
+.figure-grid { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
+
+/* Keep the optional contents list inside the opening card on long articles. */
+.article-toc {
+  margin-top: 1.1rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.9rem;
+}
+
+.article-toc summary {
+  width: fit-content;
+  color: var(--primary);
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.article-toc summary:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 4px;
+}
+
+.article-toc ul {
+  padding: 0;
+  margin: 0.5rem 0 0;
+  list-style: none;
+}
+
+.article-toc a {
+  display: block;
+  padding: 0.2rem 0;
+  overflow-wrap: anywhere;
+}
+
+.article-toc .toc-h2 {
+  margin-top: 0.5rem;
+  font-weight: 650;
+}
+
+.article-toc .toc-h3 {
+  padding-inline-start: 1.25rem;
+}
+
+.article-toc :is(.toc-h4, .toc-h5, .toc-h6) {
+  padding-inline-start: 2.5rem;
+  font-size: 0.93rem;
+}
+
+.article-shell [id] {
+  scroll-margin-top: 1.5rem;
+}
+
+@media print {
+  .article-toc {
+    display: none;
+  }
+}

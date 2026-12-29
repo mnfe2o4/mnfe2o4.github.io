@@ -1,0 +1,601 @@
+[
+  {
+    "id": "hawaii-p-7b7a9d3c69f8",
+    "key": "20251127-hawaii-0020",
+    "stop": "waikiki",
+    "caption": "岛上的一碗 Poke",
+    "date": "2025-11-27",
+    "time": "16:32",
+    "small": "images/hawaii/p-7b7a9d3c69f8-small.webp",
+    "large": "images/hawaii/p-7b7a9d3c69f8-large.webp",
+    "mapCoordinates": [
+      21.277,
+      -157.824
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-02a5a376484b",
+    "key": "20251127-hawaii-0023",
+    "stop": "waikiki",
+    "caption": "海边路旁的棕榈树",
+    "date": "2025-11-27",
+    "time": "16:46",
+    "small": "images/hawaii/p-02a5a376484b-small.webp",
+    "large": "images/hawaii/p-02a5a376484b-large.webp",
+    "mapCoordinates": [
+      21.276,
+      -157.827
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "hawaii-p-acb8d4e0a39b",
+    "key": "20251127-hawaii-0029",
+    "stop": "waikiki",
+    "caption": "威基基海滩与远处的钻石山",
+    "date": "2025-11-27",
+    "time": "17:00",
+    "small": "images/hawaii/p-acb8d4e0a39b-small.webp",
+    "large": "images/hawaii/p-acb8d4e0a39b-large.webp",
+    "mapCoordinates": [
+      21.276,
+      -157.825
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-b29d0ec81c0f",
+    "key": "20251127-hawaii-0039",
+    "stop": "waikiki",
+    "caption": "日落下掠过海面的帆船",
+    "date": "2025-11-27",
+    "time": "17:47",
+    "small": "images/hawaii/p-b29d0ec81c0f-small.webp",
+    "large": "images/hawaii/p-b29d0ec81c0f-large.webp",
+    "mapCoordinates": [
+      21.277,
+      -157.83
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "hawaii-p-80b819206194",
+    "key": "20251127-hawaii-0048",
+    "stop": "waikiki",
+    "caption": "夜间的威基基街头",
+    "date": "2025-11-27",
+    "time": "18:58",
+    "small": "images/hawaii/p-80b819206194-small.webp",
+    "large": "images/hawaii/p-80b819206194-large.webp",
+    "mapCoordinates": [
+      21.279,
+      -157.829
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-04ffb5fb9d10",
+    "key": "20251127-hawaii-0058",
+    "stop": "dole",
+    "caption": "菠萝园里的小菠萝",
+    "date": "2025-11-28",
+    "time": "11:45",
+    "small": "images/hawaii/p-04ffb5fb9d10-small.webp",
+    "large": "images/hawaii/p-04ffb5fb9d10-large.webp",
+    "mapCoordinates": [
+      21.526,
+      -158.037
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "hawaii-p-b2a261365e2e",
+    "key": "20251127-hawaii-0062",
+    "stop": "dole",
+    "caption": "红土地上的菠萝田",
+    "date": "2025-11-28",
+    "time": "12:23",
+    "small": "images/hawaii/p-b2a261365e2e-small.webp",
+    "large": "images/hawaii/p-b2a261365e2e-large.webp",
+    "mapCoordinates": [
+      21.526,
+      -158.032
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "hawaii-p-600045ee02ab",
+    "key": "20251127-hawaii-0076",
+    "stop": "dole",
+    "caption": "菠萝园里的水生植物",
+    "date": "2025-11-28",
+    "time": "12:56",
+    "small": "images/hawaii/p-600045ee02ab-small.webp",
+    "large": "images/hawaii/p-600045ee02ab-large.webp",
+    "mapCoordinates": [
+      21.527,
+      -158.037
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "hawaii-p-089c75f52c94",
+    "key": "20251127-hawaii-0080",
+    "stop": "haleiwa",
+    "caption": "北岸海边的风与浪",
+    "date": "2025-11-28",
+    "time": "13:45",
+    "small": "images/hawaii/p-089c75f52c94-small.webp",
+    "large": "images/hawaii/p-089c75f52c94-large.webp",
+    "mapCoordinates": [
+      21.589,
+      -158.115
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "hawaii-p-6473774dbe19",
+    "key": "20251127-hawaii-0094",
+    "stop": "north-shore",
+    "caption": "沿着北岸看海",
+    "date": "2025-11-28",
+    "time": "15:49",
+    "small": "images/hawaii/p-6473774dbe19-small.webp",
+    "large": "images/hawaii/p-6473774dbe19-large.webp",
+    "mapCoordinates": [
+      21.651,
+      -158.061
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "hawaii-p-b77b6ea4a89a",
+    "key": "20251127-hawaii-0103",
+    "stop": "kahala",
+    "caption": "傍晚的钻石山沿海景色",
+    "date": "2025-11-28",
+    "time": "17:47",
+    "small": "images/hawaii/p-b77b6ea4a89a-small.webp",
+    "large": "images/hawaii/p-b77b6ea4a89a-large.webp",
+    "mapCoordinates": [
+      21.264,
+      -157.8
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-bd56da7ec027",
+    "key": "20251127-hawaii-0121",
+    "stop": "pearl",
+    "caption": "走进珍珠港纪念地",
+    "date": "2025-11-29",
+    "time": "10:05",
+    "small": "images/hawaii/p-bd56da7ec027-small.webp",
+    "large": "images/hawaii/p-bd56da7ec027-large.webp",
+    "mapCoordinates": [
+      21.367,
+      -157.939
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-8ca7c539292b",
+    "key": "20251127-hawaii-0124",
+    "stop": "missouri",
+    "caption": "珍珠港水面上的军舰",
+    "date": "2025-11-29",
+    "time": "11:01",
+    "small": "images/hawaii/p-8ca7c539292b-small.webp",
+    "large": "images/hawaii/p-8ca7c539292b-large.webp",
+    "mapCoordinates": [
+      21.362,
+      -157.953
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-98282b484e87",
+    "key": "20251127-hawaii-0131",
+    "stop": "missouri",
+    "caption": "来到密苏里号战列舰",
+    "date": "2025-11-29",
+    "time": "12:16",
+    "small": "images/hawaii/p-98282b484e87-small.webp",
+    "large": "images/hawaii/p-98282b484e87-large.webp",
+    "mapCoordinates": [
+      21.363,
+      -157.954
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-0ee85a379517",
+    "key": "20251127-hawaii-0146",
+    "stop": "missouri",
+    "caption": "密苏里号甲板上的舰炮",
+    "date": "2025-11-29",
+    "time": "13:03",
+    "small": "images/hawaii/p-0ee85a379517-small.webp",
+    "large": "images/hawaii/p-0ee85a379517-large.webp",
+    "mapCoordinates": [
+      21.362,
+      -157.953
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-8cf70419f01e",
+    "key": "20251127-hawaii-0157",
+    "stop": "lagoon",
+    "caption": "海滨泻湖与椰树",
+    "date": "2025-11-29",
+    "time": "17:06",
+    "small": "images/hawaii/p-8cf70419f01e-small.webp",
+    "large": "images/hawaii/p-8cf70419f01e-large.webp",
+    "mapCoordinates": [
+      21.282,
+      -157.839
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-9ff7c287003c",
+    "key": "20251127-hawaii-0160",
+    "stop": "lagoon",
+    "caption": "远望威基基的天际线",
+    "date": "2025-11-29",
+    "time": "17:34",
+    "small": "images/hawaii/p-9ff7c287003c-small.webp",
+    "large": "images/hawaii/p-9ff7c287003c-large.webp",
+    "mapCoordinates": [
+      21.285,
+      -157.84
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-31b5f780dfe2",
+    "key": "20251127-hawaii-0179",
+    "stop": "hanauma",
+    "caption": "碧蓝的恐龙湾",
+    "date": "2025-11-30",
+    "time": "11:47",
+    "small": "images/hawaii/p-31b5f780dfe2-small.webp",
+    "large": "images/hawaii/p-31b5f780dfe2-large.webp",
+    "mapCoordinates": [
+      21.271,
+      -157.697
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-frame-57ee75bd3bc2",
+    "key": "57ee75bd3bc2",
+    "stop": "hanauma",
+    "caption": "浅水里的珊瑚与光影",
+    "date": "2025-11-30",
+    "time": "",
+    "videoFrame": true,
+    "small": "images/hawaii/frame-57ee75bd3bc2-small.webp",
+    "large": "images/hawaii/frame-57ee75bd3bc2-large.webp",
+    "mapCoordinates": [
+      21.272,
+      -157.697
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "hawaii-frame-855259a92f91",
+    "key": "855259a92f91",
+    "stop": "hanauma",
+    "caption": "阳光下的一尾蓝绿色热带鱼",
+    "date": "2025-11-30",
+    "time": "",
+    "videoFrame": true,
+    "small": "images/hawaii/frame-855259a92f91-small.webp",
+    "large": "images/hawaii/frame-855259a92f91-large.webp",
+    "mapCoordinates": [
+      21.272,
+      -157.697
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "hawaii-frame-dc8c6b5cd714",
+    "key": "dc8c6b5cd714",
+    "stop": "hanauma",
+    "caption": "珊瑚礁间穿梭的热带鱼",
+    "date": "2025-11-30",
+    "time": "",
+    "videoFrame": true,
+    "small": "images/hawaii/frame-dc8c6b5cd714-small.webp",
+    "large": "images/hawaii/frame-dc8c6b5cd714-large.webp",
+    "mapCoordinates": [
+      21.272,
+      -157.697
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "hawaii-p-af439e982c8d",
+    "key": "20251127-hawaii-archive-011",
+    "stop": "hanauma",
+    "caption": "恐龙湾珊瑚礁旁的热带鱼",
+    "date": "2025-11-30",
+    "time": "",
+    "small": "images/hawaii/p-af439e982c8d-small.webp",
+    "large": "images/hawaii/p-af439e982c8d-large.webp",
+    "mapCoordinates": [
+      21.272,
+      -157.697
+    ],
+    "mapLocationType": "place",
+    "width": 4000,
+    "height": 2256
+  },
+  {
+    "id": "hawaii-p-c7f1d2fa2287",
+    "key": "20251127-hawaii-archive-017",
+    "stop": "hanauma",
+    "caption": "浅水里被阳光照亮的珊瑚",
+    "date": "2025-11-30",
+    "time": "",
+    "small": "images/hawaii/p-c7f1d2fa2287-small.webp",
+    "large": "images/hawaii/p-c7f1d2fa2287-large.webp",
+    "mapCoordinates": [
+      21.272,
+      -157.697
+    ],
+    "mapLocationType": "place",
+    "width": 4000,
+    "height": 2256
+  },
+  {
+    "id": "hawaii-p-9ac4996e8991",
+    "key": "20251127-hawaii-0194",
+    "stop": "diamond",
+    "caption": "从山上望向欧胡岛东南岸",
+    "date": "2025-11-30",
+    "time": "15:34",
+    "small": "images/hawaii/p-9ac4996e8991-small.webp",
+    "large": "images/hawaii/p-9ac4996e8991-large.webp",
+    "mapCoordinates": [
+      21.26,
+      -157.812
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "hawaii-p-0d05c1b8499a",
+    "key": "20251127-hawaii-0197",
+    "stop": "diamond",
+    "caption": "钻石山俯瞰威基基",
+    "date": "2025-11-30",
+    "time": "15:41",
+    "small": "images/hawaii/p-0d05c1b8499a-small.webp",
+    "large": "images/hawaii/p-0d05c1b8499a-large.webp",
+    "mapCoordinates": [
+      21.26,
+      -157.812
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-a8cac1bbe442",
+    "key": "20251127-hawaii-0201",
+    "stop": "diamond",
+    "caption": "登山途中回望火山口",
+    "date": "2025-11-30",
+    "time": "15:55",
+    "small": "images/hawaii/p-a8cac1bbe442-small.webp",
+    "large": "images/hawaii/p-a8cac1bbe442-large.webp",
+    "mapCoordinates": [
+      21.26,
+      -157.812
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-5e2351281a5e",
+    "key": "20251127-hawaii-0212",
+    "stop": "cathedral",
+    "caption": "市区教堂外的雕像",
+    "date": "2025-11-30",
+    "time": "18:11",
+    "small": "images/hawaii/p-5e2351281a5e-small.webp",
+    "large": "images/hawaii/p-5e2351281a5e-large.webp",
+    "mapCoordinates": [
+      21.311,
+      -157.862
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "hawaii-p-725f3ea720dc",
+    "key": "20251127-hawaii-0219",
+    "stop": "iolani",
+    "caption": "夜色中的伊奥拉尼宫",
+    "date": "2025-11-30",
+    "time": "18:26",
+    "small": "images/hawaii/p-725f3ea720dc-small.webp",
+    "large": "images/hawaii/p-725f3ea720dc-large.webp",
+    "mapCoordinates": [
+      21.306,
+      -157.86
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-3b2e1abd532c",
+    "key": "20251127-hawaii-0222",
+    "stop": "ala-moana-kona",
+    "caption": "晚餐里的 Poke 与芒果",
+    "date": "2025-11-30",
+    "time": "19:18",
+    "small": "images/hawaii/p-3b2e1abd532c-small.webp",
+    "large": "images/hawaii/p-3b2e1abd532c-large.webp",
+    "mapCoordinates": [
+      21.292,
+      -157.847
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072,
+    "locationLabel": "Ala Moana Center 一带"
+  },
+  {
+    "id": "hawaii-p-e82a1486fadd",
+    "key": "20251127-hawaii-0244",
+    "stop": "ala-moana-kona",
+    "caption": "Ala Moana Center 的圣诞装饰",
+    "date": "2025-12-01",
+    "time": "12:51",
+    "small": "images/hawaii/p-e82a1486fadd-small.webp",
+    "large": "images/hawaii/p-e82a1486fadd-large.webp",
+    "mapCoordinates": [
+      21.29,
+      -157.844
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "hawaii-p-8ba066ae09df",
+    "key": "20251127-hawaii-0253",
+    "stop": "byodo",
+    "caption": "寺庙谷的山与绿地",
+    "date": "2025-12-01",
+    "time": "14:11",
+    "small": "images/hawaii/p-8ba066ae09df-small.webp",
+    "large": "images/hawaii/p-8ba066ae09df-large.webp",
+    "mapCoordinates": [
+      21.432,
+      -157.831
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "hawaii-p-e4c5924a3ac0",
+    "key": "20251127-hawaii-0257",
+    "stop": "byodo",
+    "caption": "群山前的平等院",
+    "date": "2025-12-01",
+    "time": "14:19",
+    "small": "images/hawaii/p-e4c5924a3ac0-small.webp",
+    "large": "images/hawaii/p-e4c5924a3ac0-large.webp",
+    "mapCoordinates": [
+      21.431,
+      -157.832
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-8bb0fd2b0148",
+    "key": "20251127-hawaii-0262",
+    "stop": "hui-iwa-kahekili",
+    "caption": "路旁遇见的小鸡",
+    "date": "2025-12-01",
+    "time": "14:58",
+    "small": "images/hawaii/p-8bb0fd2b0148-small.webp",
+    "large": "images/hawaii/p-8bb0fd2b0148-large.webp",
+    "mapCoordinates": [
+      21.436,
+      -157.826
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "hawaii-p-c8632581a5f4",
+    "key": "20251127-hawaii-0279",
+    "stop": "hnl",
+    "caption": "夜间回到檀香山机场",
+    "date": "2025-12-01",
+    "time": "19:54",
+    "small": "images/hawaii/p-c8632581a5f4-small.webp",
+    "large": "images/hawaii/p-c8632581a5f4-large.webp",
+    "mapCoordinates": [
+      21.333,
+      -157.923
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "hawaii-p-e2a48f50df4c",
+    "key": "extra-la-20251202-002",
+    "stop": "lax",
+    "caption": "清晨抵达洛杉矶机场",
+    "date": "2025-12-02",
+    "time": "06:19",
+    "small": "images/hawaii/p-e2a48f50df4c-small.webp",
+    "large": "images/hawaii/p-e2a48f50df4c-large.webp",
+    "mapCoordinates": [
+      33.944,
+      -118.397
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  }
+]

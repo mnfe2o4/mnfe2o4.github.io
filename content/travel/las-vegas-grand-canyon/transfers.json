@@ -1,0 +1,52 @@
+[
+  {
+    "flight": "2025-11-14-as2217",
+    "from": "lax",
+    "to": "las"
+  },
+  {
+    "flight": "2025-11-16-as2227",
+    "from": "las",
+    "to": "lax"
+  },
+  {
+    "id": "vegas-la-connector",
+    "date": "2025-11-16",
+    "mode": "bus",
+    "service": "Metro Connector",
+    "inferred": false,
+    "note": "",
+    "from": "lax",
+    "to": "lax-transit"
+  },
+  {
+    "id": "vegas-la-c-line",
+    "date": "2025-11-16",
+    "mode": "train",
+    "service": "Metro C Line",
+    "inferred": false,
+    "note": "",
+    "from": "lax-transit",
+    "to": "harbor-freeway"
+  },
+  {
+    "id": "vegas-la-j-line",
+    "date": "2025-11-16",
+    "mode": "bus",
+    "service": "Metro J Line（接续示意）",
+    "inferred": true,
+    "note": "",
+    "from": "harbor-freeway",
+    "to": "little-tokyo"
+  },
+  {
+    "id": "vegas-la-return",
+    "date": "2025-11-16",
+    "mode": "train",
+    "service": "Metrolink · 91/Perris Valley Line",
+    "inferred": false,
+    "note": "",
+    "from": "union",
+    "to": "riverside-station"
+  }
+]

@@ -1,0 +1,543 @@
+[
+  {
+    "id": "washington-new-york-p-a7c8d195b348",
+    "key": "20251212-washington-new-york-0032",
+    "stop": "union",
+    "caption": "出发途中经过洛杉矶联合车站",
+    "date": "2025-12-12",
+    "time": "08:45",
+    "small": "images/washington-new-york/p-a7c8d195b348-small.webp",
+    "large": "images/washington-new-york/p-a7c8d195b348-large.webp",
+    "mapCoordinates": [
+      34.056,
+      -118.236
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-a07f36f438a0",
+    "key": "20251212-washington-new-york-0073",
+    "stop": "lax",
+    "caption": "机窗下的雪山",
+    "date": "2025-12-12",
+    "time": "13:32",
+    "small": "images/washington-new-york/p-a07f36f438a0-small.webp",
+    "large": "images/washington-new-york/p-a07f36f438a0-large.webp",
+    "locationLabel": "飞往华盛顿途中",
+    "width": 4096,
+    "height": 3072,
+    "inTransit": true
+  },
+  {
+    "id": "washington-new-york-p-fe16af5511d2",
+    "key": "20251212-washington-new-york-0103",
+    "stop": "dca",
+    "caption": "抵达里根国家机场的夜晚",
+    "date": "2025-12-12",
+    "time": "20:19",
+    "small": "images/washington-new-york/p-fe16af5511d2-small.webp",
+    "large": "images/washington-new-york/p-fe16af5511d2-large.webp",
+    "mapCoordinates": [
+      38.854,
+      -77.044
+    ],
+    "mapLocationType": "area",
+    "width": 3066,
+    "height": 4082
+  },
+  {
+    "id": "washington-new-york-p-96c10b230f07",
+    "key": "20251212-washington-new-york-0154",
+    "stop": "congress-library",
+    "caption": "国会图书馆的阅览大厅",
+    "date": "2025-12-13",
+    "time": "11:08",
+    "small": "images/washington-new-york/p-96c10b230f07-small.webp",
+    "large": "images/washington-new-york/p-96c10b230f07-large.webp",
+    "mapCoordinates": [
+      38.889,
+      -77.005
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "washington-new-york-p-2f7b390dfed4",
+    "key": "20251212-washington-new-york-archive-004",
+    "stop": "wash-monument",
+    "caption": "从华盛顿纪念碑俯瞰林肯纪念堂与倒影池",
+    "date": "2025-12-13",
+    "time": "",
+    "small": "images/washington-new-york/p-2f7b390dfed4-small.webp",
+    "large": "images/washington-new-york/p-2f7b390dfed4-large.webp",
+    "mapCoordinates": [
+      38.889,
+      -77.035
+    ],
+    "mapLocationType": "place",
+    "width": 5184,
+    "height": 3456
+  },
+  {
+    "id": "washington-new-york-p-7a725cd47855",
+    "key": "20251212-washington-new-york-0169",
+    "stop": "capitol",
+    "caption": "国会大厦里的历史空间",
+    "date": "2025-12-13",
+    "time": "12:02",
+    "small": "images/washington-new-york/p-7a725cd47855-small.webp",
+    "large": "images/washington-new-york/p-7a725cd47855-large.webp",
+    "mapCoordinates": [
+      38.89,
+      -77.009
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-df7f18859c0b",
+    "key": "20251212-washington-new-york-0198",
+    "stop": "capitol",
+    "caption": "冬日的美国国会大厦",
+    "date": "2025-12-13",
+    "time": "13:07",
+    "small": "images/washington-new-york/p-df7f18859c0b-small.webp",
+    "large": "images/washington-new-york/p-df7f18859c0b-large.webp",
+    "mapCoordinates": [
+      38.89,
+      -77.013
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-ef8bb7055f81",
+    "key": "20251212-washington-new-york-0227",
+    "stop": "wash-monument",
+    "caption": "从华盛顿纪念碑俯瞰国家广场",
+    "date": "2025-12-13",
+    "time": "14:43",
+    "small": "images/washington-new-york/p-ef8bb7055f81-small.webp",
+    "large": "images/washington-new-york/p-ef8bb7055f81-large.webp",
+    "mapCoordinates": [
+      38.89,
+      -77.035
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "washington-new-york-p-9924eab1ee63",
+    "key": "20251212-washington-new-york-0242",
+    "stop": "national-mall",
+    "caption": "沿国家广场向西走",
+    "date": "2025-12-13",
+    "time": "16:12",
+    "small": "images/washington-new-york/p-9924eab1ee63-small.webp",
+    "large": "images/washington-new-york/p-9924eab1ee63-large.webp",
+    "mapCoordinates": [
+      38.889,
+      -77.033
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-915761e973d2",
+    "key": "20251212-washington-new-york-0256",
+    "stop": "lincoln",
+    "caption": "纪念堂附近的冬日暮色",
+    "date": "2025-12-13",
+    "time": "16:46",
+    "small": "images/washington-new-york/p-915761e973d2-small.webp",
+    "large": "images/washington-new-york/p-915761e973d2-large.webp",
+    "mapCoordinates": [
+      38.891,
+      -77.049
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "washington-new-york-p-cdfe9aa84deb",
+    "key": "20251212-washington-new-york-0321",
+    "stop": "ewr-rail",
+    "caption": "从纽瓦克乘铁路前往纽约",
+    "date": "2025-12-14",
+    "time": "11:40",
+    "small": "images/washington-new-york/p-cdfe9aa84deb-small.webp",
+    "large": "images/washington-new-york/p-cdfe9aa84deb-large.webp",
+    "mapCoordinates": [
+      40.704,
+      -74.19
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-c97213b80dc4",
+    "key": "20251212-washington-new-york-0340",
+    "stop": "battery",
+    "caption": "炮台公园旁的纽约高楼",
+    "date": "2025-12-14",
+    "time": "14:35",
+    "small": "images/washington-new-york/p-c97213b80dc4-small.webp",
+    "large": "images/washington-new-york/p-c97213b80dc4-large.webp",
+    "mapCoordinates": [
+      40.702,
+      -74.014
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "washington-new-york-p-5986e125dc6e",
+    "key": "20251212-washington-new-york-0350",
+    "stop": "liberty",
+    "caption": "轮渡上远望自由女神像",
+    "date": "2025-12-14",
+    "time": "15:00",
+    "small": "images/washington-new-york/p-5986e125dc6e-small.webp",
+    "large": "images/washington-new-york/p-5986e125dc6e-large.webp",
+    "mapCoordinates": [
+      40.69,
+      -74.045
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "washington-new-york-p-ae6ec0860f39",
+    "key": "20251212-washington-new-york-0369",
+    "stop": "liberty",
+    "caption": "近看自由女神像",
+    "date": "2025-12-14",
+    "time": "16:06",
+    "small": "images/washington-new-york/p-ae6ec0860f39-small.webp",
+    "large": "images/washington-new-york/p-ae6ec0860f39-large.webp",
+    "mapCoordinates": [
+      40.689,
+      -74.045
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "washington-new-york-p-a5c583792d5f",
+    "key": "20251212-washington-new-york-0389",
+    "stop": "bryant",
+    "caption": "布莱恩特公园的圣诞溜冰场",
+    "date": "2025-12-14",
+    "time": "18:13",
+    "small": "images/washington-new-york/p-a5c583792d5f-small.webp",
+    "large": "images/washington-new-york/p-a5c583792d5f-large.webp",
+    "mapCoordinates": [
+      40.754,
+      -73.984
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-fb7db1d93e3e",
+    "key": "20251212-washington-new-york-0408",
+    "stop": "times",
+    "caption": "时代广场的霓虹夜色",
+    "date": "2025-12-14",
+    "time": "19:55",
+    "small": "images/washington-new-york/p-fb7db1d93e3e-small.webp",
+    "large": "images/washington-new-york/p-fb7db1d93e3e-large.webp",
+    "mapCoordinates": [
+      40.759,
+      -73.985
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "washington-new-york-p-f2f6e0061f2e",
+    "key": "20251212-washington-new-york-0428",
+    "stop": "brooklyn",
+    "caption": "布鲁克林大桥公园里的积雪",
+    "date": "2025-12-15",
+    "time": "10:39",
+    "small": "images/washington-new-york/p-f2f6e0061f2e-small.webp",
+    "large": "images/washington-new-york/p-f2f6e0061f2e-large.webp",
+    "mapCoordinates": [
+      40.704,
+      -73.993
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "washington-new-york-p-612596ab7e3e",
+    "key": "20251212-washington-new-york-0438",
+    "stop": "financial",
+    "caption": "华尔街的建筑立面",
+    "date": "2025-12-15",
+    "time": "11:18",
+    "small": "images/washington-new-york/p-612596ab7e3e-small.webp",
+    "large": "images/washington-new-york/p-612596ab7e3e-large.webp",
+    "mapCoordinates": [
+      40.707,
+      -74.01
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-ee13dc1a81da",
+    "key": "20251212-washington-new-york-0447",
+    "stop": "financial",
+    "caption": "金融区街头的节日装饰",
+    "date": "2025-12-15",
+    "time": "11:33",
+    "small": "images/washington-new-york/p-ee13dc1a81da-small.webp",
+    "large": "images/washington-new-york/p-ee13dc1a81da-large.webp",
+    "mapCoordinates": [
+      40.704,
+      -74.012
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "washington-new-york-p-722dcd97172b",
+    "key": "20251212-washington-new-york-0475",
+    "stop": "met",
+    "caption": "大都会艺术博物馆的展厅",
+    "date": "2025-12-15",
+    "time": "14:15",
+    "small": "images/washington-new-york/p-722dcd97172b-small.webp",
+    "large": "images/washington-new-york/p-722dcd97172b-large.webp",
+    "mapCoordinates": [
+      40.779,
+      -73.963
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-9ab7e7032aeb",
+    "key": "20251212-washington-new-york-0494",
+    "stop": "met",
+    "caption": "博物馆里的古典石柱",
+    "date": "2025-12-15",
+    "time": "16:15",
+    "small": "images/washington-new-york/p-9ab7e7032aeb-small.webp",
+    "large": "images/washington-new-york/p-9ab7e7032aeb-large.webp",
+    "mapCoordinates": [
+      40.778,
+      -73.963
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "washington-new-york-p-ffd7150758ee",
+    "key": "20251212-washington-new-york-0503",
+    "stop": "met",
+    "caption": "骑士与盔甲的展厅",
+    "date": "2025-12-15",
+    "time": "16:34",
+    "small": "images/washington-new-york/p-ffd7150758ee-small.webp",
+    "large": "images/washington-new-york/p-ffd7150758ee-large.webp",
+    "mapCoordinates": [
+      40.78,
+      -73.963
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-f01ef7000257",
+    "key": "20251212-washington-new-york-0559",
+    "stop": "hudson",
+    "caption": "哈德逊广场的 Vessel",
+    "date": "2025-12-16",
+    "time": "10:08",
+    "small": "images/washington-new-york/p-f01ef7000257-small.webp",
+    "large": "images/washington-new-york/p-f01ef7000257-large.webp",
+    "mapCoordinates": [
+      40.754,
+      -74.002
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "washington-new-york-p-5ffc4ff15747",
+    "key": "20251212-washington-new-york-0568",
+    "stop": "grand-central",
+    "caption": "中央车站外的城市街景",
+    "date": "2025-12-16",
+    "time": "10:45",
+    "small": "images/washington-new-york/p-5ffc4ff15747-small.webp",
+    "large": "images/washington-new-york/p-5ffc4ff15747-large.webp",
+    "mapCoordinates": [
+      40.753,
+      -73.978
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-6dd7c0a1d53e",
+    "key": "20251212-washington-new-york-0577",
+    "stop": "grand-central",
+    "caption": "中央车站宽阔的大厅",
+    "date": "2025-12-16",
+    "time": "10:51",
+    "small": "images/washington-new-york/p-6dd7c0a1d53e-small.webp",
+    "large": "images/washington-new-york/p-6dd7c0a1d53e-large.webp",
+    "mapCoordinates": [
+      40.753,
+      -73.978
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-694890e10734",
+    "key": "20251212-washington-new-york-archive-081",
+    "stop": "rockefeller",
+    "caption": "纽约天际线与冬日暮色",
+    "date": "2025-12-16",
+    "time": "",
+    "small": "images/washington-new-york/p-694890e10734-small.webp",
+    "large": "images/washington-new-york/p-694890e10734-large.webp",
+    "mapCoordinates": [
+      40.759,
+      -73.979
+    ],
+    "mapLocationType": "place",
+    "width": 5184,
+    "height": 3456
+  },
+  {
+    "id": "washington-new-york-p-41950489a63a",
+    "key": "20251212-washington-new-york-0596",
+    "stop": "moma",
+    "caption": "现代艺术博物馆中的几何与色彩",
+    "date": "2025-12-16",
+    "time": "12:08",
+    "small": "images/washington-new-york/p-41950489a63a-small.webp",
+    "large": "images/washington-new-york/p-41950489a63a-large.webp",
+    "mapCoordinates": [
+      40.762,
+      -73.977
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-b231e17897d6",
+    "key": "20251212-washington-new-york-0605",
+    "stop": "moma",
+    "caption": "现代艺术博物馆里的设计展品",
+    "date": "2025-12-16",
+    "time": "12:39",
+    "small": "images/washington-new-york/p-b231e17897d6-small.webp",
+    "large": "images/washington-new-york/p-b231e17897d6-large.webp",
+    "mapCoordinates": [
+      40.762,
+      -73.977
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-364147ad4cd6",
+    "key": "20251212-washington-new-york-0623",
+    "stop": "rockefeller",
+    "caption": "洛克菲勒中心俯瞰曼哈顿日落",
+    "date": "2025-12-16",
+    "time": "16:10",
+    "small": "images/washington-new-york/p-364147ad4cd6-small.webp",
+    "large": "images/washington-new-york/p-364147ad4cd6-large.webp",
+    "mapCoordinates": [
+      40.759,
+      -73.979
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-96a93269586d",
+    "key": "20251212-washington-new-york-0632",
+    "stop": "ny-broadway-dinner",
+    "caption": "纽约街头的晚饭",
+    "date": "2025-12-16",
+    "time": "19:05",
+    "small": "images/washington-new-york/p-96a93269586d-small.webp",
+    "large": "images/washington-new-york/p-96a93269586d-large.webp",
+    "mapCoordinates": [
+      40.765,
+      -73.983
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "washington-new-york-p-7146e21fb188",
+    "key": "20251212-washington-new-york-0650",
+    "stop": "central-park",
+    "caption": "中央公园雪中的小路",
+    "date": "2025-12-17",
+    "time": "09:01",
+    "small": "images/washington-new-york/p-7146e21fb188-small.webp",
+    "large": "images/washington-new-york/p-7146e21fb188-large.webp",
+    "mapCoordinates": [
+      40.779,
+      -73.972
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "washington-new-york-p-d6dbf3744c0b",
+    "key": "20251212-washington-new-york-0688",
+    "stop": "jamaica-airtrain",
+    "caption": "前往肯尼迪机场的 AirTrain 接驳",
+    "date": "2025-12-17",
+    "time": "13:50",
+    "small": "images/washington-new-york/p-d6dbf3744c0b-small.webp",
+    "large": "images/washington-new-york/p-d6dbf3744c0b-large.webp",
+    "mapCoordinates": [
+      40.7,
+      -73.808
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  }
+]

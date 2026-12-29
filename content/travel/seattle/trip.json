@@ -1,0 +1,454 @@
+{
+  "title": "西雅图",
+  "english": "SEATTLE",
+  "country": "美国",
+  "dateStart": "2025-11-20",
+  "dateEnd": "2025-11-23",
+  "intro": "从派克市场走到海边，远望凯瑞公园的城市天际线，再乘渡轮去班布里奇岛。",
+  "id": "seattle",
+  "timeZone": "America/Los_Angeles",
+  "region": "美国",
+  "transportLabel": "航班 · Metrolink · Link · 公交 · 渡轮 · Uber",
+  "quote": "从派克市场走到海边，远望凯瑞公园的城市天际线，再乘渡轮去班布里奇岛。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "bur",
+      "name": "伯班克机场航站楼",
+      "english": "Hollywood Burbank Airport · BUR",
+      "coordinates": [
+        34.1957,
+        -118.3489
+      ],
+      "note": ""
+    },
+    {
+      "id": "sea",
+      "name": "西雅图机场",
+      "english": "Seattle Tacoma International Airport",
+      "coordinates": [
+        47.45,
+        -122.309
+      ],
+      "note": ""
+    },
+    {
+      "id": "international",
+      "name": "国际区与唐人街",
+      "english": "International District Chinatown",
+      "coordinates": [
+        47.598,
+        -122.326
+      ],
+      "note": ""
+    },
+    {
+      "id": "spheres",
+      "name": "亚马逊球形温室外",
+      "english": "The Spheres",
+      "coordinates": [
+        47.615,
+        -122.34
+      ],
+      "note": ""
+    },
+    {
+      "id": "pike",
+      "name": "派克市场与海滨",
+      "english": "Pike Place Market",
+      "coordinates": [
+        47.609,
+        -122.342
+      ],
+      "note": ""
+    },
+    {
+      "id": "seattle-center",
+      "name": "西雅图中心",
+      "english": "Seattle Center",
+      "coordinates": [
+        47.62,
+        -122.35
+      ],
+      "note": ""
+    },
+    {
+      "id": "kerry",
+      "name": "凯瑞公园",
+      "english": "Kerry Park",
+      "coordinates": [
+        47.629,
+        -122.36
+      ],
+      "note": ""
+    },
+    {
+      "id": "king-street",
+      "name": "国王街车站",
+      "english": "King Street Station",
+      "coordinates": [
+        47.598,
+        -122.329
+      ],
+      "note": ""
+    },
+    {
+      "id": "uw",
+      "name": "华盛顿大学",
+      "english": "University of Washington",
+      "coordinates": [
+        47.654,
+        -122.308
+      ],
+      "note": ""
+    },
+    {
+      "id": "gas-works",
+      "name": "煤气厂公园",
+      "english": "Gas Works Park",
+      "coordinates": [
+        47.646,
+        -122.336
+      ],
+      "note": ""
+    },
+    {
+      "id": "fremont",
+      "name": "弗里蒙特桥下的巨怪",
+      "english": "Fremont Troll",
+      "coordinates": [
+        47.649,
+        -122.347
+      ],
+      "note": ""
+    },
+    {
+      "id": "colman",
+      "name": "西雅图渡轮码头",
+      "english": "Seattle Colman Dock",
+      "coordinates": [
+        47.603,
+        -122.339
+      ],
+      "note": ""
+    },
+    {
+      "id": "bainbridge",
+      "name": "班布里奇岛",
+      "english": "Bainbridge Island Winslow",
+      "coordinates": [
+        47.625,
+        -122.516
+      ],
+      "note": ""
+    },
+    {
+      "id": "ferry-bay",
+      "name": "渡轮上的西雅图海湾",
+      "english": "Seattle ferry crossing",
+      "coordinates": [
+        47.603,
+        -122.35
+      ],
+      "note": ""
+    },
+    {
+      "id": "lax",
+      "name": "洛杉矶机场",
+      "english": "Los Angeles International Airport",
+      "coordinates": [
+        33.943,
+        -118.408
+      ],
+      "note": ""
+    },
+    {
+      "id": "lax-spotting",
+      "name": "洛杉矶机场周边观机",
+      "english": "Aircraft spotting near LAX",
+      "coordinates": [
+        33.954,
+        -118.396
+      ],
+      "note": ""
+    },
+    {
+      "id": "little-tokyo",
+      "name": "洛杉矶小东京",
+      "english": "Little Tokyo",
+      "coordinates": [
+        34.05,
+        -118.24
+      ],
+      "note": ""
+    },
+    {
+      "id": "union",
+      "name": "洛杉矶联合车站",
+      "english": "洛杉矶联合车站",
+      "coordinates": [
+        34.0561,
+        -118.2365
+      ],
+      "note": ""
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "english": "Riverside",
+      "coordinates": [
+        33.981,
+        -117.376
+      ],
+      "note": ""
+    },
+    {
+      "id": "bur-north",
+      "name": "Burbank Airport–North 站",
+      "english": "Burbank Airport–North 站",
+      "coordinates": [
+        34.206389,
+        -118.35
+      ],
+      "note": ""
+    },
+    {
+      "id": "riverside-station",
+      "name": "Riverside–Downtown 站",
+      "english": "Riverside–Downtown 站",
+      "coordinates": [
+        33.975552,
+        -117.369888
+      ],
+      "note": ""
+    },
+    {
+      "id": "seatac-station",
+      "name": "SeaTac / Airport 站",
+      "english": "SeaTac / Airport 站",
+      "coordinates": [
+        47.4459,
+        -122.2975
+      ],
+      "note": ""
+    },
+    {
+      "id": "westlake",
+      "name": "Westlake 站",
+      "english": "Westlake 站",
+      "coordinates": [
+        47.6119,
+        -122.3375
+      ],
+      "note": ""
+    },
+    {
+      "id": "uw-station",
+      "name": "University of Washington 站",
+      "english": "University of Washington 站",
+      "coordinates": [
+        47.6497,
+        -122.3036
+      ],
+      "note": ""
+    },
+    {
+      "id": "lax-transit",
+      "name": "LAX / Metro Transit Center",
+      "english": "LAX / Metro Transit Center",
+      "coordinates": [
+        33.9506,
+        -118.3782
+      ],
+      "note": ""
+    },
+    {
+      "id": "aviation-imperial",
+      "name": "Aviation / Imperial",
+      "english": "Aviation / Imperial",
+      "coordinates": [
+        33.9296,
+        -118.3775
+      ],
+      "note": ""
+    },
+    {
+      "id": "harbor-freeway",
+      "name": "Harbor Freeway",
+      "english": "Harbor Freeway",
+      "coordinates": [
+        33.9287,
+        -118.2802
+      ],
+      "note": ""
+    },
+    {
+      "id": "expo-crenshaw",
+      "name": "Expo / Crenshaw 换乘站",
+      "english": "",
+      "coordinates": [
+        34.02234,
+        -118.33498
+      ],
+      "note": ""
+    },
+    {
+      "id": "in-n-out-lax",
+      "name": "In-N-Out Burger · Sepulveda Blvd",
+      "english": "",
+      "coordinates": [
+        33.95368,
+        -118.39675
+      ],
+      "note": "机场附近观机"
+    },
+    {
+      "id": "westchester-sepulveda",
+      "name": "Sepulveda / Westchester 巴士站",
+      "english": "",
+      "coordinates": [
+        33.95452,
+        -118.39597
+      ],
+      "note": ""
+    },
+    {
+      "id": "little-tokyo-metro",
+      "name": "Little Tokyo / Arts District 站",
+      "english": "",
+      "coordinates": [
+        34.048845,
+        -118.238757
+      ],
+      "note": ""
+    },
+    {
+      "id": "sea-lake-view",
+      "name": "国会山 · 湖景公墓",
+      "english": "Lake View Cemetery",
+      "coordinates": [
+        47.634,
+        -122.313
+      ],
+      "note": "西雅图国会山北部。"
+    },
+    {
+      "id": "sea-23rd-thomas",
+      "name": "23rd Ave E 与 E Thomas St 一带",
+      "english": "23rd Ave E & E Thomas St",
+      "coordinates": [
+        47.62,
+        -122.303
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-11-20",
+      "title": "伯班克 · 西雅图",
+      "summary": "先乘 Uber 到洛杉矶联合车站，换乘 Metrolink 至 Burbank Airport–North，接续前往机场；飞抵西雅图后乘 Link 进入市区。",
+      "stops": [
+        "riverside",
+        "union",
+        "bur-north",
+        "bur",
+        "sea",
+        "seatac-station",
+        "international"
+      ],
+      "transport": "Uber＋Metrolink＋机场接驳＋航班＋Link"
+    },
+    {
+      "date": "2025-11-21",
+      "title": "市场 · 海滨 · 凯瑞公园",
+      "summary": "从球形温室外走到派克市场与海滨，下午经过西雅图中心，到凯瑞公园远望城市，夜间走过国王街车站与唐人街。晚上又回到球形温室一带。",
+      "stops": [
+        "spheres",
+        "pike",
+        "seattle-center",
+        "kerry",
+        "king-street",
+        "international",
+        "westlake",
+        "spheres"
+      ],
+      "transport": "Link＋公交＋步行"
+    },
+    {
+      "date": "2025-11-22",
+      "title": "国会山 · 校园 · 班布里奇岛",
+      "summary": "上午到国会山的湖景公墓，随后经过 23rd Ave E 一带，中午到华盛顿大学。走过煤气厂公园和弗里蒙特，下午乘渡轮去班布里奇岛，夜间返回市区。",
+      "stops": [
+        "sea-lake-view",
+        "sea-23rd-thomas",
+        "uw",
+        "gas-works",
+        "fremont",
+        "colman",
+        "ferry-bay",
+        "bainbridge",
+        "ferry-bay",
+        "colman"
+      ],
+      "transport": "公交＋渡轮＋步行"
+    },
+    {
+      "date": "2025-11-23",
+      "title": "返程 · 洛杉矶观机",
+      "summary": "早上经过 Westlake 一带，乘 Link 1 线去机场。飞回洛杉矶后先步行到机场北侧的 In-N-Out Burger 一带观机，再搭 Big Blue Bus 3 到机场交通中心。乘 K 线去 Expo / Crenshaw，换 E 线到小东京，之后从联合车站搭 91/Perris Valley Line 回 Riverside。",
+      "stops": [
+        "westlake",
+        "international",
+        "seatac-station",
+        "sea",
+        "lax",
+        "in-n-out-lax",
+        "westchester-sepulveda",
+        "lax-transit",
+        "expo-crenshaw",
+        "little-tokyo-metro",
+        "little-tokyo",
+        "union",
+        "riverside-station",
+        "riverside"
+      ],
+      "transport": "Link＋航班＋{rev-seattle-2025-11-23-7}＋步行＋Metrolink"
+    }
+  ],
+  "sources": [
+    {
+      "title": "King County Metro · 2025 年 11 月 22 日施工绕行公告",
+      "url": "https://content.govdelivery.com/accounts/WAKING/bulletins/3fc8ea3"
+    },
+    {
+      "title": "Sound Transit · 2025 年 Link 1 线资料",
+      "url": "https://www.soundtransit.org/sites/default/files/documents/schedules-t-line-1-line-2-line-sounder.pdf"
+    }
+  ],
+  "offlineRegion": "offline-map",
+  "coverPhoto": "20251120-seattle-0104",
+  "overviewCoordinates": [
+    47.606,
+    -122.332
+  ],
+  "dateLabel": "2025.11.20 — 11.23",
+  "mapFocus": [
+    [
+      47.583,
+      -122.536
+    ],
+    [
+      47.669000000000004,
+      -122.28800000000001
+    ]
+  ],
+  "mapTransportLabel": "交通路线",
+  "essays": [
+    {
+      "id": "essay-06",
+      "title": "SEATTLE",
+      "file": "essay.md"
+    }
+  ]
+}

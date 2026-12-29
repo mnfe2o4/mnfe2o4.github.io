@@ -1,0 +1,550 @@
+{
+  "title": "伊豆 · 横滨",
+  "english": "IZU & YOKOHAMA",
+  "country": "日本",
+  "dateStart": "2025-06-21",
+  "dateEnd": "2025-06-27",
+  "intro": "从东京台场转向伊豆海岸，沿热川、下田和热海旅行，最后在横滨海边看城市与日落。",
+  "id": "izu-yokohama-2025",
+  "timeZone": "Asia/Tokyo",
+  "region": "日本",
+  "transportLabel": "航班 · 铁路 · 巴士 · 缆车 · Sea Bass",
+  "quote": "从东京台场转向伊豆海岸，沿热川、下田和热海旅行，最后在横滨海边看城市与日落。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "odaiba",
+      "name": "东京台场",
+      "english": "Odaiba",
+      "coordinates": [
+        35.627,
+        139.774
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "atagawa",
+      "name": "伊豆热川海岸",
+      "english": "Izu-Atagawa Coast",
+      "coordinates": [
+        34.817,
+        139.071
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shirahama",
+      "name": "白浜海岸与海边鸟居",
+      "english": "Shirahama Beach / Shrine Coast",
+      "coordinates": [
+        34.691,
+        138.974
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shimoda",
+      "name": "下田市区与下田公园",
+      "english": "Shimoda / Shimoda Park",
+      "coordinates": [
+        34.67,
+        138.948
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kinomiya",
+      "name": "来宫神社",
+      "english": "Kinomiya Shrine",
+      "coordinates": [
+        35.1,
+        139.068
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "atami-castle",
+      "name": "热海城",
+      "english": "Atami Castle",
+      "coordinates": [
+        35.084,
+        139.076
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "moa",
+      "name": "MOA 美术馆",
+      "english": "MOA Museum of Art",
+      "coordinates": [
+        35.11,
+        139.072
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "chinatown",
+      "name": "横滨中华街",
+      "english": "Yokohama Chinatown",
+      "coordinates": [
+        35.443,
+        139.646
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "redbrick",
+      "name": "横滨红砖仓库与海滨",
+      "english": "Yokohama Red Brick Warehouse",
+      "coordinates": [
+        35.453,
+        139.643
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "king",
+      "name": "关内与神奈川县厅",
+      "english": "Kannai / Kanagawa Prefectural Office",
+      "coordinates": [
+        35.448,
+        139.643
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "osambashi",
+      "name": "大栈桥与港湾",
+      "english": "Osanbashi Pier / Yokohama Port",
+      "coordinates": [
+        35.452,
+        139.648
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "landmark",
+      "name": "横滨地标大厦与港未来",
+      "english": "Yokohama Landmark Tower / Minato Mirai",
+      "coordinates": [
+        35.454,
+        139.632
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "nesugata",
+      "name": "下田寝姿山",
+      "english": "Mount Nesugata / Shimoda Ropeway",
+      "coordinates": [
+        34.682,
+        138.954
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "cosmo",
+      "name": "横滨摩天轮与运河",
+      "english": "Cosmo Clock 21 / Minato Mirai",
+      "coordinates": [
+        35.455,
+        139.637
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "airport-pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong International Airport · PVG",
+      "coordinates": [
+        31.1434,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "airport-hnd",
+      "name": "东京羽田机场",
+      "english": "Tokyo Haneda International Airport · HND",
+      "coordinates": [
+        35.5497,
+        139.787
+      ],
+      "note": ""
+    },
+    {
+      "id": "shinagawa-station",
+      "name": "品川站",
+      "english": "",
+      "coordinates": [
+        35.62814,
+        139.73854
+      ],
+      "note": ""
+    },
+    {
+      "id": "atagawa-station",
+      "name": "伊豆热川站",
+      "english": "",
+      "coordinates": [
+        34.81721,
+        139.06945
+      ],
+      "note": ""
+    },
+    {
+      "id": "shimoda-station",
+      "name": "伊豆急下田站",
+      "english": "",
+      "coordinates": [
+        34.67969,
+        138.94429
+      ],
+      "note": ""
+    },
+    {
+      "id": "atami-station",
+      "name": "热海站",
+      "english": "",
+      "coordinates": [
+        35.10373,
+        139.07808
+      ],
+      "note": ""
+    },
+    {
+      "id": "yokohama-station",
+      "name": "横滨站",
+      "english": "",
+      "coordinates": [
+        35.46541,
+        139.62225
+      ],
+      "note": ""
+    },
+    {
+      "id": "shimoda-rope-base",
+      "name": "下田索道山麓站",
+      "english": "",
+      "coordinates": [
+        34.6803,
+        138.9469
+      ],
+      "note": ""
+    },
+    {
+      "id": "air-cabin-sakuragi",
+      "name": "AIR CABIN 樱木町站",
+      "english": "",
+      "coordinates": [
+        35.451,
+        139.6313
+      ],
+      "note": ""
+    },
+    {
+      "id": "air-cabin-unga",
+      "name": "AIR CABIN 运河公园站",
+      "english": "",
+      "coordinates": [
+        35.4529,
+        139.6382
+      ],
+      "note": ""
+    },
+    {
+      "id": "seabass-area",
+      "name": "Hammerhead 新港码头",
+      "english": "Hammerhead Sea Bass Pier",
+      "coordinates": [
+        35.4595,
+        139.6424
+      ],
+      "note": ""
+    },
+    {
+      "id": "seabass-yokohama",
+      "name": "横滨站东口水上巴士码头",
+      "english": "",
+      "coordinates": [
+        35.4676,
+        139.6283
+      ],
+      "note": ""
+    },
+    {
+      "id": "airport-bus-minatomirai",
+      "name": "港未来机场巴士站",
+      "english": "",
+      "coordinates": [
+        35.4564,
+        139.6369
+      ],
+      "note": ""
+    },
+    {
+      "id": "minatomirai-station",
+      "name": "港未来站",
+      "english": "Minatomirai Station",
+      "coordinates": [
+        35.45767,
+        139.63246
+      ],
+      "note": ""
+    },
+    {
+      "id": "hnd-monorail-t2",
+      "name": "羽田机场 T2 单轨站",
+      "english": "Haneda Airport Terminal 2 · Tokyo Monorail",
+      "coordinates": [
+        35.5508,
+        139.7882
+      ],
+      "note": ""
+    },
+    {
+      "id": "hamamatsucho",
+      "name": "单轨滨松町站",
+      "english": "Monorail Hamamatsucho",
+      "coordinates": [
+        35.65575,
+        139.75667
+      ],
+      "note": ""
+    },
+    {
+      "id": "shinagawa-jr",
+      "name": "品川站",
+      "english": "Shinagawa Station",
+      "coordinates": [
+        35.62851,
+        139.73876
+      ],
+      "note": ""
+    },
+    {
+      "id": "yokohama-rikyu",
+      "name": "仙臺たんや 利久 · Colette Mare",
+      "english": "",
+      "coordinates": [
+        35.4522,
+        139.6317
+      ],
+      "note": "樱木町，午饭"
+    },
+    {
+      "id": "shimbashi",
+      "name": "新桥站",
+      "english": "Shimbashi",
+      "coordinates": [
+        35.666,
+        139.758
+      ],
+      "note": ""
+    },
+    {
+      "id": "teleport",
+      "name": "东京电讯站",
+      "english": "Tokyo Teleport",
+      "coordinates": [
+        35.628,
+        139.779
+      ],
+      "note": ""
+    },
+    {
+      "id": "osaki",
+      "name": "大崎站",
+      "english": "Osaki",
+      "coordinates": [
+        35.62,
+        139.729
+      ],
+      "note": ""
+    },
+    {
+      "id": "kinomiya-station",
+      "name": "来宫站",
+      "english": "Kinomiya",
+      "coordinates": [
+        35.0987,
+        139.0658
+      ],
+      "note": ""
+    },
+    {
+      "id": "sakuragicho-jr",
+      "name": "JR 樱木町站",
+      "english": "Sakuragicho",
+      "coordinates": [
+        35.451,
+        139.631
+      ],
+      "note": ""
+    },
+    {
+      "id": "ishikawacho",
+      "name": "石川町站",
+      "english": "Ishikawacho",
+      "coordinates": [
+        35.438,
+        139.643
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-06-21",
+      "title": "东京 · 台场",
+      "summary": "在羽田机场 T2 搭东京单轨到滨松町，午后经品川到新桥，换百合海鸥线去台场看彩虹大桥与东京湾。晚上从东京电讯站搭临海线到大崎。",
+      "stops": [
+        "airport-pvg",
+        "airport-hnd",
+        "hnd-monorail-t2",
+        "hamamatsucho",
+        "shinagawa-jr",
+        "shimbashi",
+        "odaiba",
+        "teleport",
+        "osaki"
+      ],
+      "transport": "东京单轨、铁路、百合海鸥线、临海线、航班"
+    },
+    {
+      "date": "2025-06-22",
+      "title": "伊豆热川",
+      "summary": "从品川经铁路来到伊豆热川，下午沿海岸停留。",
+      "stops": [
+        "shinagawa-station",
+        "atagawa-station",
+        "atagawa"
+      ],
+      "transport": "JR 东海道线、伊东线、伊豆急行"
+    },
+    {
+      "date": "2025-06-23",
+      "title": "白浜 · 下田 · 寝姿山",
+      "summary": "清晨看热川海上的日出，再乘红色的 Resort 21「キンメ電車」到伊豆急下田站，转东海巴士去白浜。返回下田后看绣球花，再乘索道登寝姿山。",
+      "stops": [
+        "atagawa",
+        "atagawa-station",
+        "shimoda-station",
+        "shirahama",
+        "shimoda-station",
+        "shimoda",
+        "shimoda-rope-base",
+        "nesugata"
+      ],
+      "transport": "伊豆急行 Resort 21、东海巴士、下田索道"
+    },
+    {
+      "date": "2025-06-24",
+      "title": "热海 · 来宫神社 · 热海城",
+      "summary": "离开热川来到热海，再搭 JR 伊东线到来宫，步行去来宫神社。下午回到来宫站，随后去了热海城一带看海湾。",
+      "stops": [
+        "atagawa",
+        "atagawa-station",
+        "atami-station",
+        "kinomiya-station",
+        "kinomiya",
+        "kinomiya-station",
+        "atami-castle"
+      ],
+      "transport": "伊豆急行、JR 伊东线、步行、热海市内巴士"
+    },
+    {
+      "date": "2025-06-25",
+      "title": "MOA 美术馆 · 横滨",
+      "summary": "上午到访 MOA 美术馆，之后乘东海道线前往横滨，再换 JR 根岸线到樱木町一带。傍晚乘摩天轮看港未来。",
+      "stops": [
+        "atami-station",
+        "moa",
+        "atami-station",
+        "yokohama-station",
+        "sakuragicho-jr",
+        "cosmo"
+      ],
+      "transport": "东海巴士、JR 东海道线、JR 根岸线、摩天轮"
+    },
+    {
+      "date": "2025-06-26",
+      "title": "横滨海滨 · 中华街",
+      "summary": "上午在红砖仓库一带看海，再到中华街，从石川町乘 JR 根岸线到樱木町，在 Colette Mare 的仙臺たんや 利久吃牛舌。饭后搭 AIR CABIN 到运河公园，再走回红砖仓库一带。下午从 Hammerhead 新港码头乘 Sea Bass 到横滨站东口，再乘港未来线回港未来，傍晚回海边看日落。",
+      "stops": [
+        "redbrick",
+        "chinatown",
+        "ishikawacho",
+        "sakuragicho-jr",
+        "yokohama-rikyu",
+        "air-cabin-sakuragi",
+        "air-cabin-unga",
+        "redbrick",
+        "seabass-area",
+        "seabass-yokohama",
+        "yokohama-station",
+        "minatomirai-station",
+        "king",
+        "osambashi"
+      ],
+      "transport": "步行、JR 根岸线、AIR CABIN、Sea Bass、港未来线"
+    },
+    {
+      "date": "2025-06-27",
+      "title": "港未来 · 羽田返程",
+      "summary": "从高处俯瞰港未来与横滨港湾，之后从港未来乘机场巴士前往羽田 T2。",
+      "stops": [
+        "landmark",
+        "airport-bus-minatomirai",
+        "airport-hnd",
+        "airport-pvg"
+      ],
+      "transport": "机场巴士"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20250621-izu-yokohama-0251",
+  "overviewCoordinates": [
+    35.627,
+    139.774
+  ],
+  "dateLabel": "2025.06.21 — 06.27",
+  "mapFocus": [
+    [
+      34.655,
+      138.928
+    ],
+    [
+      35.642,
+      139.794
+    ]
+  ],
+  "mapTransportLabel": "行程接续",
+  "essays": [
+    {
+      "id": "essay-14",
+      "title": "IZU",
+      "file": "essay-1.md"
+    },
+    {
+      "id": "essay-13",
+      "title": "YOKOHAMA",
+      "file": "essay-2.md"
+    }
+  ]
+}

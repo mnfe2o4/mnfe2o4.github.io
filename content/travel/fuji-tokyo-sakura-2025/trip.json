@@ -1,0 +1,233 @@
+{
+  "title": "富士山 · 东京",
+  "english": "FUJI & TOKYO",
+  "country": "日本",
+  "dateStart": "2025-04-11",
+  "dateEnd": "2025-04-13",
+  "intro": "潤井川岸的樱花与富士山、本栖湖的湖景，以及新仓山浅间公园的春日风景。",
+  "id": "fuji-tokyo-sakura-2025",
+  "timeZone": "Asia/Tokyo",
+  "region": "日本",
+  "transportLabel": "航班 · Kodama · 包车 · 巴士",
+  "quote": "潤井川岸的樱花与富士山、山麓湖景，以及新仓山浅间公园的春日风景。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "narita",
+      "name": "东京成田机场",
+      "english": "Narita International Airport",
+      "coordinates": [
+        35.773,
+        140.388
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "ryuganbuchi",
+      "name": "潤井川 · 龍巌淵",
+      "english": "Urui River / Ryuganbuchi",
+      "coordinates": [
+        35.184,
+        138.645
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "fuji-lakes",
+      "name": "本栖湖",
+      "english": "Lake Motosu",
+      "coordinates": [
+        35.4781,
+        138.5756
+      ],
+      "coordinatePrecision": "unlocated",
+      "mapOmit": true,
+      "mapLocationType": "unlocated",
+      "note": ""
+    },
+    {
+      "id": "chureito",
+      "name": "新仓山浅间公园 · 忠灵塔",
+      "english": "Arakurayama Sengen Park / Chureito Pagoda",
+      "coordinates": [
+        35.501,
+        138.801
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "fujisan-station",
+      "name": "富士山站",
+      "english": "Fujisan Station",
+      "coordinates": [
+        35.483,
+        138.795
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "tokyo",
+      "name": "东京市区",
+      "english": "Tokyo",
+      "coordinates": [
+        35.681,
+        139.767
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "airport-pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong International Airport · PVG",
+      "coordinates": [
+        31.1434,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "tokyo-station",
+      "name": "东京站",
+      "english": "",
+      "coordinates": [
+        35.6811,
+        139.76788
+      ],
+      "note": ""
+    },
+    {
+      "id": "shin-fuji",
+      "name": "新富士站",
+      "english": "",
+      "coordinates": [
+        35.14207,
+        138.66301
+      ],
+      "note": ""
+    },
+    {
+      "id": "otsuki",
+      "name": "大月站",
+      "english": "Ōtsuki Station",
+      "coordinates": [
+        35.61308,
+        138.94215
+      ],
+      "note": ""
+    },
+    {
+      "id": "shinjuku-station",
+      "name": "新宿站",
+      "english": "Shinjuku Station",
+      "coordinates": [
+        35.69011,
+        139.70061
+      ],
+      "note": ""
+    },
+    {
+      "id": "bakuro-yokoyama",
+      "name": "马喰横山站",
+      "english": "Bakuro-yokoyama Station",
+      "coordinates": [
+        35.69207,
+        139.78285
+      ],
+      "note": ""
+    },
+    {
+      "id": "higashi-nihombashi",
+      "name": "东日本桥站",
+      "english": "Higashi-nihombashi Station",
+      "coordinates": [
+        35.69171,
+        139.78478
+      ],
+      "note": ""
+    },
+    {
+      "id": "narita-airport-rail",
+      "name": "成田机场铁路站（T1）",
+      "english": "Narita Airport Terminal 1 Station",
+      "coordinates": [
+        35.76573,
+        140.3863
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-04-11",
+      "title": "抵达东京",
+      "summary": "晚间抵达成田机场，乘列车进入东京。",
+      "stops": [
+        "airport-pvg",
+        "narita",
+        "tokyo-station",
+        "tokyo"
+      ],
+      "transport": "JR 总武快速、成田线"
+    },
+    {
+      "date": "2025-04-12",
+      "title": "龍巌淵 · 湖畔 · 忠灵塔",
+      "summary": "乘 Kodama 到新富士后包车游览，沿龍巌淵的潤井川看樱花与富士山，再前往本栖湖与忠灵塔。晚上还看了烟花。",
+      "stops": [
+        "tokyo-station",
+        "shin-fuji",
+        "ryuganbuchi",
+        "fuji-lakes",
+        "chureito"
+      ],
+      "transport": "Kodama、包车"
+    },
+    {
+      "date": "2025-04-13",
+      "title": "富士山站 · 东京返程",
+      "summary": "先乘巴士到富士山站，搭富士急行至大月，再转 12:06 的 Kaiji 20 号到新宿。下午乘都营新宿线至马喰横山，从东日本桥搭机场快特前往成田机场。",
+      "stops": [
+        "fujisan-station",
+        "otsuki",
+        "shinjuku-station",
+        "tokyo",
+        "bakuro-yokoyama",
+        "higashi-nihombashi",
+        "narita-airport-rail",
+        "narita",
+        "airport-pvg"
+      ],
+      "transport": "巴士接驳、富士急行、JR 中央线、都营新宿线、机场快特、航班"
+    }
+  ],
+  "sources": [
+    {
+      "title": "富士市：龍巌淵",
+      "url": "https://www.city.fuji.shizuoka.jp/1005330000/miryoku/p007539.html",
+      "supports": "landmark identity and public-place coordinates via official map link"
+    }
+  ],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20250411-fuji-tokyo-0180",
+  "overviewCoordinates": [
+    35.49,
+    138.8
+  ],
+  "dateLabel": "2025.04.11 — 04.13",
+  "mapFocus": [
+    [
+      35.169,
+      138.625
+    ],
+    [
+      35.696,
+      139.787
+    ]
+  ],
+  "mapTransportLabel": "行程接续"
+}

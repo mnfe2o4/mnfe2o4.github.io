@@ -1,0 +1,201 @@
+[
+  {
+    "id": "qiandao-lake-2025-p-1bde2d3673f5",
+    "key": "20250328-qiandaohu-0007",
+    "stop": "station",
+    "caption": "列车上的一餐",
+    "date": "2025-03-28",
+    "time": "18:58",
+    "small": "images/qiandao-lake-2025/p-1bde2d3673f5-small.webp",
+    "large": "images/qiandao-lake-2025/p-1bde2d3673f5-large.webp",
+    "width": 4096,
+    "height": 3072,
+    "locationLabel": "前往千岛湖的列车上",
+    "inTransit": true
+  },
+  {
+    "id": "qiandao-lake-2025-p-37165e77def1",
+    "key": "20250328-qiandaohu-0015",
+    "stop": "station",
+    "caption": "夜晚抵达千岛湖站",
+    "date": "2025-03-28",
+    "time": "20:00",
+    "small": "images/qiandao-lake-2025/p-37165e77def1-small.webp",
+    "large": "images/qiandao-lake-2025/p-37165e77def1-large.webp",
+    "mapCoordinates": [
+      29.738,
+      119.187
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "qiandao-lake-2025-p-3459a1b1fcfa",
+    "key": "20250328-qiandaohu-0021",
+    "stop": "lake",
+    "caption": "千岛湖畔的早晨",
+    "date": "2025-03-29",
+    "time": "09:13",
+    "small": "images/qiandao-lake-2025/p-3459a1b1fcfa-small.webp",
+    "large": "images/qiandao-lake-2025/p-3459a1b1fcfa-large.webp",
+    "mapCoordinates": [
+      29.589,
+      119.031
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "qiandao-lake-2025-p-348ee1a62378",
+    "key": "20250328-qiandaohu-0028",
+    "stop": "lake",
+    "caption": "薄云下的湖面与群山",
+    "date": "2025-03-29",
+    "time": "09:14",
+    "small": "images/qiandao-lake-2025/p-348ee1a62378-small.webp",
+    "large": "images/qiandao-lake-2025/p-348ee1a62378-large.webp",
+    "mapCoordinates": [
+      29.589,
+      119.031
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "qiandao-lake-2025-p-618873d2b122",
+    "key": "20250328-qiandaohu-0047",
+    "stop": "lake",
+    "caption": "春花掩映着湖边",
+    "date": "2025-03-29",
+    "time": "15:28",
+    "small": "images/qiandao-lake-2025/p-618873d2b122-small.webp",
+    "large": "images/qiandao-lake-2025/p-618873d2b122-large.webp",
+    "mapCoordinates": [
+      29.589,
+      119.031
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "qiandao-lake-2025-p-782dbde53078",
+    "key": "20250328-qiandaohu-0054",
+    "stop": "lake",
+    "caption": "湖畔初开的粉色花朵",
+    "date": "2025-03-29",
+    "time": "15:33",
+    "small": "images/qiandao-lake-2025/p-782dbde53078-small.webp",
+    "large": "images/qiandao-lake-2025/p-782dbde53078-large.webp",
+    "mapCoordinates": [
+      29.589,
+      119.031
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "qiandao-lake-2025-frame-07e95df1b20f",
+    "key": "07e95df1b20f",
+    "stop": "lake",
+    "caption": "千岛湖的春日水色与远山",
+    "date": "2025-03-29",
+    "time": "15:47",
+    "videoFrame": true,
+    "small": "images/qiandao-lake-2025/frame-07e95df1b20f-small.webp",
+    "large": "images/qiandao-lake-2025/frame-07e95df1b20f-large.webp",
+    "mapCoordinates": [
+      29.589,
+      119.031
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "qiandao-lake-2025-p-665b1dab72ad",
+    "key": "20250328-qiandaohu-0058",
+    "stop": "lake",
+    "caption": "隔着湖面望向远岸",
+    "date": "2025-03-29",
+    "time": "15:48",
+    "small": "images/qiandao-lake-2025/p-665b1dab72ad-small.webp",
+    "large": "images/qiandao-lake-2025/p-665b1dab72ad-large.webp",
+    "mapCoordinates": [
+      29.589,
+      119.031
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "qiandao-lake-2025-p-1fb0f5f859d2",
+    "key": "20250328-qiandaohu-0065",
+    "stop": "lake",
+    "caption": "花枝与湖上的小岛",
+    "date": "2025-03-29",
+    "time": "15:49",
+    "small": "images/qiandao-lake-2025/p-1fb0f5f859d2-small.webp",
+    "large": "images/qiandao-lake-2025/p-1fb0f5f859d2-large.webp",
+    "mapCoordinates": [
+      29.589,
+      119.031
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2052
+  },
+  {
+    "id": "qiandao-lake-2025-p-f5ea5f257d34",
+    "key": "20250328-qiandaohu-0069",
+    "stop": "lake",
+    "caption": "安静的湖岸",
+    "date": "2025-03-29",
+    "time": "15:50",
+    "small": "images/qiandao-lake-2025/p-f5ea5f257d34-small.webp",
+    "large": "images/qiandao-lake-2025/p-f5ea5f257d34-large.webp",
+    "mapCoordinates": [
+      29.589,
+      119.031
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2052
+  },
+  {
+    "id": "qiandao-lake-2025-p-f741194be4d9",
+    "key": "20250328-qiandaohu-0089",
+    "stop": "station",
+    "caption": "返程时来到千岛湖站",
+    "date": "2025-03-30",
+    "time": "15:39",
+    "small": "images/qiandao-lake-2025/p-f741194be4d9-small.webp",
+    "large": "images/qiandao-lake-2025/p-f741194be4d9-large.webp",
+    "mapCoordinates": [
+      29.738,
+      119.187
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "qiandao-lake-2025-p-bfe2bab0c9fd",
+    "key": "20250328-qiandaohu-0093",
+    "stop": "station",
+    "caption": "返程列车窗外的村庄与山",
+    "date": "2025-03-30",
+    "time": "16:27",
+    "small": "images/qiandao-lake-2025/p-bfe2bab0c9fd-small.webp",
+    "large": "images/qiandao-lake-2025/p-bfe2bab0c9fd-large.webp",
+    "width": 3648,
+    "height": 2736,
+    "inTransit": true,
+    "locationLabel": "千岛湖返程列车上"
+  }
+]

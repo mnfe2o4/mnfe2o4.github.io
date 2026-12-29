@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sakura-g7268",
+    "date": "2024-03-23",
+    "from": "shanghai-station",
+    "to": "wuxi-station",
+    "mode": "train",
+    "service": "G7268",
+    "note": ""
+  },
+  {
+    "id": "sakura-g7027",
+    "date": "2024-03-23",
+    "from": "wuxi-station",
+    "to": "shanghai-station",
+    "mode": "train",
+    "service": "G7027",
+    "note": "",
+    "scheduledDepartureTime": "21:03",
+    "scheduledArrivalTime": "21:50"
+  }
+]

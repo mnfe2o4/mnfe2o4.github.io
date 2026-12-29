@@ -1,0 +1,118 @@
+{
+  "title": "尔湾",
+  "english": "IRVINE",
+  "country": "美国",
+  "dateStart": "2025-11-08",
+  "dateEnd": "2025-11-08",
+  "intro": "市政中心、街区与午餐，记录一个尔湾的周末。",
+  "id": "irvine-2025",
+  "timeZone": "America/Los_Angeles",
+  "region": "美国",
+  "transportLabel": "Metrolink · 步行",
+  "quote": "市政中心、街区与午餐，记录一个尔湾的周末。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "temple",
+      "name": "宝法寺",
+      "english": "Pao Fa Temple",
+      "coordinates": [
+        33.692,
+        -117.829
+      ],
+      "note": ""
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond Jamboree 街区",
+      "english": "Diamond Jamboree 街区",
+      "coordinates": [
+        33.688,
+        -117.834
+      ],
+      "note": ""
+    },
+    {
+      "id": "civic",
+      "name": "尔湾市政中心",
+      "english": "Irvine Civic Center",
+      "coordinates": [
+        33.686,
+        -117.828
+      ],
+      "note": ""
+    },
+    {
+      "id": "pond",
+      "name": "Colonel Bill Barber Marine Corps Memorial Park",
+      "english": "",
+      "coordinates": [
+        33.6854,
+        -117.8216
+      ],
+      "note": "之后顺 San Diego Creek 步行返回 Tustin 站。"
+    },
+    {
+      "id": "riverside-station",
+      "name": "Riverside–Downtown 站",
+      "english": "Riverside–Downtown 站",
+      "coordinates": [
+        33.975552,
+        -117.369888
+      ],
+      "note": ""
+    },
+    {
+      "id": "tustin-station",
+      "name": "Tustin 站",
+      "english": "Tustin 站",
+      "coordinates": [
+        33.707966,
+        -117.806015
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-11-08",
+      "title": "尔湾街区",
+      "summary": "从 Riverside–Downtown 搭 Metrolink 到 Tustin，步行经过宝法寺，在 Diamond Jamboree 一带吃午饭，再去 Colonel Bill Barber Marine Corps Memorial Park。回程沿 San Diego Creek 步行到 Tustin 站，乘 Metrolink 返回。",
+      "stops": [
+        "riverside-station",
+        "tustin-station",
+        "temple",
+        "diamond",
+        "civic",
+        "pond",
+        "tustin-station",
+        "riverside-station"
+      ],
+      "transport": "Metrolink＋步行"
+    }
+  ],
+  "sources": [
+    {
+      "title": "宝法寺：位置",
+      "url": "https://www.paofatemple.org/en/location.html"
+    }
+  ],
+  "offlineRegion": "offline-map",
+  "coverPhoto": "20251108-irvine-0018",
+  "overviewCoordinates": [
+    33.692,
+    -117.829
+  ],
+  "dateLabel": "2025.11.08 — 11.08",
+  "mapFocus": [
+    [
+      33.671,
+      -117.854
+    ],
+    [
+      33.707,
+      -117.808
+    ]
+  ],
+  "mapTransportLabel": "交通路线"
+}

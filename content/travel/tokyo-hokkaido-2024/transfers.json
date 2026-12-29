@@ -1,0 +1,191 @@
+[
+  {
+    "flight": "2024-01-25-9c6217",
+    "from": "airport-pvg",
+    "to": "airport-nrt"
+  },
+  {
+    "id": "narita-skyliner-70",
+    "date": "2024-01-25",
+    "from": "narita-t2t3-rail",
+    "to": "keisei-ueno",
+    "mode": "train",
+    "service": "京成 Skyliner 70 号",
+    "note": "",
+    "departureTime": "20:04",
+    "arrivalTime": "20:45"
+  },
+  {
+    "id": "ginza-ueno-inaricho",
+    "date": "2024-01-25",
+    "from": "ueno-ginza",
+    "to": "inaricho-station",
+    "mode": "train",
+    "service": "东京地铁银座线",
+    "note": ""
+  },
+  {
+    "id": "kaiji7-otsuki",
+    "date": "2024-01-31",
+    "from": "shinjuku-station",
+    "to": "otsuki",
+    "mode": "train",
+    "service": "Kaiji 7",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "otsuki-kawaguchiko-local",
+    "date": "2024-01-31",
+    "from": "otsuki",
+    "to": "kawaguchiko-station",
+    "mode": "train",
+    "service": "富士急行",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "kawaguchiko-tokyo-rapid",
+    "date": "2024-02-01",
+    "from": "kawaguchiko-station",
+    "to": "tokyo-station",
+    "mode": "train",
+    "service": "富士急行特急＋JR 中央本线普通、中央线快速",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "tokyo-hakodate-rail",
+    "date": "2024-02-01",
+    "from": "tokyo-station",
+    "to": "shin-hakodate",
+    "mode": "train",
+    "service": "Hayabusa 27",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "shin-hakodate-hakodate",
+    "date": "2024-02-01",
+    "from": "shin-hakodate",
+    "to": "hakodate-station",
+    "mode": "train",
+    "service": "特急北斗",
+    "note": "新函馆北斗站换乘。",
+    "inferred": false
+  },
+  {
+    "id": "hakodate-otaru-rail",
+    "date": "2024-02-02",
+    "from": "hakodate-station",
+    "to": "sapporo-station",
+    "mode": "train",
+    "service": "特急北斗",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "sapporo-otaru-rapid",
+    "date": "2024-02-02",
+    "from": "sapporo-station",
+    "to": "otaru-station",
+    "mode": "train",
+    "service": "快速 Airport",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "otaru-sapporo-rapid",
+    "date": "2024-02-03",
+    "from": "otaru-station",
+    "to": "sapporo-station",
+    "mode": "train",
+    "service": "函馆本线快速",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "hokuto-toya",
+    "date": "2024-02-03",
+    "from": "sapporo-station",
+    "to": "toya-station",
+    "mode": "train",
+    "service": "特急北斗",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "toya-station-lake-bus",
+    "date": "2024-02-03",
+    "from": "toya-station",
+    "to": "toya-motomachi",
+    "mode": "bus",
+    "service": "道南巴士 · 元町下车",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "toya-nishiyama-bus",
+    "date": "2024-02-04",
+    "from": "toya",
+    "to": "toya-nishiyama",
+    "mode": "bus",
+    "service": "道南巴士",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "toya-onsen-bus",
+    "date": "2024-02-04",
+    "from": "toya-motomachi",
+    "to": "toya-station",
+    "mode": "bus",
+    "service": "道南巴士",
+    "note": ""
+  },
+  {
+    "id": "toya-hokuto",
+    "date": "2024-02-04",
+    "from": "toya-station",
+    "to": "sapporo-station",
+    "mode": "train",
+    "service": "特急北斗 13 号",
+    "note": "",
+    "scheduledDepartureTime": "15:30"
+  },
+  {
+    "id": "moiwa-ropeway",
+    "date": "2024-02-05",
+    "from": "moiwa-base",
+    "to": "moiwa-mid",
+    "mode": "cablecar",
+    "service": "藻岩山索道",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "moiwa-mini-cable",
+    "date": "2024-02-05",
+    "from": "moiwa-mid",
+    "to": "moiwa",
+    "mode": "cablecar",
+    "service": "Morris Car 山顶小缆车",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "sapporo-cts-airport",
+    "date": "2024-02-07",
+    "from": "sapporo-station",
+    "to": "cts",
+    "mode": "train",
+    "service": "快速 Airport",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "flight": "2024-02-07-9c8792",
+    "from": "cts",
+    "to": "airport-pvg"
+  }
+]

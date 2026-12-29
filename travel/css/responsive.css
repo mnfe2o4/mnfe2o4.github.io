@@ -1,0 +1,552 @@
+@media (min-width: 900px) {
+  .gallery-item:nth-child(9n+1) {
+    grid-column: span 2;
+  }
+
+  .gallery-item:nth-child(9n+1) .gallery-open img {
+    height: 380px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .travel-home-hero {
+    gap: 24px;
+  }
+
+  .home-stats {
+    gap: 22px;
+  }
+
+  .home-hero-photos {
+    min-height: 450px;
+  }
+
+  .hero-photo-main img {
+    height: 370px;
+  }
+
+  .route-layout {
+    grid-template-columns: 1.4fr 1fr;
+  }
+
+  .itinerary-panel {
+    padding: 15px;
+  }
+
+  .photo-grid {
+    gap: 24px 16px;
+  }
+
+  .gallery-open img {
+    height: 210px;
+  }
+
+  .essay-section {
+    grid-template-columns: 180px minmax(0,1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 720px) {
+  .travel-header {
+    padding: 20px 18px;
+    align-items: flex-start;
+  }
+
+  .travel-brand {
+    font-size: .85rem;
+  }
+
+  .travel-brand span {
+    display: block;
+    margin: 3px 0 0;
+    font-size: .7rem;
+  }
+
+  .travel-header nav {
+    gap: 17px;
+    font-size: .77rem;
+  }
+
+  .travel-main {
+    padding: 0 16px;
+  }
+
+  .travel-home-hero {
+    grid-template-columns: 1fr;
+    padding: 38px 0 65px;
+    gap: 34px;
+  }
+
+  .home-hero-copy h1 {
+    font-size: 2.45rem;
+    margin: 12px 0 17px;
+    line-height: 1.4;
+  }
+
+  .home-intro br {
+    display: none;
+  }
+
+  .home-intro {
+    font-size: .93rem;
+    margin-bottom: 23px;
+  }
+
+  .home-stats {
+    margin-top: 30px;
+    gap: 40px;
+  }
+
+  .home-stats strong {
+    font-size: 1.5rem;
+  }
+
+  .home-hero-photos {
+    min-height: 365px;
+    margin-top: 0;
+    padding-bottom: 30px;
+  }
+
+  .hero-photo-main {
+    width: 90%;
+  }
+
+  .hero-photo-main img {
+    height: 290px;
+  }
+
+  .hero-photo-aside {
+    width: 47%;
+    bottom: -4px;
+  }
+
+  .hero-photo-aside img {
+    height: 140px;
+  }
+
+  .hero-photo-index {
+    font-size: .65rem;
+    right: 0;
+  }
+
+  .section-title-row {
+    align-items: flex-start;
+    gap: 18px;
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+
+  .section-aside {
+    font-size: .77rem;
+  }
+
+  .overview-map {
+    height: 290px;
+  }
+
+  .overview-section {
+    padding-bottom: 40px;
+  }
+
+  .overview-fallback {
+    font-size: .68rem;
+  }
+
+  .trip-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .trip-cover img {
+    height: 260px;
+  }
+
+  .trip-tile-body {
+    padding: 23px;
+  }
+
+  .journeys-section {
+    padding-bottom: 40px;
+  }
+
+  .archive-section summary {
+    font-size: .82rem;
+  }
+
+  .archive-count {
+    font-size: .67rem;
+  }
+
+  .archive-list li {
+    grid-template-columns: 1fr auto;
+    gap: 4px;
+    font-size: .77rem;
+  }
+
+  .archive-list time {
+    font-size: .65rem;
+    grid-column: 1;
+  }
+
+  .archive-list .muted {
+    grid-column: 2;
+    grid-row: span 2;
+  }
+
+  .travel-footer {
+    padding: 22px 16px;
+    font-size: .67rem;
+    flex-wrap: wrap;
+  }
+
+  .travel-footer > span {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .trip-breadcrumb {
+    padding: 19px 0;
+  }
+
+  .trip-hero {
+    min-height: 400px;
+    margin: 0 -16px;
+  }
+
+  .trip-hero-copy {
+    padding: 190px 25px 35px;
+  }
+
+  .trip-hero-copy h1 {
+    font-size: 2.75rem;
+  }
+
+  .trip-hero-copy > p:not(.small-eyebrow) {
+    font-size: .85rem;
+  }
+
+  .trip-hero-meta {
+    font-size: .69rem;
+    gap: 12px;
+  }
+
+  .trip-hero-caption {
+    font-size: .6rem;
+    right: 16px;
+  }
+
+  .trip-anchor-nav {
+    gap: 0;
+    justify-content: space-around;
+    margin: 0 -16px;
+    padding: 18px 4px;
+    font-size: .7rem;
+  }
+
+  .trip-anchor-nav span {
+    font-size: .58rem;
+  }
+
+  .trip-introduction {
+    margin: 28px 0 40px;
+  }
+
+  .trip-introduction > p:first-child {
+    font-size: .92rem;
+  }
+
+  .trip-introduction .date-note {
+    font-size: .69rem;
+    text-align: left;
+  }
+
+  .day-controls {
+    gap: 6px;
+  }
+
+  .day-controls button {
+    font-size: .72rem;
+    padding: 7px 9px;
+  }
+
+  .day-controls button > span {
+    font-size: .57rem;
+    margin-right: 2px;
+  }
+
+  .route-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .trip-map {
+    height: 370px;
+    min-height: 370px;
+  }
+
+  .itinerary-panel {
+    border-left: 0;
+    border-top: 1px solid #d6dfdf;
+    padding: 14px;
+    max-height: 430px;
+  }
+
+  .stop-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 14px;
+  }
+
+  .stop-button {
+    font-size: .75rem!important;
+    gap: 8px;
+  }
+
+  .stop-button small {
+    font-size: .57rem;
+  }
+
+  .stop-button > span:last-child {
+    display: none;
+  }
+
+  .stop-number {
+    min-width: 17px;
+    font-size: .7rem;
+  }
+
+  .map-legend {
+    gap: 10px;
+    padding: 10px 12px;
+  }
+
+  .map-legend > span {
+    font-size: .6rem;
+  }
+
+  .map-toolbar button {
+    font-size: .65rem;
+  }
+
+  .basemap-control {
+    padding: 5px;
+  }
+
+  .basemap-control label {
+    font-size: 10px;
+  }
+
+  .basemap-control select {
+    max-width: 119px;
+  }
+
+  .map-photo-control {
+    top: 51px;
+    font-size: .61rem;
+    gap: 5px;
+  }
+
+  .map-photo-control button {
+    font-size: .65rem;
+    padding: 5px 8px;
+  }
+
+  .map-message {
+    font-size: .68rem;
+  }
+
+  .route-active-summary {
+    font-size: .76rem;
+  }
+
+  .route-section, .days-section, .gallery-section, .essay-section {
+    margin-bottom: 45px;
+    scroll-margin-top: 75px;
+  }
+
+  .day-entry {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 26px 0;
+  }
+
+  .day-date {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .day-date time {
+    font-size: 1.35rem;
+  }
+
+  .day-entry-heading {
+    align-items: flex-start;
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .day-entry-heading h3 {
+    font-size: 1.08rem;
+  }
+
+  .day-entry-heading > .transport-tag {
+    font-size: .65rem;
+  }
+
+  .day-entry-body > p {
+    font-size: .84rem;
+  }
+
+  .day-preview {
+    gap: 7px;
+  }
+
+  .day-preview img {
+    height: 108px;
+  }
+
+  .day-note {
+    font-size: .67rem;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 12px;
+  }
+
+  .gallery-open img {
+    height: 175px;
+  }
+
+  .gallery-item figcaption {
+    font-size: .71rem;
+    line-height: 1.75;
+  }
+
+  .gallery-item figcaption > small {
+    font-size: .59rem;
+  }
+
+  .gallery-item figcaption > small > span {
+    display: block;
+    margin: 0;
+  }
+
+  .photo-expand {
+    opacity: 1;
+    width: 23px;
+    height: 23px;
+    font-size: .75rem;
+    right: 6px;
+    bottom: 6px;
+  }
+
+  .essay-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-top: 30px;
+  }
+
+  .essay-heading {
+    position: static;
+  }
+
+  .essay-heading > p:last-child {
+    display: none;
+  }
+
+  .essay-prose p {
+    font-size: .97rem;
+    line-height: 2.15;
+    margin-bottom: 22px;
+  }
+
+  .next-journey > a {
+    font-size: 1.12rem;
+  }
+
+  .photo-dialog {
+    width: 100vw;
+    max-height: 100dvh;
+    padding: 15px 10px;
+    min-height: 65dvh;
+  }
+
+  .lightbox-stage {
+    grid-template-columns: 26px minmax(0,1fr) 26px;
+    gap: 3px;
+  }
+
+  .lightbox-image {
+    height: calc(80dvh - 110px);
+  }
+
+  .lightbox-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+    padding: 0 28px;
+  }
+
+  .lightbox-caption {
+    font-size: .76rem;
+  }
+
+  .lightbox-meta {
+    font-size: .65rem;
+  }
+
+  .lightbox-prev, .lightbox-next {
+    font-size: 2.2rem!important;
+  }
+}
+
+@media (max-width: 380px) {
+  .travel-header nav {
+    gap: 12px;
+  }
+
+  .gallery-open img {
+    height: 150px;
+  }
+
+  .home-stats {
+    gap: 28px;
+  }
+
+  .stop-list {
+    grid-template-columns: 1fr;
+  }
+
+  .trip-anchor-nav {
+    font-size: .7rem;
+  }
+
+  .transfer-table th:first-child {
+    width: 51px;
+  }
+
+  .transfer-table th:last-child {
+    width: 91px;
+  }
+
+  .transfer-table th, .transfer-table td {
+    padding: 7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto!important;
+  }
+
+  *, *::before, *::after {
+    transition: none!important;
+    animation: none!important;
+  }
+
+  .travel-page .trip-cover:hover img, .travel-page .gallery-open:hover img, .day-preview button:hover img {
+    transform: none;
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ontario-2025-p-37406b7b2536",
+    "key": "20251125-ontario-0004",
+    "stop": "mills",
+    "caption": "途中远望蓝天下的雪山",
+    "date": "2025-11-25",
+    "time": "15:21",
+    "small": "images/ontario-2025/p-37406b7b2536-small.webp",
+    "large": "images/ontario-2025/p-37406b7b2536-large.webp",
+    "locationLabel": "安大略途中",
+    "width": 3648,
+    "height": 2736,
+    "inTransit": true
+  },
+  {
+    "id": "ontario-2025-p-f629f2f23048",
+    "key": "20251125-ontario-0006",
+    "stop": "mills",
+    "caption": "棕榈树后的雪山",
+    "date": "2025-11-25",
+    "time": "15:44",
+    "small": "images/ontario-2025/p-f629f2f23048-small.webp",
+    "large": "images/ontario-2025/p-f629f2f23048-large.webp",
+    "mapCoordinates": [
+      34.072,
+      -117.555
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "ontario-2025-p-f4756aa1f7fa",
+    "key": "20251125-ontario-0013",
+    "stop": "mills",
+    "caption": "购物间隙的一份小食",
+    "date": "2025-11-25",
+    "time": "19:01",
+    "small": "images/ontario-2025/p-f4756aa1f7fa-small.webp",
+    "large": "images/ontario-2025/p-f4756aa1f7fa-large.webp",
+    "mapCoordinates": [
+      34.074,
+      -117.555
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  }
+]

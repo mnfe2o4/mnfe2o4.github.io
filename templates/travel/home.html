@@ -1,0 +1,72 @@
+{% extends "travel/base.html" %}
+{% block content %}
+<main id="main-content" class="travel-main">
+  <section class="travel-home-hero">
+    <div class="home-hero-copy">
+      <p class="small-eyebrow">PLACES, PATHS &amp; MEMORIES</p>
+      <h1>走过的路，<br>留下的风景。</h1>
+      <p class="home-intro">有些记忆在目的地，<br>有些就藏在前往那里的路上。</p>
+      <a class="primary-link" href="#journeys">翻开旅行手记 <span aria-hidden="true">↓</span></a>
+      <div class="home-stats">
+        <div><strong>{{ '%02d' | format(trips | length) }}</strong><span>段旅程</span></div>
+        <div><strong>{{ count }}</strong><span>张精选照片</span></div>
+        <div><strong>{{ years }}</strong><span>记录的年份</span></div>
+      </div>
+    </div>
+    <div class="home-hero-photos">
+      {% for pick in picks[:2] %}
+      <figure class="hero-photo-{{ 'main' if loop.first else 'aside' }}">
+        {{ image(pick.image, large=True, eager=loop.first, extra='(max-width: 700px) 100vw, 700px' if loop.first else '') }}
+        <figcaption>0{{ loop.index }} / {{ pick.caption }}</figcaption>
+      </figure>
+      {% endfor %}
+      <span class="hero-photo-index" aria-hidden="true">{{ latitude }}</span>
+    </div>
+  </section>
+  <section class="overview-section" aria-labelledby="overview-heading">
+    <div class="section-title-row">
+      <div><p class="small-eyebrow">ON THE MAP</p><h2 id="overview-heading">走过的地方，放回地图里</h2></div>
+      <p class="section-aside">点地图上的地点，打开对应的手记。</p>
+    </div>
+    <div class="overview-map map-canvas" id="overview-map" role="region" aria-label="旅行足迹地图"></div>
+    <div class="overview-fallback">
+      {% for pick in picks %}<a href="{{ pick.id }}.html">{{ pick.caption.split(' · ')[0] }}</a><span> / </span>{% endfor %}
+      <a href="map-sources.html">地图与线路资料</a>
+    </div>
+  </section>
+  <section id="journeys" class="journeys-section">
+    <div class="section-title-row">
+      <div><p class="small-eyebrow">TRAVEL JOURNALS</p><h2>已经翻开的手记</h2></div>
+      <div class="home-filters" role="group" aria-label="按旅行地区筛选">
+        <button type="button" data-country="all" aria-pressed="true">全部</button>
+        {% for country in countries %}<button type="button" data-country="{{ country }}" aria-pressed="false">{{ country }}</button>{% endfor %}
+      </div>
+    </div>
+    <div class="trip-grid">
+      {% for trip in trips %}
+      <div data-trip-country="{{ trip.country }}">
+        <article class="trip-tile">
+          <a class="trip-cover" href="{{ trip.id }}.html">
+            {{ image(covers[trip.id], large=True, extra='(max-width: 720px) calc(100vw - 32px), 560px') }}
+            <span class="trip-cover-label">{{ trip.country }}</span>
+          </a>
+          <div class="trip-tile-body">
+            <p class="small-eyebrow">{{ trip.english }} <span>{{ trip.dateLabel }}</span></p>
+            <h3><a href="{{ trip.id }}.html">{{ trip.title }}<span aria-hidden="true">↗</span></a></h3>
+            <p>{{ trip.intro }}</p>
+            <div class="trip-tile-meta"><span>{{ trip.transportLabel }}</span><span>{{ trip.photos | length }} 张记忆</span></div>
+          </div>
+        </article>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% if archive %}
+  <section class="archive-section"><details><summary>其他旅行 <span class="archive-count">{{ archive|length }} 段记录 ＋</span></summary>
+    <ol class="archive-list">
+    {% for t in archive %}<li><span>{{ t.title }}</span><time>{{ t.startDateCandidate }} — {{ t.endDateCandidate }}</time></li>{% endfor %}
+    </ol>
+  </details></section>
+  {% endif %}
+</main>
+{% endblock %}

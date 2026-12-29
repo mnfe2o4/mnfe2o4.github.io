@@ -1,0 +1,828 @@
+{
+  "title": "关西 · 东京 · 富士山",
+  "english": "KANSAI, TOKYO & FUJI",
+  "country": "日本",
+  "dateStart": "2024-07-02",
+  "dateEnd": "2024-07-14",
+  "intro": "从大阪、奈良与京都的古迹和街巷，转往东京、河口湖与湘南海岸。",
+  "id": "kansai-tokyo-2024",
+  "timeZone": "Asia/Tokyo",
+  "region": "日本",
+  "transportLabel": "航班 · Nozomi · 富士回游 · 公共交通",
+  "quote": "从大阪、奈良与京都的古迹和街巷，转往东京、河口湖与湘南海岸。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "osaka",
+      "name": "大阪站与梅田",
+      "english": "Osaka Station / Umeda",
+      "coordinates": [
+        34.702,
+        135.495
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "castle",
+      "name": "大阪城",
+      "english": "Osaka Castle",
+      "coordinates": [
+        34.687,
+        135.526
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "doton",
+      "name": "道顿堀",
+      "english": "Dotonbori",
+      "coordinates": [
+        34.669,
+        135.502
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "tsuten",
+      "name": "通天阁与新世界",
+      "english": "Tsutenkaku / Shinsekai",
+      "coordinates": [
+        34.652,
+        135.506
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "nara",
+      "name": "奈良公园与东大寺",
+      "english": "Nara Park / Todai-ji",
+      "coordinates": [
+        34.689,
+        135.84
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kasuga",
+      "name": "春日大社",
+      "english": "Kasuga Taisha",
+      "coordinates": [
+        34.681,
+        135.849
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "inari",
+      "name": "伏见稻荷大社",
+      "english": "Fushimi Inari Taisha",
+      "coordinates": [
+        34.967,
+        135.773
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kamo",
+      "name": "鸭川与四条",
+      "english": "Kamo River / Shijo",
+      "coordinates": [
+        35.004,
+        135.771
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kiyomizu",
+      "name": "清水寺与东山",
+      "english": "Kiyomizu-dera / Higashiyama",
+      "coordinates": [
+        34.995,
+        135.785
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "arashiyama",
+      "name": "岚山",
+      "english": "Arashiyama",
+      "coordinates": [
+        35.013,
+        135.677
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "toji",
+      "name": "东寺",
+      "english": "To-ji",
+      "coordinates": [
+        34.981,
+        135.748
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "tokyo",
+      "name": "东京与新宿",
+      "english": "Tokyo / Shinjuku",
+      "coordinates": [
+        35.694,
+        139.702
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kawaguchi",
+      "name": "河口湖",
+      "english": "Lake Kawaguchi",
+      "coordinates": [
+        35.518,
+        138.75
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "oishi",
+      "name": "大石公园",
+      "english": "Oishi Park",
+      "coordinates": [
+        35.523,
+        138.747
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "shibuya",
+      "name": "涩谷",
+      "english": "Shibuya",
+      "coordinates": [
+        35.659,
+        139.701
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "asakusa",
+      "name": "浅草寺",
+      "english": "Senso-ji",
+      "coordinates": [
+        35.714,
+        139.796
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "enoshima",
+      "name": "江之岛",
+      "english": "Enoshima",
+      "coordinates": [
+        35.301,
+        139.481
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kamakura",
+      "name": "镰仓高校前与湘南海岸",
+      "english": "Kamakurakokomae / Shonan Coast",
+      "coordinates": [
+        35.306,
+        139.5
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "hnd",
+      "name": "东京羽田机场",
+      "english": "Tokyo Haneda Airport",
+      "coordinates": [
+        35.549,
+        139.78
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "sumiyoshi",
+      "name": "住吉大社",
+      "english": "Sumiyoshi Taisha",
+      "coordinates": [
+        34.613,
+        135.493
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "yasaka",
+      "name": "难波八阪神社",
+      "english": "Namba Yasaka Shrine",
+      "coordinates": [
+        34.661,
+        135.497
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "airport-pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong International Airport · PVG",
+      "coordinates": [
+        31.1434,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "airport-kix",
+      "name": "大阪关西机场",
+      "english": "Kansai International Airport · KIX",
+      "coordinates": [
+        34.4273,
+        135.244
+      ],
+      "note": ""
+    },
+    {
+      "id": "kyoto-station",
+      "name": "京都站",
+      "english": "",
+      "coordinates": [
+        34.98461,
+        135.75834
+      ],
+      "note": ""
+    },
+    {
+      "id": "shin-yokohama",
+      "name": "新横滨站",
+      "english": "",
+      "coordinates": [
+        35.50698,
+        139.61719
+      ],
+      "note": ""
+    },
+    {
+      "id": "yokohama-station",
+      "name": "横滨站",
+      "english": "",
+      "coordinates": [
+        35.46625,
+        139.62313
+      ],
+      "note": ""
+    },
+    {
+      "id": "haneda-t2",
+      "name": "羽田机场 T2",
+      "english": "",
+      "coordinates": [
+        35.5498,
+        139.78602
+      ],
+      "note": ""
+    },
+    {
+      "id": "shinagawa-station",
+      "name": "品川站",
+      "english": "",
+      "coordinates": [
+        35.62771,
+        139.73809
+      ],
+      "note": ""
+    },
+    {
+      "id": "shinjuku-station",
+      "name": "新宿站",
+      "english": "",
+      "coordinates": [
+        35.69011,
+        139.70061
+      ],
+      "note": ""
+    },
+    {
+      "id": "kawaguchiko-station",
+      "name": "河口湖站",
+      "english": "",
+      "coordinates": [
+        35.49798,
+        138.76938
+      ],
+      "note": ""
+    },
+    {
+      "id": "kix-jr",
+      "name": "关西机场站",
+      "english": "Kansai-airport Station",
+      "coordinates": [
+        34.4359,
+        135.2432
+      ],
+      "note": ""
+    },
+    {
+      "id": "osaka-jr",
+      "name": "JR 大阪站",
+      "english": "Osaka Station",
+      "coordinates": [
+        34.70238,
+        135.49627
+      ],
+      "note": ""
+    },
+    {
+      "id": "daimon",
+      "name": "大门站",
+      "english": "",
+      "coordinates": [
+        35.65672,
+        139.75468
+      ],
+      "note": ""
+    },
+    {
+      "id": "tochomae",
+      "name": "都厅前站",
+      "english": "",
+      "coordinates": [
+        35.69059,
+        139.69263
+      ],
+      "note": ""
+    },
+    {
+      "id": "morinomiya",
+      "name": "森之宫站",
+      "english": "Morinomiya",
+      "coordinates": [
+        34.681,
+        135.534
+      ],
+      "note": ""
+    },
+    {
+      "id": "shinsaibashi",
+      "name": "心斋桥",
+      "english": "Shinsaibashi",
+      "coordinates": [
+        34.674,
+        135.501
+      ],
+      "note": ""
+    },
+    {
+      "id": "nankai-sumiyoshi",
+      "name": "住吉大社站",
+      "english": "Sumiyoshitaisha",
+      "coordinates": [
+        34.612,
+        135.491
+      ],
+      "note": ""
+    },
+    {
+      "id": "nankai-namba",
+      "name": "南海难波站",
+      "english": "Namba",
+      "coordinates": [
+        34.664,
+        135.502
+      ],
+      "note": ""
+    },
+    {
+      "id": "torokko-kameoka",
+      "name": "小火车龟冈站",
+      "english": "",
+      "coordinates": [
+        35.01305,
+        135.60665
+      ],
+      "note": ""
+    },
+    {
+      "id": "torokko-saga",
+      "name": "小火车嵯峨站",
+      "english": "",
+      "coordinates": [
+        35.01861,
+        135.68044
+      ],
+      "note": ""
+    },
+    {
+      "id": "hankyu-kawaramachi",
+      "name": "京都河原町站",
+      "english": "Kyoto-kawaramachi",
+      "coordinates": [
+        35.00378,
+        135.76872
+      ],
+      "note": ""
+    },
+    {
+      "id": "umahori",
+      "name": "马堀站一带",
+      "english": "Umahori",
+      "coordinates": [
+        35.011,
+        135.602
+      ],
+      "note": "JR 与观光列车的接续区域，具体下车站按步行距离推定。"
+    },
+    {
+      "id": "randen-arashiyama",
+      "name": "岚电岚山站",
+      "english": "Randen Arashiyama",
+      "coordinates": [
+        35.015,
+        135.678
+      ],
+      "note": ""
+    },
+    {
+      "id": "shijo-omiya",
+      "name": "四条大宫站",
+      "english": "Shijo-Omiya",
+      "coordinates": [
+        35.003,
+        135.749
+      ],
+      "note": ""
+    },
+    {
+      "id": "hankyu-omiya",
+      "name": "阪急大宫站",
+      "english": "Omiya",
+      "coordinates": [
+        35.004,
+        135.749
+      ],
+      "note": ""
+    },
+    {
+      "id": "kt-osaka-namba",
+      "name": "大阪难波站（近铁）",
+      "english": "Osaka-Namba Station",
+      "coordinates": [
+        34.667,
+        135.499
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kt-nara",
+      "name": "近铁奈良站",
+      "english": "Kintetsu-Nara Station",
+      "coordinates": [
+        34.684,
+        135.827
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kt-kofukuji",
+      "name": "兴福寺中金堂",
+      "english": "Kofuku-ji Central Golden Hall",
+      "coordinates": [
+        34.683,
+        135.831
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kt-tamukeyama",
+      "name": "手向山八幡宫",
+      "english": "Tamukeyama Hachimangu",
+      "coordinates": [
+        34.688,
+        135.844
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kt-nigatsudo",
+      "name": "东大寺二月堂",
+      "english": "Todai-ji Nigatsu-do",
+      "coordinates": [
+        34.689,
+        135.844
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kt-ropeway-base",
+      "name": "河口湖畔站",
+      "english": "Kawaguchikohan Station",
+      "coordinates": [
+        35.50396,
+        138.77206
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kt-ropeway-top",
+      "name": "富士见台站",
+      "english": "Fujimidai Station",
+      "coordinates": [
+        35.50361,
+        138.77668
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kt-fujisawa",
+      "name": "藤泽站（江之电）",
+      "english": "Fujisawa Station",
+      "coordinates": [
+        35.337,
+        139.487
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kt-enoden-enoshima",
+      "name": "江之岛站（江之电）",
+      "english": "Enoshima Station",
+      "coordinates": [
+        35.31113,
+        139.48738
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": "按前后影像推定上下车站。"
+    },
+    {
+      "id": "kt-katase",
+      "name": "片濑海岸",
+      "english": "Katase Beach",
+      "coordinates": [
+        35.307,
+        139.488
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "kt-shonan-enoshima",
+      "name": "湘南江之岛站",
+      "english": "Shonan-Enoshima Station",
+      "coordinates": [
+        35.31187,
+        139.48779
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": "按江之电回程与单轨车内影像推定上车站。"
+    },
+    {
+      "id": "kt-ofuna",
+      "name": "大船站",
+      "english": "Ofuna Station",
+      "coordinates": [
+        35.35236,
+        139.53137
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2024-07-02",
+      "title": "大阪",
+      "summary": "抵达关西机场后搭 JR 关空快速，列车经日根野、天王寺进入大阪环状线，到大阪站下车。",
+      "stops": [
+        "airport-pvg",
+        "airport-kix",
+        "kix-jr",
+        "osaka-jr",
+        "osaka"
+      ],
+      "transport": "航班、铁路"
+    },
+    {
+      "date": "2024-07-03",
+      "title": "大阪城 · 道顿堀",
+      "summary": "从大阪城俯瞰市区，午后经森之宫搭长堀鹤见绿地线到心斋桥。沿商店街一路逛到道顿堀，晚上看水面倒映的招牌。",
+      "stops": [
+        "castle",
+        "morinomiya",
+        "shinsaibashi",
+        "doton"
+      ],
+      "transport": "步行、长堀鹤见绿地线"
+    },
+    {
+      "date": "2024-07-04",
+      "title": "住吉大社 · 难波八阪 · 通天阁",
+      "summary": "看过住吉大社的太鼓桥，搭南海本线普通列车到难波，再到难波八阪神社，再逛新世界与通天阁，傍晚看大阪城市天际线。",
+      "stops": [
+        "sumiyoshi",
+        "nankai-sumiyoshi",
+        "nankai-namba",
+        "yasaka",
+        "tsuten",
+        "osaka"
+      ],
+      "transport": "南海本线、步行、御堂筋线"
+    },
+    {
+      "date": "2024-07-05",
+      "title": "奈良",
+      "summary": "从大阪难波乘近铁到奈良。经过兴福寺中金堂、春日大社，在东大寺门前遇见鹿群。沿林间道路走过手向山八幡宫，从二月堂廊下望向奈良。",
+      "stops": [
+        "kt-osaka-namba",
+        "kt-nara",
+        "kt-kofukuji",
+        "kasuga",
+        "nara",
+        "kt-tamukeyama",
+        "kt-nigatsudo"
+      ],
+      "transport": "近铁难波线、奈良线 · 步行"
+    },
+    {
+      "date": "2024-07-06",
+      "title": "伏见稻荷 · 鸭川",
+      "summary": "走入千本鸟居，傍晚来到鸭川与四条一带。",
+      "stops": [
+        "inari",
+        "kamo"
+      ],
+      "transport": ""
+    },
+    {
+      "date": "2024-07-07",
+      "title": "清水寺 · 嵯峨野小火车 · 岚山 · 东寺",
+      "summary": "从清水寺一带坐巴士回京都站，再搭 JR 嵯峨野线到龟冈一带。由小火车龟冈站乘观光列车，经保津峡到嵯峨，逛过竹林与岚山。傍晚坐岚电到四条大宫，换阪急到京都河原町。晚饭后从巴士上望见东寺五重塔。",
+      "stops": [
+        "kiyomizu",
+        "kyoto-station",
+        "umahori",
+        "torokko-kameoka",
+        "torokko-saga",
+        "arashiyama",
+        "randen-arashiyama",
+        "shijo-omiya",
+        "hankyu-omiya",
+        "hankyu-kawaramachi",
+        "toji"
+      ],
+      "transport": "EX100、JR 嵯峨野线、嵯峨野小火车、岚电、阪急、巴士"
+    },
+    {
+      "date": "2024-07-08",
+      "title": "前往东京",
+      "summary": "乘 Nozomi 到新横滨，搭开往樱木町的 JR 横滨线快速到横滨站，再换京急到羽田 T2。之后搭机场快特到大门，换都营大江户线到都厅前，晚些时候在新宿活动。",
+      "stops": [
+        "kyoto-station",
+        "shin-yokohama",
+        "yokohama-station",
+        "haneda-t2",
+        "daimon",
+        "tochomae",
+        "tokyo"
+      ],
+      "transport": "Nozomi、JR 横滨线快速、京急、机场快特、都营大江户线"
+    },
+    {
+      "date": "2024-07-09",
+      "title": "河口湖",
+      "summary": "从新宿乘富士回游 15，经大月直通河口湖。在湖边乘天上山缆车往返富士见台。",
+      "stops": [
+        "tokyo",
+        "shinjuku-station",
+        "kawaguchiko-station",
+        "kt-ropeway-base",
+        "kt-ropeway-top",
+        "kt-ropeway-base",
+        "kawaguchi"
+      ],
+      "transport": "富士回游 15 · 天上山缆车"
+    },
+    {
+      "date": "2024-07-10",
+      "title": "大石公园 · 富士山",
+      "summary": "在大石公园看薰衣草、绣球与富士山，随后乘富士回游 36 返回新宿。",
+      "stops": [
+        "oishi",
+        "kawaguchi",
+        "kawaguchiko-station",
+        "shinjuku-station",
+        "tokyo"
+      ],
+      "transport": "富士回游 36"
+    },
+    {
+      "date": "2024-07-11",
+      "title": "涩谷",
+      "summary": "从涩谷街头登高看城市，在 SHIBUYA SKY 俯瞰交错的街道与东京天际线。",
+      "stops": [
+        "shibuya"
+      ],
+      "transport": ""
+    },
+    {
+      "date": "2024-07-12",
+      "title": "浅草 · 东京铁路沿线",
+      "summary": "雨中到访浅草寺，之后继续在东京市内停留。",
+      "stops": [
+        "asakusa",
+        "tokyo"
+      ],
+      "transport": "铁路"
+    },
+    {
+      "date": "2024-07-13",
+      "title": "江之岛 · 湘南海岸",
+      "summary": "从藤泽来到江之岛。离岛后沿片濑海岸走向镰仓高校前，在海边的平交道看江之电。回程先坐江之电，再乘湘南单轨前往大船。",
+      "stops": [
+        "kt-fujisawa",
+        "kt-enoden-enoshima",
+        "enoshima",
+        "kt-katase",
+        "kamakura",
+        "kt-enoden-enoshima",
+        "kt-shonan-enoshima",
+        "kt-ofuna"
+      ],
+      "transport": "江之电 · 步行 · 湘南单轨"
+    },
+    {
+      "date": "2024-07-14",
+      "title": "羽田返程",
+      "summary": "前往羽田机场，乘机返程。",
+      "stops": [
+        "hnd",
+        "airport-pvg"
+      ],
+      "transport": ""
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20240702-kansai-tokyo-0988",
+  "overviewCoordinates": [
+    34.702,
+    135.495
+  ],
+  "dateLabel": "2024.07.02 — 07.14",
+  "mapFocus": [
+    [
+      34.598,
+      135.47299999999998
+    ],
+    [
+      35.729,
+      139.816
+    ]
+  ],
+  "mapTransportLabel": "行程接续",
+  "essays": [
+    {
+      "id": "essay-18",
+      "title": "OSAKA",
+      "file": "essay-1.md"
+    },
+    {
+      "id": "essay-17",
+      "title": "NARA",
+      "file": "essay-2.md"
+    },
+    {
+      "id": "essay-16",
+      "title": "KYOTO",
+      "file": "essay-3.md"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+[
+  {
+    "id": "kyoto-autumn-2024-p-5ba15d3460e3",
+    "key": "20241129-kyoto-0022",
+    "stop": "kix",
+    "caption": "晚间航班启程",
+    "date": "2024-11-29",
+    "time": "19:56",
+    "small": "images/kyoto-autumn-2024/p-5ba15d3460e3-small.webp",
+    "large": "images/kyoto-autumn-2024/p-5ba15d3460e3-large.webp",
+    "locationLabel": "前往关西的航班",
+    "width": 3648,
+    "height": 2736,
+    "inTransit": true
+  },
+  {
+    "id": "kyoto-autumn-2024-p-ae513ee4b919",
+    "key": "20241129-kyoto-0076",
+    "stop": "jr-saga-arashiyama",
+    "caption": "抵达嵯峨岚山站",
+    "date": "2024-11-30",
+    "time": "09:45",
+    "small": "images/kyoto-autumn-2024/p-ae513ee4b919-small.webp",
+    "large": "images/kyoto-autumn-2024/p-ae513ee4b919-large.webp",
+    "mapCoordinates": [
+      35.019,
+      135.681
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "kyoto-autumn-2024-p-e7c310f3be61",
+    "key": "20241129-kyoto-0091",
+    "stop": "arashiyama",
+    "caption": "岚山河边的金黄树叶",
+    "date": "2024-11-30",
+    "time": "10:15",
+    "small": "images/kyoto-autumn-2024/p-e7c310f3be61-small.webp",
+    "large": "images/kyoto-autumn-2024/p-e7c310f3be61-large.webp",
+    "mapCoordinates": [
+      35.013,
+      135.677
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "kyoto-autumn-2024-p-53f4a317b4ab",
+    "key": "20241129-kyoto-0107",
+    "stop": "arashiyama",
+    "caption": "水面与秋树相映",
+    "date": "2024-11-30",
+    "time": "10:20",
+    "small": "images/kyoto-autumn-2024/p-53f4a317b4ab-small.webp",
+    "large": "images/kyoto-autumn-2024/p-53f4a317b4ab-large.webp",
+    "mapCoordinates": [
+      35.013,
+      135.677
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "kyoto-autumn-2024-p-e64dc614d1fa",
+    "key": "20241129-kyoto-0122",
+    "stop": "arashiyama",
+    "caption": "山脚下的秋日街景",
+    "date": "2024-11-30",
+    "time": "10:40",
+    "small": "images/kyoto-autumn-2024/p-e64dc614d1fa-small.webp",
+    "large": "images/kyoto-autumn-2024/p-e64dc614d1fa-large.webp",
+    "mapCoordinates": [
+      35.013,
+      135.677
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "kyoto-autumn-2024-p-8893e92a5603",
+    "key": "20241129-kyoto-0137",
+    "stop": "arashiyama",
+    "caption": "庭院道路两侧的红叶",
+    "date": "2024-11-30",
+    "time": "11:10",
+    "small": "images/kyoto-autumn-2024/p-8893e92a5603-small.webp",
+    "large": "images/kyoto-autumn-2024/p-8893e92a5603-large.webp",
+    "mapCoordinates": [
+      35.013,
+      135.677
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "kyoto-autumn-2024-p-55b142a8b576",
+    "key": "20241129-kyoto-0152",
+    "stop": "arashiyama",
+    "caption": "岚山山间的秋色",
+    "date": "2024-11-30",
+    "time": "13:15",
+    "small": "images/kyoto-autumn-2024/p-55b142a8b576-small.webp",
+    "large": "images/kyoto-autumn-2024/p-55b142a8b576-large.webp",
+    "mapCoordinates": [
+      35.013,
+      135.677
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "kyoto-autumn-2024-p-71a84d114841",
+    "key": "20241129-kyoto-0167",
+    "stop": "arashiyama",
+    "caption": "峡谷河岸的层层红叶",
+    "date": "2024-11-30",
+    "time": "13:43",
+    "small": "images/kyoto-autumn-2024/p-71a84d114841-small.webp",
+    "large": "images/kyoto-autumn-2024/p-71a84d114841-large.webp",
+    "mapCoordinates": [
+      35.013,
+      135.677
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "kyoto-autumn-2024-frame-16a51aad91b5",
+    "key": "16a51aad91b5",
+    "stop": "arashiyama",
+    "caption": "保津川峡谷的碧水与秋色",
+    "date": "2024-11-30",
+    "time": "13:54",
+    "videoFrame": true,
+    "small": "images/kyoto-autumn-2024/frame-16a51aad91b5-small.webp",
+    "large": "images/kyoto-autumn-2024/frame-16a51aad91b5-large.webp",
+    "locationLabel": "保津川沿途",
+    "width": 2000,
+    "height": 1125,
+    "inTransit": true
+  },
+  {
+    "id": "kyoto-autumn-2024-p-71f2fbb393ba",
+    "key": "20241129-kyoto-0197",
+    "stop": "hogonin",
+    "caption": "宝严院庭园里一树红叶",
+    "date": "2024-11-30",
+    "time": "14:50",
+    "small": "images/kyoto-autumn-2024/p-71f2fbb393ba-small.webp",
+    "large": "images/kyoto-autumn-2024/p-71f2fbb393ba-large.webp",
+    "mapCoordinates": [
+      35.013,
+      135.674
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "kyoto-autumn-2024-p-5ba3bcb1de3e",
+    "key": "20241129-kyoto-0212",
+    "stop": "hogonin",
+    "caption": "隔着窗框看秋日宝严院庭园",
+    "date": "2024-11-30",
+    "time": "15:36",
+    "small": "images/kyoto-autumn-2024/p-5ba3bcb1de3e-small.webp",
+    "large": "images/kyoto-autumn-2024/p-5ba3bcb1de3e-large.webp",
+    "mapCoordinates": [
+      35.013,
+      135.674
+    ],
+    "mapLocationType": "place",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "kyoto-autumn-2024-p-2b12b5ae5f07",
+    "key": "20241129-kyoto-0243",
+    "stop": "hankyu-kawaramachi",
+    "caption": "晚餐的一盒牛肉饭",
+    "date": "2024-11-30",
+    "time": "18:56",
+    "small": "images/kyoto-autumn-2024/p-2b12b5ae5f07-small.webp",
+    "large": "images/kyoto-autumn-2024/p-2b12b5ae5f07-large.webp",
+    "mapCoordinates": [
+      35.004,
+      135.769
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072,
+    "locationLabel": "京都河原町站一带"
+  },
+  {
+    "id": "kyoto-autumn-2024-p-56bd22b408a8",
+    "key": "20241129-kyoto-0303",
+    "stop": "kyoto-station",
+    "caption": "京都站的阶梯与钢结构",
+    "date": "2024-12-01",
+    "time": "13:06",
+    "small": "images/kyoto-autumn-2024/p-56bd22b408a8-small.webp",
+    "large": "images/kyoto-autumn-2024/p-56bd22b408a8-large.webp",
+    "mapCoordinates": [
+      34.985,
+      135.758
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "kyoto-autumn-2024-p-e39cf21df8a1",
+    "key": "20241129-kyoto-0323",
+    "stop": "yase",
+    "caption": "八濑溪边的红叶",
+    "date": "2024-12-01",
+    "time": "15:43",
+    "small": "images/kyoto-autumn-2024/p-e39cf21df8a1-small.webp",
+    "large": "images/kyoto-autumn-2024/p-e39cf21df8a1-large.webp",
+    "mapCoordinates": [
+      35.064,
+      135.809
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "kyoto-autumn-2024-frame-20d1f63874fa",
+    "key": "20d1f63874fa",
+    "stop": "yase",
+    "caption": "八濑溪流两岸的深秋红叶",
+    "date": "2024-12-01",
+    "time": "15:51",
+    "videoFrame": true,
+    "small": "images/kyoto-autumn-2024/frame-20d1f63874fa-small.webp",
+    "large": "images/kyoto-autumn-2024/frame-20d1f63874fa-large.webp",
+    "mapCoordinates": [
+      35.064,
+      135.809
+    ],
+    "mapLocationType": "place",
+    "width": 2000,
+    "height": 1125
+  },
+  {
+    "id": "kyoto-autumn-2024-p-11366a6c1268",
+    "key": "20241129-kyoto-0333",
+    "stop": "yase",
+    "caption": "溪边铺满秋色的道路",
+    "date": "2024-12-01",
+    "time": "15:54",
+    "small": "images/kyoto-autumn-2024/p-11366a6c1268-small.webp",
+    "large": "images/kyoto-autumn-2024/p-11366a6c1268-large.webp",
+    "mapCoordinates": [
+      35.064,
+      135.809
+    ],
+    "mapLocationType": "place",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "kyoto-autumn-2024-p-d36f46867708",
+    "key": "20241129-kyoto-0352",
+    "stop": "yase",
+    "caption": "树荫下的深秋庭园",
+    "date": "2024-12-01",
+    "time": "16:10",
+    "small": "images/kyoto-autumn-2024/p-d36f46867708-small.webp",
+    "large": "images/kyoto-autumn-2024/p-d36f46867708-large.webp",
+    "mapCoordinates": [
+      35.064,
+      135.809
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "kyoto-autumn-2024-p-e733f3dec3a4",
+    "key": "20241129-kyoto-0362",
+    "stop": "yase",
+    "caption": "山间延伸的缆车轨道",
+    "date": "2024-12-01",
+    "time": "16:28",
+    "small": "images/kyoto-autumn-2024/p-e733f3dec3a4-small.webp",
+    "large": "images/kyoto-autumn-2024/p-e733f3dec3a4-large.webp",
+    "mapCoordinates": [
+      35.064,
+      135.809
+    ],
+    "mapLocationType": "place",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "kyoto-autumn-2024-p-82b140e84b3d",
+    "key": "20241129-kyoto-0372",
+    "stop": "yase",
+    "caption": "从山上望向远方",
+    "date": "2024-12-01",
+    "time": "16:51",
+    "small": "images/kyoto-autumn-2024/p-82b140e84b3d-small.webp",
+    "large": "images/kyoto-autumn-2024/p-82b140e84b3d-large.webp",
+    "mapCoordinates": [
+      35.064,
+      135.809
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "kyoto-autumn-2024-p-c19981a040fe",
+    "key": "20241129-kyoto-0488",
+    "stop": "kix",
+    "caption": "返程机窗外的蓝天",
+    "date": "2024-12-02",
+    "time": "09:47",
+    "small": "images/kyoto-autumn-2024/p-c19981a040fe-small.webp",
+    "large": "images/kyoto-autumn-2024/p-c19981a040fe-large.webp",
+    "locationLabel": "返程机窗外",
+    "width": 4096,
+    "height": 3072,
+    "inTransit": true
+  }
+]

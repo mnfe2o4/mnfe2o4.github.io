@@ -1,0 +1,68 @@
+{
+  "title": "安大略",
+  "english": "ONTARIO, CALIFORNIA",
+  "country": "美国",
+  "dateStart": "2025-11-25",
+  "dateEnd": "2025-11-25",
+  "intro": "购物街区与远处的雪山，记录安大略的一次短途外出。",
+  "id": "ontario-2025",
+  "timeZone": "America/Los_Angeles",
+  "region": "美国",
+  "transportLabel": "RTA 公交 · Uber",
+  "quote": "购物街区与远处的雪山，记录安大略的一次短途外出。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "mills",
+      "name": "Ontario Mills 购物区",
+      "english": "Ontario Mills 购物区",
+      "coordinates": [
+        34.073,
+        -117.554
+      ],
+      "note": ""
+    },
+    {
+      "id": "riverside-transit",
+      "name": "Riverside Downtown 公交中心",
+      "english": "Riverside Downtown 公交中心",
+      "coordinates": [
+        33.9822,
+        -117.3757
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-11-25",
+      "title": "安大略街区与雪山",
+      "summary": "在 Ontario Mills 周边逛街，远望棕榈树后的雪山。",
+      "stops": [
+        "riverside-transit",
+        "mills",
+        "riverside-transit"
+      ],
+      "transport": "RTA 公交＋Uber"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-map",
+  "coverPhoto": "20251125-ontario-0006",
+  "overviewCoordinates": [
+    34.073,
+    -117.554
+  ],
+  "dateLabel": "2025.11.25 — 11.25",
+  "mapFocus": [
+    [
+      34.058,
+      -117.574
+    ],
+    [
+      34.088,
+      -117.534
+    ]
+  ],
+  "mapTransportLabel": "交通路线"
+}

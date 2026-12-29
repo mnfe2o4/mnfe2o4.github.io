@@ -1,0 +1,332 @@
+{
+  "title": "旧金山与伯克利",
+  "english": "SAN FRANCISCO & BERKELEY",
+  "country": "美国",
+  "dateStart": "2025-10-23",
+  "dateEnd": "2025-10-27",
+  "intro": "乘海岸星光号北上，走过伯克利校园、旧金山街巷、金门大桥与海湾。",
+  "id": "san-francisco",
+  "timeZone": "America/Los_Angeles",
+  "region": "美国",
+  "transportLabel": "海岸星光号 · BART · 公交 · Uber · 步行",
+  "quote": "乘海岸星光号北上，走过伯克利校园、旧金山街巷、金门大桥与海湾。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "union",
+      "name": "洛杉矶联合车站",
+      "english": "Los Angeles Union Station",
+      "coordinates": [
+        34.056,
+        -118.237
+      ],
+      "note": ""
+    },
+    {
+      "id": "santa-barbara",
+      "name": "圣巴巴拉沿线",
+      "english": "Santa Barbara",
+      "coordinates": [
+        34.414,
+        -119.692
+      ],
+      "note": ""
+    },
+    {
+      "id": "coast",
+      "name": "加州中央海岸铁路沿线",
+      "english": "California Central Coast",
+      "coordinates": [
+        34.504,
+        -120.498
+      ],
+      "note": ""
+    },
+    {
+      "id": "emeryville",
+      "name": "埃默里维尔站",
+      "english": "Emeryville Station",
+      "coordinates": [
+        37.841,
+        -122.293
+      ],
+      "note": ""
+    },
+    {
+      "id": "berkeley",
+      "name": "加州大学伯克利分校",
+      "english": "University of California Berkeley",
+      "coordinates": [
+        37.872,
+        -122.259
+      ],
+      "note": ""
+    },
+    {
+      "id": "berkeley-bart",
+      "name": "伯克利市中心站",
+      "english": "Downtown Berkeley Station",
+      "coordinates": [
+        37.87,
+        -122.268
+      ],
+      "note": ""
+    },
+    {
+      "id": "union-square",
+      "name": "联合广场与市中心",
+      "english": "Union Square",
+      "coordinates": [
+        37.788,
+        -122.407
+      ],
+      "note": ""
+    },
+    {
+      "id": "chinatown",
+      "name": "旧金山唐人街",
+      "english": "San Francisco Chinatown",
+      "coordinates": [
+        37.794,
+        -122.407
+      ],
+      "note": ""
+    },
+    {
+      "id": "golden-gate",
+      "name": "金门大桥南侧",
+      "english": "Golden Gate Bridge",
+      "coordinates": [
+        37.809,
+        -122.477
+      ],
+      "note": ""
+    },
+    {
+      "id": "pier39",
+      "name": "39 号码头",
+      "english": "Pier 39",
+      "coordinates": [
+        37.809,
+        -122.41
+      ],
+      "note": ""
+    },
+    {
+      "id": "fisherman",
+      "name": "渔人码头",
+      "english": "Fishermans Wharf",
+      "coordinates": [
+        37.807,
+        -122.416
+      ],
+      "note": ""
+    },
+    {
+      "id": "lombard",
+      "name": "九曲花街",
+      "english": "Lombard Street",
+      "coordinates": [
+        37.802,
+        -122.418
+      ],
+      "note": ""
+    },
+    {
+      "id": "north-beach",
+      "name": "北滩街区",
+      "english": "North Beach",
+      "coordinates": [
+        37.801,
+        -122.41
+      ],
+      "note": ""
+    },
+    {
+      "id": "twin-peaks",
+      "name": "双子峰",
+      "english": "Twin Peaks",
+      "coordinates": [
+        37.754,
+        -122.447
+      ],
+      "note": ""
+    },
+    {
+      "id": "sfo",
+      "name": "旧金山机场",
+      "english": "San Francisco International Airport",
+      "coordinates": [
+        37.621,
+        -122.379
+      ],
+      "note": ""
+    },
+    {
+      "id": "ont",
+      "name": "安大略机场",
+      "english": "Ontario International Airport",
+      "coordinates": [
+        34.056,
+        -117.601
+      ],
+      "note": ""
+    },
+    {
+      "id": "powell",
+      "name": "Powell Street 站",
+      "english": "Powell Street 站",
+      "coordinates": [
+        37.7845,
+        -122.4079
+      ],
+      "note": ""
+    },
+    {
+      "id": "van-ness-north",
+      "name": "Van Ness / North Point",
+      "english": "Van Ness / North Point",
+      "coordinates": [
+        37.8054,
+        -122.4255
+      ],
+      "note": ""
+    },
+    {
+      "id": "golden-gate-plaza",
+      "name": "金门大桥游客广场",
+      "english": "金门大桥游客广场",
+      "coordinates": [
+        37.8077,
+        -122.475
+      ],
+      "note": ""
+    },
+    {
+      "id": "christie-pacific",
+      "name": "Christie Av & Pacific Park Plaza",
+      "coordinates": [
+        37.8426517,
+        -122.2955083
+      ],
+      "note": "AC Transit 7 路上车站。",
+      "english": ""
+    },
+    {
+      "id": "shattuck-allston",
+      "name": "Shattuck Av & Allston Way",
+      "coordinates": [
+        37.8698798,
+        -122.2678017
+      ],
+      "note": "下车后步行去伯克利校园。",
+      "english": ""
+    },
+    {
+      "id": "sfo-bart",
+      "name": "旧金山机场 BART 站",
+      "coordinates": [
+        37.615921,
+        -122.392669
+      ],
+      "note": "换乘机场 AirTrain。",
+      "english": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-10-23",
+      "title": "海岸星光号",
+      "summary": "从洛杉矶联合车站乘海岸星光号北上，经圣巴巴拉与加州中央海岸，夜间抵达埃默里维尔。",
+      "stops": [
+        "union",
+        "santa-barbara",
+        "coast",
+        "emeryville"
+      ],
+      "transport": "Amtrak Coast Starlight"
+    },
+    {
+      "date": "2025-10-24",
+      "title": "伯克利校园",
+      "summary": "从 Christie Av & Pacific Park Plaza 搭 AC Transit 7 路，在 Shattuck Av & Allston Way 下车后步行去伯克利校园，走过钟楼、广场、图书馆与物理楼。",
+      "stops": [
+        "christie-pacific",
+        "shattuck-allston",
+        "berkeley"
+      ],
+      "transport": "AC Transit 7 路＋步行"
+    },
+    {
+      "date": "2025-10-25",
+      "title": "旧金山市中心 · 唐人街",
+      "summary": "从伯克利一侧进入旧金山市中心，穿过起伏的街道，沿唐人街走到夜色中的联合广场。",
+      "stops": [
+        "berkeley-bart",
+        "powell",
+        "union-square",
+        "chinatown",
+        "union-square"
+      ],
+      "transport": "BART 红线＋步行"
+    },
+    {
+      "date": "2025-10-26",
+      "title": "金门大桥 · 海港 · 双子峰",
+      "summary": "上午到金门大桥南侧，随后走过39号码头、渔人码头、九曲花街与北滩，傍晚在双子峰俯瞰城市。随后乘 Uber 回 Union Square 一带。",
+      "stops": [
+        "van-ness-north",
+        "golden-gate-plaza",
+        "golden-gate",
+        "golden-gate-plaza",
+        "fisherman",
+        "pier39",
+        "fisherman",
+        "lombard",
+        "north-beach",
+        "twin-peaks",
+        "union-square"
+      ],
+      "transport": "Muni 28 路＋Uber＋步行"
+    },
+    {
+      "date": "2025-10-27",
+      "title": "机场 · 返程",
+      "summary": "从 Powell Street 站乘 BART 黄线到旧金山机场，再搭机场 AirTrain，随后飞回南加州。",
+      "stops": [
+        "union-square",
+        "powell",
+        "sfo-bart",
+        "sfo",
+        "ont"
+      ],
+      "transport": "BART 黄线＋AirTrain＋航班"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-map",
+  "coverPhoto": "20251023-san-francisco-0200",
+  "overviewCoordinates": [
+    37.78,
+    -122.42
+  ],
+  "dateLabel": "2025.10.23 — 10.27",
+  "mapFocus": [
+    [
+      37.739,
+      -122.497
+    ],
+    [
+      37.887,
+      -122.239
+    ]
+  ],
+  "mapTransportLabel": "交通路线",
+  "essays": [
+    {
+      "id": "essay-07",
+      "title": "SAN FRANCISCO",
+      "file": "essay.md"
+    }
+  ]
+}

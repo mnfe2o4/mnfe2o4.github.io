@@ -1,0 +1,101 @@
+{
+  "brand": "MNFE2O4",
+  "year": 2026,
+  "github": "https://github.com/mnfe2o4",
+  "email": "jiaydeng@163.com",
+  "nav": [
+    [
+      "home",
+      "首页",
+      "index.html"
+    ],
+    [
+      "works",
+      "文章与项目",
+      "index.html#works"
+    ],
+    [
+      "about",
+      "关于我",
+      "about.html"
+    ],
+    [
+      "current",
+      "学习进度",
+      "index.html#current"
+    ],
+    [
+      "travel",
+      "旅行手记",
+      "travel/index.html"
+    ],
+    [
+      "contact",
+      "联系方式",
+      "index.html#contact"
+    ]
+  ],
+  "picks": [
+    {
+      "id": "yellowstone",
+      "photo": "Y425",
+      "title": "黄石公园：河谷、热泉与星空",
+      "alt": "从步道高处俯瞰黄石大棱镜温泉",
+      "summary": "2025 年 9 月，从盐湖城自驾往返，沿着四天的路线回看自然中的记忆。",
+      "caption": "黄石公园 · 大棱镜温泉"
+    },
+    {
+      "id": "vancouver",
+      "photo": "V360",
+      "title": "温哥华：秋色、海湾与骑行",
+      "alt": "温哥华海湾旁的红叶与加拿大雁",
+      "summary": "2025 年 10 月，乘公交去北岸，坐 SeaBus 回来，再沿史丹利公园骑上一圈。",
+      "caption": "温哥华 · 秋日的海湾"
+    }
+  ],
+  "markdownMirrors": [
+    "actuarial",
+    "slay_the_spire",
+    "statistics"
+  ],
+  "highlights": {
+    "monte_carlo": {
+      "title": "样本更多，积分就一定更准吗？",
+      "status": "原始数据已复算",
+      "method": "我用 Python 比较均匀采样与三种高斯重要性采样，加入精确采样作对照，分析 4,640 条估计与真值 π 的偏差。",
+      "finding": "固定积分区域时，增加样本能降低波动，却消不掉截断偏差。",
+      "next": "更换随机种子，检查误差排名是否稳定。",
+      "links": [
+        [
+          "uniform",
+          "截断误差"
+        ],
+        [
+          "gaussian",
+          "对比表"
+        ],
+        [
+          "reproduce",
+          "复现步骤"
+        ]
+      ]
+    },
+    "slay_the_spire": {
+      "title": "一张卡牌的格挡值多少伤害？",
+      "status": "模型初稿 · 算例已复核",
+      "method": "我把《杀戮尖塔》的攻击、格挡与特殊效果换算成等效伤害，再按能量消耗比较 8 张牌。",
+      "finding": "按文中的系数，铁斩波和双重打击每点能量都值 10，但前者有一半来自格挡。",
+      "next": "用不同战斗场景检验格挡系数。",
+      "links": [
+        [
+          "section-2-3-1",
+          "8 张牌的计算表"
+        ],
+        [
+          "section-2-3-2",
+          "模型局限"
+        ]
+      ]
+    }
+  }
+}

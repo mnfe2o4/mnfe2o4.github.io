@@ -1,0 +1,156 @@
+[
+  {
+    "id": "dc-riverside-in",
+    "date": "2025-12-12",
+    "mode": "train",
+    "service": "Metrolink · Riverside Line",
+    "note": "途经 Ontario–East，照片时间与站牌 407 次的时刻相符。",
+    "inferred": false,
+    "from": "riverside-station",
+    "to": "union"
+  },
+  {
+    "id": "dc-lax-flyaway",
+    "date": "2025-12-12",
+    "mode": "bus",
+    "service": "FlyAway",
+    "note": "",
+    "inferred": false,
+    "from": "union",
+    "to": "lax"
+  },
+  {
+    "flight": "2025-12-12-as6",
+    "from": "lax",
+    "to": "dca"
+  },
+  {
+    "id": "dca-metro-city",
+    "date": "2025-12-12",
+    "from": "dca-metro",
+    "to": "lenfant",
+    "mode": "train",
+    "service": "WMATA Metro · Yellow Line",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "dc-iad-silver",
+    "date": "2025-12-13",
+    "from": "foggy-bottom",
+    "to": "iad-metro",
+    "mode": "train",
+    "service": "Silver Line（上车站未记下）",
+    "note": "从沿途站 Foggy Bottom–GWU 起展示银线走向。",
+    "inferred": true
+  },
+  {
+    "flight": "2025-12-13-ua1606",
+    "from": "iad",
+    "to": "ewr"
+  },
+  {
+    "id": "ewr-arrival-p3",
+    "date": "2025-12-13",
+    "mode": "train",
+    "service": "AirTrain → P3",
+    "note": "",
+    "inferred": false,
+    "from": "ewr",
+    "to": "ewr-p3"
+  },
+  {
+    "id": "ewr-airtrain-link",
+    "date": "2025-12-14",
+    "from": "ewr",
+    "to": "ewr-rail",
+    "mode": "train",
+    "service": "AirTrain Newark",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "njtransit-newyork-penn",
+    "date": "2025-12-14",
+    "from": "ewr-rail",
+    "to": "ny-penn",
+    "mode": "train",
+    "service": "NJ TRANSIT · Northeast Corridor / North Jersey Coast 共线区间",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "penn-southferry-subway",
+    "date": "2025-12-14",
+    "from": "ny-penn",
+    "to": "south-ferry",
+    "mode": "train",
+    "service": "纽约地铁（分两程，线号未记下）",
+    "note": "中途曾离站，再次搭地铁到 South Ferry。",
+    "inferred": true
+  },
+  {
+    "id": "battery-liberty-ferry",
+    "date": "2025-12-14",
+    "from": "battery",
+    "to": "liberty",
+    "mode": "ferry",
+    "service": "自由女神像轮渡",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "ny-er-dumbo-wall",
+    "date": "2025-12-15",
+    "from": "dumbo-fulton-ferry",
+    "to": "wall-street-pier-11",
+    "mode": "ferry",
+    "service": "NYC Ferry East River",
+    "note": ""
+  },
+  {
+    "id": "wall-met-subway",
+    "date": "2025-12-15",
+    "from": "wall-street-subway",
+    "to": "86-lex",
+    "mode": "train",
+    "service": "纽约地铁 4 线",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "hudson-grandcentral-7",
+    "date": "2025-12-16",
+    "from": "hudson-7",
+    "to": "grand-central-subway",
+    "mode": "train",
+    "service": "纽约地铁 7 线",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "manhattan-jamaica-subway",
+    "date": "2025-12-17",
+    "from": "seventh-53",
+    "to": "sutphin",
+    "mode": "train",
+    "service": "纽约地铁 E 线",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "jamaica-jfk-airtrain",
+    "date": "2025-12-17",
+    "from": "jamaica-airtrain",
+    "to": "jfk",
+    "mode": "train",
+    "service": "AirTrain JFK · Jamaica 线",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "flight": "2025-12-17-lh411",
+    "from": "jfk",
+    "to": "airport-muc"
+  }
+]

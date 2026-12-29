@@ -1,0 +1,39 @@
+[
+  {
+    "id": "hz-g1373",
+    "date": "2023-08-10",
+    "from": "shanghai-hongqiao",
+    "to": "hangzhou-east",
+    "mode": "train",
+    "service": "G1373",
+    "note": ""
+  },
+  {
+    "id": "hangzhou-suzhou-rail",
+    "date": "2023-08-11",
+    "from": "hangzhou-east",
+    "to": "suzhou-station",
+    "mode": "train",
+    "service": "G7314",
+    "note": ""
+  },
+  {
+    "id": "sz-metro-4-pangjin",
+    "date": "2023-08-11",
+    "mode": "train",
+    "service": "苏州地铁 4 号线",
+    "note": "",
+    "inferred": false,
+    "from": "suzhou-station",
+    "to": "pangjin-road"
+  },
+  {
+    "id": "sz-g7263",
+    "date": "2023-08-13",
+    "from": "suzhou-station",
+    "to": "shanghai-station",
+    "mode": "train",
+    "service": "G7263",
+    "note": ""
+  }
+]

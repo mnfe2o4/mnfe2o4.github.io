@@ -1,0 +1,40 @@
+[
+  {
+    "flight": "2025-07-21-mu5117",
+    "from": "airport-sha",
+    "to": "airport-pek"
+  },
+  {
+    "id": "beijing-pek-metro",
+    "date": "2025-07-21",
+    "from": "airport-pek",
+    "to": "sanyuanqiao",
+    "mode": "train",
+    "service": "首都机场线 · T2 → 三元桥",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "bj-yuanming-pinganli",
+    "date": "2025-07-23",
+    "from": "yuanmingyuan-metro",
+    "to": "pinganli-metro",
+    "mode": "train",
+    "service": "地铁 4 号线 → 平安里换 6 号线",
+    "note": ""
+  },
+  {
+    "id": "beijing-daxing-metro",
+    "date": "2025-07-24",
+    "from": "huguo",
+    "to": "pkx",
+    "mode": "train",
+    "service": "地铁 19 号线 → 大兴机场线",
+    "note": ""
+  },
+  {
+    "flight": "2025-07-24-cz8885",
+    "from": "pkx",
+    "to": "airport-sha"
+  }
+]

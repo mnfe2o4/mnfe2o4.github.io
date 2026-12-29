@@ -1,0 +1,245 @@
+{
+  "title": "重庆 · 成都 · 都江堰",
+  "english": "CHONGQING & CHENGDU",
+  "country": "中国",
+  "dateStart": "2023-07-22",
+  "dateEnd": "2023-07-26",
+  "intro": "两江边的山城、成都的夜色，以及都江堰的江水与青山。",
+  "id": "chongqing-chengdu-2023",
+  "timeZone": "Asia/Shanghai",
+  "region": "中国",
+  "transportLabel": "航班 · 铁路 · 地铁",
+  "quote": "两江边的山城、成都的夜色，以及都江堰的江水与青山。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "cq-river",
+      "name": "重庆两江沿岸",
+      "english": "Chongqing riverside",
+      "coordinates": [
+        29.568,
+        106.584
+      ],
+      "note": ""
+    },
+    {
+      "id": "cq-city",
+      "name": "重庆山城街巷",
+      "english": "重庆山城街巷",
+      "coordinates": [
+        29.563,
+        106.578
+      ],
+      "note": ""
+    },
+    {
+      "id": "liziba",
+      "name": "李子坝与嘉陵江沿线",
+      "english": "Liziba / Jialing River",
+      "coordinates": [
+        29.557,
+        106.534
+      ],
+      "note": ""
+    },
+    {
+      "id": "cq-north",
+      "name": "重庆北站",
+      "english": "重庆北站",
+      "coordinates": [
+        29.615,
+        106.547
+      ],
+      "note": ""
+    },
+    {
+      "id": "chengdu",
+      "name": "成都市区",
+      "english": "成都市区",
+      "coordinates": [
+        30.662,
+        104.074
+      ],
+      "note": ""
+    },
+    {
+      "id": "jinjiang",
+      "name": "锦江与安顺廊桥",
+      "english": "锦江与安顺廊桥",
+      "coordinates": [
+        30.646,
+        104.081
+      ],
+      "note": ""
+    },
+    {
+      "id": "dujiangyan",
+      "name": "都江堰",
+      "english": "都江堰",
+      "coordinates": [
+        31.005,
+        103.607
+      ],
+      "note": ""
+    },
+    {
+      "id": "wuhou",
+      "name": "武侯祠与锦里",
+      "english": "武侯祠与锦里",
+      "coordinates": [
+        30.645,
+        104.049
+      ],
+      "note": ""
+    },
+    {
+      "id": "sha",
+      "name": "上海虹桥机场",
+      "english": "Shanghai Hongqiao Airport",
+      "coordinates": [
+        31.198,
+        121.336
+      ],
+      "note": ""
+    },
+    {
+      "id": "ckg",
+      "name": "重庆江北机场",
+      "english": "Chongqing Jiangbei Airport",
+      "coordinates": [
+        29.72,
+        106.642
+      ],
+      "note": ""
+    },
+    {
+      "id": "ctu",
+      "name": "成都双流机场",
+      "english": "Chengdu Shuangliu Airport",
+      "coordinates": [
+        30.567,
+        103.946
+      ],
+      "note": ""
+    },
+    {
+      "id": "pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong Airport",
+      "coordinates": [
+        31.145,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "chengdu-east",
+      "name": "成都东站",
+      "coordinates": [
+        30.6312977,
+        104.1389215
+      ],
+      "note": "",
+      "english": "Chengdu East Railway Station"
+    },
+    {
+      "id": "xipu",
+      "name": "犀浦站",
+      "coordinates": [
+        30.7612369,
+        103.9686662
+      ],
+      "note": "",
+      "english": "Xipu Railway Station"
+    },
+    {
+      "id": "lidui",
+      "name": "离堆公园站",
+      "coordinates": [
+        30.9962148,
+        103.6215556
+      ],
+      "note": "",
+      "english": "Lidui Park Railway Station"
+    }
+  ],
+  "days": [
+    {
+      "date": "2023-07-22",
+      "title": "抵达重庆 · 两江夜色",
+      "summary": "从上海飞抵重庆，搭轨道交通过江到渝中，傍晚沿两江散步。",
+      "stops": [
+        "sha",
+        "ckg",
+        "cq-river",
+        "cq-city"
+      ],
+      "transport": "航班、地铁、步行"
+    },
+    {
+      "date": "2023-07-23",
+      "title": "李子坝 · 嘉陵江",
+      "summary": "沿嘉陵江边走过重庆的高低街道与轨道交通沿线。",
+      "stops": [
+        "liziba",
+        "cq-river"
+      ],
+      "transport": "地铁、步行"
+    },
+    {
+      "date": "2023-07-24",
+      "title": "重庆 · 成都 · 锦江",
+      "summary": "从重庆北乘 G8628 到成都东站，换乘 2 号线去春熙路，晚上沿锦江散步。",
+      "stops": [
+        "cq-north",
+        "chengdu-east",
+        "chengdu",
+        "jinjiang"
+      ],
+      "transport": "铁路、地铁、步行"
+    },
+    {
+      "date": "2023-07-25",
+      "title": "都江堰",
+      "summary": "上午乘地铁到犀浦，午间沿公路前往都江堰。逛过江边栈道与古建筑，傍晚从离堆公园站乘车回犀浦。",
+      "stops": [
+        "chengdu",
+        "xipu",
+        "dujiangyan",
+        "lidui",
+        "xipu"
+      ],
+      "transport": "地铁、公路、铁路、步行"
+    },
+    {
+      "date": "2023-07-26",
+      "title": "武侯祠 · 上海返程",
+      "summary": "上午走过武侯祠与锦里。下午乘 3 号线到太平园，换 10 号线到双流机场，飞回上海。",
+      "stops": [
+        "wuhou",
+        "ctu",
+        "pvg"
+      ],
+      "transport": "地铁、航班"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20230722-sichuan-chongqing-0341",
+  "overviewCoordinates": [
+    29.568,
+    106.584
+  ],
+  "dateLabel": "2023.07.22 — 07.26",
+  "mapFocus": [
+    [
+      29.541999999999998,
+      103.587
+    ],
+    [
+      31.02,
+      106.604
+    ]
+  ],
+  "mapTransportLabel": "航班 · 铁路 · 地铁"
+}

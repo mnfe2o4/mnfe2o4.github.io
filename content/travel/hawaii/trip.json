@@ -1,0 +1,405 @@
+{
+  "title": "夏威夷",
+  "english": "HAWAIʻI",
+  "country": "美国",
+  "dateStart": "2025-11-27",
+  "dateEnd": "2025-12-02",
+  "intro": "欧胡岛的海滩、菠萝园、珍珠港与珊瑚礁，及钻石山与山谷里的寺院。",
+  "id": "hawaii",
+  "timeZone": "Pacific/Honolulu",
+  "region": "美国",
+  "transportLabel": "航班 · TheBus · 自驾 · Uber · 步行",
+  "quote": "欧胡岛的海滩、菠萝园、珍珠港与珊瑚礁，及钻石山与山谷里的寺院。",
+  "dateNote": "欧胡岛停留：11月27日—12月1日；12月2日清晨抵达洛杉矶。",
+  "stops": [
+    {
+      "id": "lax",
+      "name": "洛杉矶机场",
+      "english": "Los Angeles International Airport",
+      "coordinates": [
+        33.943,
+        -118.408
+      ],
+      "note": ""
+    },
+    {
+      "id": "hnl",
+      "name": "檀香山机场",
+      "english": "Daniel K Inouye International Airport",
+      "coordinates": [
+        21.325,
+        -157.922
+      ],
+      "note": ""
+    },
+    {
+      "id": "waikiki",
+      "name": "威基基海滩",
+      "english": "Waikiki Beach",
+      "coordinates": [
+        21.276,
+        -157.827
+      ],
+      "note": ""
+    },
+    {
+      "id": "dole",
+      "name": "都乐菠萝园",
+      "english": "Dole Plantation",
+      "coordinates": [
+        21.527,
+        -158.037
+      ],
+      "note": ""
+    },
+    {
+      "id": "haleiwa",
+      "name": "哈雷瓦海滨",
+      "english": "Haleiwa waterfront",
+      "coordinates": [
+        21.59,
+        -158.113
+      ],
+      "note": ""
+    },
+    {
+      "id": "north-shore",
+      "name": "欧胡岛北岸",
+      "english": "Oahu North Shore",
+      "coordinates": [
+        21.651,
+        -158.061
+      ],
+      "note": ""
+    },
+    {
+      "id": "kahala",
+      "name": "钻石山沿海道路",
+      "english": "Diamond Head coastal road",
+      "coordinates": [
+        21.264,
+        -157.8
+      ],
+      "note": ""
+    },
+    {
+      "id": "pearl",
+      "name": "珍珠港国家纪念地",
+      "english": "Pearl Harbor National Memorial",
+      "coordinates": [
+        21.367,
+        -157.939
+      ],
+      "note": ""
+    },
+    {
+      "id": "missouri",
+      "name": "密苏里号战列舰",
+      "english": "Battleship Missouri Memorial",
+      "coordinates": [
+        21.362,
+        -157.953
+      ],
+      "note": ""
+    },
+    {
+      "id": "lagoon",
+      "name": "威基基海滨泻湖",
+      "english": "Waikiki Lagoon",
+      "coordinates": [
+        21.282,
+        -157.839
+      ],
+      "note": ""
+    },
+    {
+      "id": "hanauma",
+      "name": "恐龙湾",
+      "english": "Hanauma Bay",
+      "coordinates": [
+        21.272,
+        -157.697
+      ],
+      "note": ""
+    },
+    {
+      "id": "diamond",
+      "name": "钻石山",
+      "english": "Diamond Head",
+      "coordinates": [
+        21.26,
+        -157.812
+      ],
+      "note": ""
+    },
+    {
+      "id": "cathedral",
+      "name": "和平圣母大教堂一带",
+      "english": "Cathedral Basilica of Our Lady of Peace",
+      "coordinates": [
+        21.311,
+        -157.862
+      ],
+      "note": ""
+    },
+    {
+      "id": "iolani",
+      "name": "伊奥拉尼宫",
+      "english": "Iolani Palace",
+      "coordinates": [
+        21.306,
+        -157.859
+      ],
+      "note": ""
+    },
+    {
+      "id": "honolulu",
+      "name": "檀香山市区",
+      "english": "Honolulu",
+      "coordinates": [
+        21.307,
+        -157.858
+      ],
+      "note": ""
+    },
+    {
+      "id": "byodo",
+      "name": "平等院与寺庙谷",
+      "english": "Byodo In Temple Valley of the Temples",
+      "coordinates": [
+        21.431,
+        -157.832
+      ],
+      "note": ""
+    },
+    {
+      "id": "hnl-station",
+      "name": "Lelepaua Airport 巴士站",
+      "english": "Lelepaua Airport 巴士站",
+      "coordinates": [
+        21.334317,
+        -157.920808
+      ],
+      "note": ""
+    },
+    {
+      "id": "laniakea",
+      "name": "Laniakea Beach",
+      "english": "Laniakea Beach",
+      "coordinates": [
+        21.6187,
+        -158.0857
+      ],
+      "note": ""
+    },
+    {
+      "id": "waikiki-east",
+      "name": "威基基东侧公交站",
+      "english": "威基基东侧公交站",
+      "coordinates": [
+        21.2725,
+        -157.821
+      ],
+      "note": ""
+    },
+    {
+      "id": "diamond-entrance",
+      "name": "钻石山火山口内步道起点附近",
+      "english": "Diamond Head Summit Trail",
+      "coordinates": [
+        21.265,
+        -157.807
+      ],
+      "note": "步道起点附近的概略位置，车辆上下客点未记下。"
+    },
+    {
+      "id": "byodo-road",
+      "name": "Kahekili Highway / Hui Iwa",
+      "english": "Kahekili Highway / Hui Iwa",
+      "coordinates": [
+        21.4318,
+        -157.8298
+      ],
+      "note": ""
+    },
+    {
+      "id": "ala-moana-kona",
+      "name": "Ala Moana Center · Kona Street 巴士站",
+      "english": "",
+      "coordinates": [
+        21.292668,
+        -157.844123
+      ],
+      "note": ""
+    },
+    {
+      "id": "hui-iwa-kahekili",
+      "name": "Temple Valley 商场附近",
+      "english": "Hui Iwa Street / Kahekili Highway",
+      "coordinates": [
+        21.4356,
+        -157.826
+      ],
+      "note": "65 路接续地点，具体上下车站为示意。"
+    },
+    {
+      "id": "kona-coffee",
+      "name": "Kona Coffee Purveyors",
+      "english": "",
+      "coordinates": [
+        21.27909,
+        -157.82565
+      ],
+      "note": "早餐"
+    },
+    {
+      "id": "marugame-waikiki",
+      "name": "Marugame Udon · Waikiki",
+      "english": "",
+      "coordinates": [
+        21.27954,
+        -157.82618
+      ],
+      "note": "晚餐"
+    },
+    {
+      "id": "union",
+      "name": "洛杉矶联合车站",
+      "english": "Los Angeles Union Station",
+      "coordinates": [
+        34.0561,
+        -118.2365
+      ],
+      "note": "FlyAway 与 Metrolink 换乘。"
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-11-27",
+      "title": "抵达欧胡岛 · 威基基",
+      "summary": "抵达檀香山，在威基基的海边看日落，夜间走过热闹的街道。",
+      "stops": [
+        "lax",
+        "hnl",
+        "waikiki"
+      ],
+      "transport": "航班＋TheBus＋步行"
+    },
+    {
+      "date": "2025-11-28",
+      "title": "菠萝园 · 北岸",
+      "summary": "自驾先到都乐菠萝园，再去哈雷瓦、Laniakea Beach 与北岸；傍晚返回钻石山沿海道路。",
+      "stops": [
+        "waikiki",
+        "dole",
+        "haleiwa",
+        "laniakea",
+        "north-shore",
+        "kahala"
+      ],
+      "transport": "自驾＋步行"
+    },
+    {
+      "date": "2025-11-29",
+      "title": "珍珠港 · 密苏里号",
+      "summary": "从威基基打车往返珍珠港，在纪念地参观后先回住处，再步行到海滨泻湖，晚上在 Marugame Udon 吃乌冬面。",
+      "stops": [
+        "waikiki",
+        "pearl",
+        "missouri",
+        "pearl",
+        "waikiki",
+        "lagoon",
+        "marugame-waikiki"
+      ],
+      "transport": "Uber＋园区接驳＋步行"
+    },
+    {
+      "date": "2025-11-30",
+      "title": "恐龙湾 · 钻石山",
+      "summary": "打车往返恐龙湾和钻石山。钻石山回来后先回住处，再搭 2 路到市中心。晚间买了 Foodland Farms 的 Poke。",
+      "stops": [
+        "waikiki",
+        "hanauma",
+        "waikiki",
+        "diamond-entrance",
+        "diamond",
+        "diamond-entrance",
+        "waikiki",
+        "cathedral",
+        "iolani",
+        "ala-moana-kona"
+      ],
+      "transport": "Uber＋TheBus＋步行"
+    },
+    {
+      "date": "2025-12-01",
+      "title": "檀香山 · 平等院",
+      "summary": "在 Kona Coffee Purveyors 吃过早餐，上午去檀香山市中心，再回威基基。经 Ala Moana Center 换 65 路往返平等院，回住处后搭 W 线去机场，乘 HA804 返程。",
+      "stops": [
+        "kona-coffee",
+        "honolulu",
+        "waikiki",
+        "ala-moana-kona",
+        "hui-iwa-kahekili",
+        "byodo",
+        "hui-iwa-kahekili",
+        "ala-moana-kona",
+        "waikiki",
+        "hnl-station",
+        "hnl",
+        "lax"
+      ],
+      "transport": "TheBus＋步行＋航班"
+    },
+    {
+      "date": "2025-12-02",
+      "title": "抵达洛杉矶",
+      "summary": "清晨抵达洛杉矶机场，随后经高速公路进入市区，到达洛杉矶联合车站。",
+      "stops": [
+        "lax",
+        "union"
+      ],
+      "transport": "航班＋公路接续"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TheBus · 65 路及 Temple Valley 商场接续",
+      "url": "https://apps.thebus.org/transitinfo/KalOperRoute/Route%2060%2065%201-3-23.pdf#page=5"
+    },
+    {
+      "title": "TheBus · 65 路时刻表",
+      "url": "https://www.thebus.org/Route/Timetables/Rt65_new.pdf"
+    },
+    {
+      "title": "夏威夷州立公园 · 钻石山登顶步道",
+      "url": "https://dlnr.hawaii.gov/dsp/hiking/Oahu/diamond-head-summit-trail/"
+    }
+  ],
+  "offlineRegion": "offline-hawaii",
+  "coverPhoto": "20251127-hawaii-0197",
+  "overviewCoordinates": [
+    21.3,
+    -157.85
+  ],
+  "dateLabel": "2025.11.27 — 12.02",
+  "mapFocus": [
+    [
+      21.245,
+      -158.133
+    ],
+    [
+      21.666,
+      -157.677
+    ]
+  ],
+  "mapTransportLabel": "交通路线",
+  "essays": [
+    {
+      "id": "essay-05",
+      "title": "HAWAIʻI",
+      "file": "essay.md"
+    }
+  ]
+}

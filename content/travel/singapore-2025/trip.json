@@ -1,0 +1,429 @@
+{
+  "title": "新加坡",
+  "english": "SINGAPORE",
+  "country": "新加坡",
+  "dateStart": "2025-02-08",
+  "dateEnd": "2025-02-12",
+  "intro": "从星耀樟宜与牛车水，到动物园、圣淘沙和滨海湾的夜景。",
+  "id": "singapore-2025",
+  "timeZone": "Asia/Singapore",
+  "region": "新加坡",
+  "transportLabel": "航班 · 地铁 · 圣淘沙捷运 · 步行",
+  "quote": "从星耀樟宜与牛车水，到动物园、圣淘沙和滨海湾的夜景。",
+  "dateNote": "",
+  "stops": [
+    {
+      "id": "jewel",
+      "name": "星耀樟宜",
+      "english": "Jewel Changi Airport",
+      "coordinates": [
+        1.36,
+        103.989
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "chinatown",
+      "name": "牛车水",
+      "english": "Chinatown",
+      "coordinates": [
+        1.283,
+        103.844
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "boat-quay",
+      "name": "驳船码头与加文纳桥",
+      "english": "Boat Quay / Cavenagh Bridge",
+      "coordinates": [
+        1.287,
+        103.852
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "merlion",
+      "name": "鱼尾狮公园",
+      "english": "Merlion Park",
+      "coordinates": [
+        1.287,
+        103.855
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "clarke",
+      "name": "克拉码头",
+      "english": "Clarke Quay",
+      "coordinates": [
+        1.289,
+        103.846
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "marina",
+      "name": "滨海湾北岸",
+      "english": "Marina Bay · North Shore",
+      "coordinates": [
+        1.29,
+        103.856
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": "在滨海湾北岸一带看烟花。"
+    },
+    {
+      "id": "old-police",
+      "name": "旧禧街警察局",
+      "english": "Old Hill Street Police Station",
+      "coordinates": [
+        1.291,
+        103.849
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "smu",
+      "name": "新加坡管理大学",
+      "english": "Singapore Management University",
+      "coordinates": [
+        1.297,
+        103.85
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "museum",
+      "name": "国家博物馆与福康宁周边",
+      "english": "National Museum / Fort Canning",
+      "coordinates": [
+        1.296,
+        103.848
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "nus",
+      "name": "新加坡国立大学",
+      "english": "National University of Singapore",
+      "coordinates": [
+        1.296,
+        103.776
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "zoo",
+      "name": "新加坡动物园",
+      "english": "Singapore Zoo",
+      "coordinates": [
+        1.405,
+        103.79
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "orchard",
+      "name": "乌节路",
+      "english": "Orchard Road",
+      "coordinates": [
+        1.305,
+        103.832
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "sea",
+      "name": "圣淘沙水族馆",
+      "english": "S.E.A. Aquarium",
+      "coordinates": [
+        1.258,
+        103.82
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "palawan",
+      "name": "巴拉湾海滩",
+      "english": "Palawan Beach",
+      "coordinates": [
+        1.249,
+        103.822
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "gardens",
+      "name": "滨海湾花园",
+      "english": "Gardens by the Bay",
+      "coordinates": [
+        1.282,
+        103.864
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "helix",
+      "name": "螺旋桥",
+      "english": "Helix Bridge",
+      "coordinates": [
+        1.286,
+        103.861
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "flyer",
+      "name": "新加坡摩天观景轮",
+      "english": "Singapore Flyer",
+      "coordinates": [
+        1.289,
+        103.863
+      ],
+      "coordinatePrecision": "public-place-area",
+      "note": ""
+    },
+    {
+      "id": "airport-pvg",
+      "name": "上海浦东机场",
+      "english": "Shanghai Pudong International Airport · PVG",
+      "coordinates": [
+        31.1434,
+        121.805
+      ],
+      "note": ""
+    },
+    {
+      "id": "changi-mrt",
+      "name": "樟宜机场地铁站",
+      "coordinates": [
+        1.357573,
+        103.9885325
+      ],
+      "note": "",
+      "english": "Changi Airport"
+    },
+    {
+      "id": "kent-ridge",
+      "name": "肯特岗地铁站",
+      "coordinates": [
+        1.2932797,
+        103.7846807
+      ],
+      "note": "",
+      "english": "Kent Ridge"
+    },
+    {
+      "id": "harbourfront",
+      "name": "港湾站",
+      "coordinates": [
+        1.265362,
+        103.8215518
+      ],
+      "note": "",
+      "english": "HarbourFront"
+    },
+    {
+      "id": "beach-station",
+      "name": "海滩站",
+      "coordinates": [
+        1.2512942,
+        103.8177659
+      ],
+      "note": "",
+      "english": "Beach"
+    },
+    {
+      "id": "vivo-station",
+      "name": "怡丰城站",
+      "coordinates": [
+        1.265099,
+        103.8223324
+      ],
+      "note": "",
+      "english": "VivoCity"
+    },
+    {
+      "id": "bugis-mrt",
+      "name": "武吉士站",
+      "english": "Bugis MRT",
+      "coordinates": [
+        1.3006,
+        103.8557
+      ],
+      "note": "东西线与滨海市区线换乘站。"
+    },
+    {
+      "id": "khatib-mrt",
+      "name": "卡迪地铁站",
+      "english": "Khatib MRT",
+      "coordinates": [
+        1.41736,
+        103.83302
+      ],
+      "note": ""
+    },
+    {
+      "id": "orchard-mrt",
+      "name": "乌节地铁站",
+      "english": "Orchard MRT",
+      "coordinates": [
+        1.30385,
+        103.83185
+      ],
+      "note": ""
+    },
+    {
+      "id": "changi-t4",
+      "name": "樟宜机场 T4",
+      "english": "Changi Airport Terminal 4",
+      "coordinates": [
+        1.33794,
+        103.98391
+      ],
+      "note": ""
+    },
+    {
+      "id": "bishan-mrt",
+      "name": "碧山站",
+      "english": "Bishan",
+      "coordinates": [
+        1.351,
+        103.848
+      ],
+      "note": ""
+    },
+    {
+      "id": "caldecott-mrt",
+      "name": "加利谷站",
+      "english": "Caldecott",
+      "coordinates": [
+        1.337,
+        103.839
+      ],
+      "note": ""
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-02-08",
+      "title": "星耀樟宜 · 新加坡河 · 滨海湾",
+      "summary": "抵达后先逛星耀樟宜。晚上逛了牛车水和驳船码头，在鱼尾狮公园一带看滨海湾的灯光。看过烟花后，夜游克拉码头。",
+      "stops": [
+        "airport-pvg",
+        "changi-t4",
+        "jewel",
+        "changi-mrt",
+        "chinatown",
+        "boat-quay",
+        "merlion",
+        "marina",
+        "clarke"
+      ],
+      "transport": "航班、地铁、步行"
+    },
+    {
+      "date": "2025-02-09",
+      "title": "城市街区 · 大学校园",
+      "summary": "从旧禧街警察局走到市中心博物馆周边，傍晚到牛车水吃了凡香港油鸡饭面，随后搭地铁去新加坡国立大学。",
+      "stops": [
+        "old-police",
+        "smu",
+        "museum",
+        "chinatown",
+        "harbourfront",
+        "kent-ridge",
+        "nus"
+      ],
+      "transport": "地铁、步行"
+    },
+    {
+      "date": "2025-02-10",
+      "title": "动物园 · 乌节路",
+      "summary": "坐地铁到卡迪站，换 M2 接驳巴士到新加坡动物园。白天看鸟类、河马与猩猩。傍晚坐接驳车回卡迪，搭南北线到碧山，换环线到加利谷，再换汤申－东海岸线前往乌节路。",
+      "stops": [
+        "khatib-mrt",
+        "zoo",
+        "khatib-mrt",
+        "bishan-mrt",
+        "caldecott-mrt",
+        "orchard-mrt",
+        "orchard"
+      ],
+      "transport": "南北线、动物园接驳巴士、环线、汤申－东海岸线"
+    },
+    {
+      "date": "2025-02-11",
+      "title": "圣淘沙 · 滨海湾花园",
+      "summary": "白天到圣淘沙的水族馆和海滩，乘圣淘沙捷运回怡丰城。经牛车水到武吉士一带。晚饭后在滨海湾花园远望观景轮，走过螺旋桥，再到观景轮下。",
+      "stops": [
+        "harbourfront",
+        "sea",
+        "palawan",
+        "beach-station",
+        "vivo-station",
+        "harbourfront",
+        "chinatown",
+        "bugis-mrt",
+        "gardens",
+        "helix",
+        "flyer"
+      ],
+      "transport": "步行、圣淘沙捷运、东北线、地铁"
+    },
+    {
+      "date": "2025-02-12",
+      "title": "樟宜返程",
+      "summary": "搭地铁到樟宜机场，在 T2 地铁站一侧换乘免费接驳巴士到 T4，再搭 HO1602 返回上海。",
+      "stops": [
+        "bugis-mrt",
+        "changi-mrt",
+        "changi-t4",
+        "airport-pvg"
+      ],
+      "transport": "地铁、机场接驳巴士、航班"
+    }
+  ],
+  "sources": [],
+  "offlineRegion": "offline-east-asia",
+  "coverPhoto": "20250208-singapore-0397",
+  "overviewCoordinates": [
+    1.29,
+    103.85
+  ],
+  "dateLabel": "2025.02.08 — 02.12",
+  "mapFocus": [
+    [
+      1.2340000000000002,
+      103.756
+    ],
+    [
+      1.42,
+      103.884
+    ]
+  ],
+  "mapTransportLabel": "航班 · 地铁 · 圣淘沙捷运 · 步行",
+  "essays": [
+    {
+      "id": "essay-15",
+      "title": "SINGAPORE",
+      "file": "essay.md"
+    }
+  ]
+}

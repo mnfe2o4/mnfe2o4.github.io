@@ -1,0 +1,512 @@
+[
+  {
+    "id": "san-francisco-p-ac54374ebd4b",
+    "key": "20251023-san-francisco-0001",
+    "stop": "union",
+    "caption": "海岸星光号出发前的联合车站",
+    "date": "2025-10-23",
+    "time": "08:39",
+    "small": "images/san-francisco/p-ac54374ebd4b-small.webp",
+    "large": "images/san-francisco/p-ac54374ebd4b-large.webp",
+    "mapCoordinates": [
+      34.056,
+      -118.237
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "san-francisco-p-e1a07b1baf75",
+    "key": "20251023-san-francisco-0014",
+    "stop": "santa-barbara",
+    "caption": "沿途停靠圣巴巴拉",
+    "date": "2025-10-23",
+    "time": "12:09",
+    "small": "images/san-francisco/p-e1a07b1baf75-small.webp",
+    "large": "images/san-francisco/p-e1a07b1baf75-large.webp",
+    "mapCoordinates": [
+      34.414,
+      -119.692
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-8ce0a62c6683",
+    "key": "20251023-san-francisco-0023",
+    "stop": "coast",
+    "caption": "车窗外的加州海岸",
+    "date": "2025-10-23",
+    "time": "13:12",
+    "small": "images/san-francisco/p-8ce0a62c6683-small.webp",
+    "large": "images/san-francisco/p-8ce0a62c6683-large.webp",
+    "mapCoordinates": [
+      34.504,
+      -120.498
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-dcfb10e21da7",
+    "key": "20251023-san-francisco-0044",
+    "stop": "coast",
+    "caption": "列车沿途的日落",
+    "date": "2025-10-23",
+    "time": "18:15",
+    "small": "images/san-francisco/p-dcfb10e21da7-small.webp",
+    "large": "images/san-francisco/p-dcfb10e21da7-large.webp",
+    "mapCoordinates": [
+      34.504,
+      -120.498
+    ],
+    "mapLocationType": "place",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "san-francisco-p-f45846c4237b",
+    "key": "20251023-san-francisco-0049",
+    "stop": "coast",
+    "caption": "在观景车厢看海",
+    "date": "2025-10-23",
+    "time": "18:29",
+    "small": "images/san-francisco/p-f45846c4237b-small.webp",
+    "large": "images/san-francisco/p-f45846c4237b-large.webp",
+    "mapCoordinates": [
+      34.504,
+      -120.498
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "san-francisco-p-ba2cb264550d",
+    "key": "20251023-san-francisco-0062",
+    "stop": "emeryville",
+    "caption": "夜间抵达埃默里维尔站",
+    "date": "2025-10-23",
+    "time": "21:39",
+    "small": "images/san-francisco/p-ba2cb264550d-small.webp",
+    "large": "images/san-francisco/p-ba2cb264550d-large.webp",
+    "mapCoordinates": [
+      37.841,
+      -122.293
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "san-francisco-p-de9a12067f55",
+    "key": "20251023-san-francisco-0071",
+    "stop": "berkeley",
+    "caption": "走近伯克利的钟楼",
+    "date": "2025-10-24",
+    "time": "11:32",
+    "small": "images/san-francisco/p-de9a12067f55-small.webp",
+    "large": "images/san-francisco/p-de9a12067f55-large.webp",
+    "mapCoordinates": [
+      37.871,
+      -122.261
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "san-francisco-p-118c79367c76",
+    "key": "20251023-san-francisco-0083",
+    "stop": "berkeley",
+    "caption": "校园里安静的树荫与小径",
+    "date": "2025-10-24",
+    "time": "11:54",
+    "small": "images/san-francisco/p-118c79367c76-small.webp",
+    "large": "images/san-francisco/p-118c79367c76-large.webp",
+    "mapCoordinates": [
+      37.872,
+      -122.256
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-b22ae5076ac6",
+    "key": "20251023-san-francisco-0091",
+    "stop": "berkeley",
+    "caption": "伯克利校园广场",
+    "date": "2025-10-24",
+    "time": "13:28",
+    "small": "images/san-francisco/p-b22ae5076ac6-small.webp",
+    "large": "images/san-francisco/p-b22ae5076ac6-large.webp",
+    "mapCoordinates": [
+      37.872,
+      -122.259
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-2612f637e681",
+    "key": "20251023-san-francisco-0095",
+    "stop": "berkeley",
+    "caption": "阳光下的校园建筑",
+    "date": "2025-10-24",
+    "time": "13:40",
+    "small": "images/san-francisco/p-2612f637e681-small.webp",
+    "large": "images/san-francisco/p-2612f637e681-large.webp",
+    "mapCoordinates": [
+      37.872,
+      -122.261
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-3134f441efb1",
+    "key": "20251023-san-francisco-0119",
+    "stop": "berkeley",
+    "caption": "物理楼外的庭院",
+    "date": "2025-10-24",
+    "time": "17:30",
+    "small": "images/san-francisco/p-3134f441efb1-small.webp",
+    "large": "images/san-francisco/p-3134f441efb1-large.webp",
+    "mapCoordinates": [
+      37.873,
+      -122.257
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-7b7eff5a97c0",
+    "key": "20251023-san-francisco-0154",
+    "stop": "union-square",
+    "caption": "旧金山起伏的街道",
+    "date": "2025-10-25",
+    "time": "17:23",
+    "small": "images/san-francisco/p-7b7eff5a97c0-small.webp",
+    "large": "images/san-francisco/p-7b7eff5a97c0-large.webp",
+    "mapCoordinates": [
+      37.791,
+      -122.409
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "san-francisco-p-e38d806b20b0",
+    "key": "20251023-san-francisco-0171",
+    "stop": "chinatown",
+    "caption": "唐人街的龙门",
+    "date": "2025-10-25",
+    "time": "17:49",
+    "small": "images/san-francisco/p-e38d806b20b0-small.webp",
+    "large": "images/san-francisco/p-e38d806b20b0-large.webp",
+    "mapCoordinates": [
+      37.79,
+      -122.406
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-4f05698d09b3",
+    "key": "20251023-san-francisco-0176",
+    "stop": "chinatown",
+    "caption": "挂满灯笼的唐人街",
+    "date": "2025-10-25",
+    "time": "17:56",
+    "small": "images/san-francisco/p-4f05698d09b3-small.webp",
+    "large": "images/san-francisco/p-4f05698d09b3-large.webp",
+    "mapCoordinates": [
+      37.793,
+      -122.406
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "san-francisco-p-2170cba2ea6c",
+    "key": "20251023-san-francisco-0184",
+    "stop": "chinatown",
+    "caption": "在唐人街吃一顿晚饭",
+    "date": "2025-10-25",
+    "time": "18:40",
+    "small": "images/san-francisco/p-2170cba2ea6c-small.webp",
+    "large": "images/san-francisco/p-2170cba2ea6c-large.webp",
+    "mapCoordinates": [
+      37.797,
+      -122.41
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-a9310d0942c0",
+    "key": "20251023-san-francisco-0193",
+    "stop": "union-square",
+    "caption": "联合广场旁的夜色",
+    "date": "2025-10-25",
+    "time": "19:31",
+    "small": "images/san-francisco/p-a9310d0942c0-small.webp",
+    "large": "images/san-francisco/p-a9310d0942c0-large.webp",
+    "mapCoordinates": [
+      37.788,
+      -122.408
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "san-francisco-p-f4b2788ef8ee",
+    "key": "20251023-san-francisco-0200",
+    "stop": "golden-gate",
+    "caption": "阴天里的金门大桥",
+    "date": "2025-10-26",
+    "time": "11:04",
+    "small": "images/san-francisco/p-f4b2788ef8ee-small.webp",
+    "large": "images/san-francisco/p-f4b2788ef8ee-large.webp",
+    "mapCoordinates": [
+      37.809,
+      -122.472
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-812c6f89f5cc",
+    "key": "20251023-san-francisco-0206",
+    "stop": "golden-gate",
+    "caption": "从海边仰望大桥",
+    "date": "2025-10-26",
+    "time": "11:26",
+    "small": "images/san-francisco/p-812c6f89f5cc-small.webp",
+    "large": "images/san-francisco/p-812c6f89f5cc-large.webp",
+    "mapCoordinates": [
+      37.809,
+      -122.477
+    ],
+    "mapLocationType": "place",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "san-francisco-p-12c42cbb46d8",
+    "key": "20251023-san-francisco-0224",
+    "stop": "pier39",
+    "caption": "39 号码头的旋转木马",
+    "date": "2025-10-26",
+    "time": "12:45",
+    "small": "images/san-francisco/p-12c42cbb46d8-small.webp",
+    "large": "images/san-francisco/p-12c42cbb46d8-large.webp",
+    "mapCoordinates": [
+      37.809,
+      -122.411
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-b2253429673a",
+    "key": "20251023-san-francisco-0236",
+    "stop": "fisherman",
+    "caption": "远处雾中的恶魔岛",
+    "date": "2025-10-26",
+    "time": "14:06",
+    "small": "images/san-francisco/p-b2253429673a-small.webp",
+    "large": "images/san-francisco/p-b2253429673a-large.webp",
+    "mapCoordinates": [
+      37.811,
+      -122.411
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "san-francisco-p-3e7a262ac62d",
+    "key": "20251023-san-francisco-0243",
+    "stop": "fisherman",
+    "caption": "渔人码头的海滨步道",
+    "date": "2025-10-26",
+    "time": "14:26",
+    "small": "images/san-francisco/p-3e7a262ac62d-small.webp",
+    "large": "images/san-francisco/p-3e7a262ac62d-large.webp",
+    "mapCoordinates": [
+      37.809,
+      -122.413
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-da8c451feeeb",
+    "key": "20251023-san-francisco-0249",
+    "stop": "fisherman",
+    "caption": "海港街边的雕像",
+    "date": "2025-10-26",
+    "time": "14:39",
+    "small": "images/san-francisco/p-da8c451feeeb-small.webp",
+    "large": "images/san-francisco/p-da8c451feeeb-large.webp",
+    "mapCoordinates": [
+      37.807,
+      -122.416
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "san-francisco-p-698a9a136835",
+    "key": "20251023-san-francisco-0255",
+    "stop": "lombard",
+    "caption": "九曲花街",
+    "date": "2025-10-26",
+    "time": "14:55",
+    "small": "images/san-francisco/p-698a9a136835-small.webp",
+    "large": "images/san-francisco/p-698a9a136835-large.webp",
+    "mapCoordinates": [
+      37.802,
+      -122.418
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "san-francisco-p-8015d4322729",
+    "key": "20251023-san-francisco-0261",
+    "stop": "north-beach",
+    "caption": "北滩的圣伯多禄圣保禄教堂",
+    "date": "2025-10-26",
+    "time": "15:45",
+    "small": "images/san-francisco/p-8015d4322729-small.webp",
+    "large": "images/san-francisco/p-8015d4322729-large.webp",
+    "mapCoordinates": [
+      37.801,
+      -122.41
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "san-francisco-p-56a5023eb2d4",
+    "key": "20251023-san-francisco-0267",
+    "stop": "twin-peaks",
+    "caption": "双子峰上俯瞰旧金山",
+    "date": "2025-10-26",
+    "time": "18:25",
+    "small": "images/san-francisco/p-56a5023eb2d4-small.webp",
+    "large": "images/san-francisco/p-56a5023eb2d4-large.webp",
+    "mapCoordinates": [
+      37.754,
+      -122.447
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "san-francisco-p-69ec548910c6",
+    "key": "20251023-san-francisco-0273",
+    "stop": "twin-peaks",
+    "caption": "城市灯光渐渐亮起",
+    "date": "2025-10-26",
+    "time": "18:45",
+    "small": "images/san-francisco/p-69ec548910c6-small.webp",
+    "large": "images/san-francisco/p-69ec548910c6-large.webp",
+    "mapCoordinates": [
+      37.755,
+      -122.447
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-e735261c2e8a",
+    "key": "20251023-san-francisco-0285",
+    "stop": "union-square",
+    "caption": "晚饭后的甜点",
+    "date": "2025-10-26",
+    "time": "20:27",
+    "small": "images/san-francisco/p-e735261c2e8a-small.webp",
+    "large": "images/san-francisco/p-e735261c2e8a-large.webp",
+    "mapCoordinates": [
+      37.787,
+      -122.408
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-cea76c7e701a",
+    "key": "20251023-san-francisco-0289",
+    "stop": "union-square",
+    "caption": "返程早晨的可颂",
+    "date": "2025-10-27",
+    "time": "08:34",
+    "small": "images/san-francisco/p-cea76c7e701a-small.webp",
+    "large": "images/san-francisco/p-cea76c7e701a-large.webp",
+    "mapCoordinates": [
+      37.781,
+      -122.413
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "san-francisco-p-3fcc6df2cdd6",
+    "key": "20251023-san-francisco-0299",
+    "stop": "sfo",
+    "caption": "旧金山机场 AirTrain",
+    "date": "2025-10-27",
+    "time": "09:18",
+    "small": "images/san-francisco/p-3fcc6df2cdd6-small.webp",
+    "large": "images/san-francisco/p-3fcc6df2cdd6-large.webp",
+    "mapCoordinates": [
+      37.616,
+      -122.392
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "san-francisco-p-0ee6f52790da",
+    "key": "20251023-san-francisco-0306",
+    "stop": "ont",
+    "caption": "抵达安大略机场",
+    "date": "2025-10-27",
+    "time": "12:33",
+    "small": "images/san-francisco/p-0ee6f52790da-small.webp",
+    "large": "images/san-francisco/p-0ee6f52790da-large.webp",
+    "mapCoordinates": [
+      34.061,
+      -117.597
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  }
+]

@@ -1,0 +1,391 @@
+[
+  {
+    "id": "las-vegas-grand-canyon-p-f7f328735134",
+    "key": "20251114-las-vegas-grand-canyon-0018",
+    "stop": "south-strip",
+    "caption": "大道旁的城堡轮廓",
+    "date": "2025-11-14",
+    "time": "14:25",
+    "small": "images/las-vegas-grand-canyon/p-f7f328735134-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-f7f328735134-large.webp",
+    "mapCoordinates": [
+      36.101,
+      -115.174
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-b60f0814e55b",
+    "key": "20251114-las-vegas-grand-canyon-0022",
+    "stop": "south-strip",
+    "caption": "拉斯维加斯的纽约街景",
+    "date": "2025-11-14",
+    "time": "14:37",
+    "small": "images/las-vegas-grand-canyon/p-b60f0814e55b-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-b60f0814e55b-large.webp",
+    "mapCoordinates": [
+      36.104,
+      -115.173
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-86ddf01c18e4",
+    "key": "20251114-las-vegas-grand-canyon-0030",
+    "stop": "bellagio",
+    "caption": "百乐宫湖边望向埃菲尔铁塔",
+    "date": "2025-11-14",
+    "time": "15:19",
+    "small": "images/las-vegas-grand-canyon/p-86ddf01c18e4-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-86ddf01c18e4-large.webp",
+    "mapCoordinates": [
+      36.112,
+      -115.173
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-0904306a0b71",
+    "key": "20251114-las-vegas-grand-canyon-0038",
+    "stop": "caesars",
+    "caption": "凯撒宫的古典立面",
+    "date": "2025-11-14",
+    "time": "15:32",
+    "small": "images/las-vegas-grand-canyon/p-0904306a0b71-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-0904306a0b71-large.webp",
+    "mapCoordinates": [
+      36.116,
+      -115.174
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-809b8986573f",
+    "key": "20251114-las-vegas-grand-canyon-0046",
+    "stop": "caesars",
+    "caption": "大道上的花园与绿意",
+    "date": "2025-11-14",
+    "time": "15:44",
+    "small": "images/las-vegas-grand-canyon/p-809b8986573f-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-809b8986573f-large.webp",
+    "mapCoordinates": [
+      36.117,
+      -115.171
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-b0b4fb07f2dd",
+    "key": "20251114-las-vegas-grand-canyon-0063",
+    "stop": "strat",
+    "caption": "夜色中的平流层塔",
+    "date": "2025-11-14",
+    "time": "20:58",
+    "small": "images/las-vegas-grand-canyon/p-b0b4fb07f2dd-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-b0b4fb07f2dd-large.webp",
+    "mapCoordinates": [
+      36.149,
+      -115.154
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-7e395f728eac",
+    "key": "20251114-las-vegas-grand-canyon-0067",
+    "stop": "boulder-road",
+    "caption": "清晨出发，天边渐渐亮起",
+    "date": "2025-11-15",
+    "time": "05:59",
+    "small": "images/las-vegas-grand-canyon/p-7e395f728eac-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-7e395f728eac-large.webp",
+    "mapCoordinates": [
+      35.935,
+      -114.862
+    ],
+    "mapLocationType": "area",
+    "width": 3648,
+    "height": 2736
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-95e36472ee77",
+    "key": "20251114-las-vegas-grand-canyon-0081",
+    "stop": "south-rim-mather",
+    "caption": "第一次望见大峡谷南缘",
+    "date": "2025-11-15",
+    "time": "11:42",
+    "small": "images/las-vegas-grand-canyon/p-95e36472ee77-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-95e36472ee77-large.webp",
+    "mapCoordinates": [
+      36.062,
+      -112.108
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-88639d9f1367",
+    "key": "20251114-las-vegas-grand-canyon-0084",
+    "stop": "south-rim-mather",
+    "caption": "层层展开的峡谷",
+    "date": "2025-11-15",
+    "time": "11:46",
+    "small": "images/las-vegas-grand-canyon/p-88639d9f1367-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-88639d9f1367-large.webp",
+    "mapCoordinates": [
+      36.062,
+      -112.108
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-61cd59a32a37",
+    "key": "20251114-las-vegas-grand-canyon-archive-057",
+    "stop": "grand-canyon",
+    "caption": "大峡谷南缘层层展开的岩壁",
+    "date": "2025-11-15",
+    "time": "",
+    "small": "images/las-vegas-grand-canyon/p-61cd59a32a37-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-61cd59a32a37-large.webp",
+    "mapCoordinates": [
+      36.058,
+      -112.138
+    ],
+    "mapLocationType": "place",
+    "width": 5184,
+    "height": 3456
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-b423f3b21f0c",
+    "key": "20251114-las-vegas-grand-canyon-archive-078",
+    "stop": "grand-canyon",
+    "caption": "大峡谷曲折的谷壁与岩层",
+    "date": "2025-11-15",
+    "time": "",
+    "small": "images/las-vegas-grand-canyon/p-b423f3b21f0c-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-b423f3b21f0c-large.webp",
+    "mapCoordinates": [
+      36.058,
+      -112.138
+    ],
+    "mapLocationType": "place",
+    "width": 5184,
+    "height": 3456
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-c6e0bf6f2ebc",
+    "key": "20251114-las-vegas-grand-canyon-archive-032",
+    "stop": "boulder-road",
+    "caption": "南行公路沿途的朝霞与山影",
+    "date": "2025-11-15",
+    "time": "",
+    "small": "images/las-vegas-grand-canyon/p-c6e0bf6f2ebc-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-c6e0bf6f2ebc-large.webp",
+    "mapCoordinates": [
+      35.935,
+      -114.862
+    ],
+    "mapLocationType": "place",
+    "width": 5184,
+    "height": 3456
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-da62377a2b44",
+    "key": "20251114-las-vegas-grand-canyon-0095",
+    "stop": "grand-canyon",
+    "caption": "沿南缘远望峡谷岩壁",
+    "date": "2025-11-15",
+    "time": "12:48",
+    "small": "images/las-vegas-grand-canyon/p-da62377a2b44-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-da62377a2b44-large.webp",
+    "width": 4096,
+    "height": 3072,
+    "inTransit": true,
+    "locationLabel": "大峡谷南缘步道沿途"
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-0f4b3be99e4d",
+    "key": "20251114-las-vegas-grand-canyon-0098",
+    "stop": "grand-canyon",
+    "caption": "峡谷深处的地形与纹理",
+    "date": "2025-11-15",
+    "time": "13:26",
+    "small": "images/las-vegas-grand-canyon/p-0f4b3be99e4d-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-0f4b3be99e4d-large.webp",
+    "mapCoordinates": [
+      36.058,
+      -112.138
+    ],
+    "mapLocationType": "place",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-9750a95f2c30",
+    "key": "20251114-las-vegas-grand-canyon-0101",
+    "stop": "hopi",
+    "caption": "大峡谷村落里的霍皮屋",
+    "date": "2025-11-15",
+    "time": "13:34",
+    "small": "images/las-vegas-grand-canyon/p-9750a95f2c30-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-9750a95f2c30-large.webp",
+    "mapCoordinates": [
+      36.058,
+      -112.137
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-58435ce53b9b",
+    "key": "20251114-las-vegas-grand-canyon-0105",
+    "stop": "grand-canyon",
+    "caption": "南缘路旁的松林",
+    "date": "2025-11-15",
+    "time": "14:48",
+    "small": "images/las-vegas-grand-canyon/p-58435ce53b9b-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-58435ce53b9b-large.webp",
+    "mapCoordinates": [
+      36.058,
+      -112.138
+    ],
+    "mapLocationType": "place",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-ea0ec5798b55",
+    "key": "20251114-las-vegas-grand-canyon-0108",
+    "stop": "seligman",
+    "caption": "塞利格曼的66号公路招牌",
+    "date": "2025-11-15",
+    "time": "16:36",
+    "small": "images/las-vegas-grand-canyon/p-ea0ec5798b55-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-ea0ec5798b55-large.webp",
+    "mapCoordinates": [
+      35.327,
+      -112.876
+    ],
+    "mapLocationType": "area",
+    "width": 2736,
+    "height": 3648
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-00ea33f603b6",
+    "key": "20251114-las-vegas-grand-canyon-0112",
+    "stop": "vegas-strip-dinner",
+    "caption": "回程晚餐",
+    "date": "2025-11-15",
+    "time": "20:25",
+    "small": "images/las-vegas-grand-canyon/p-00ea33f603b6-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-00ea33f603b6-large.webp",
+    "mapCoordinates": [
+      36.132,
+      -115.165
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072,
+    "locationLabel": "拉斯维加斯市区"
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-e7da550cc8a9",
+    "key": "20251114-las-vegas-grand-canyon-0120",
+    "stop": "bellagio",
+    "caption": "清晨安静的拉斯维加斯大道",
+    "date": "2025-11-16",
+    "time": "07:15",
+    "small": "images/las-vegas-grand-canyon/p-e7da550cc8a9-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-e7da550cc8a9-large.webp",
+    "mapCoordinates": [
+      36.11,
+      -115.173
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-4adc0b1bd6d5",
+    "key": "20251114-las-vegas-grand-canyon-0125",
+    "stop": "bellagio",
+    "caption": "晴空下的巴黎气球招牌",
+    "date": "2025-11-16",
+    "time": "07:19",
+    "small": "images/las-vegas-grand-canyon/p-4adc0b1bd6d5-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-4adc0b1bd6d5-large.webp",
+    "mapCoordinates": [
+      36.112,
+      -115.173
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-35fd66415565",
+    "key": "20251114-las-vegas-grand-canyon-0133",
+    "stop": "bellagio",
+    "caption": "室内花园的圣诞装饰",
+    "date": "2025-11-16",
+    "time": "07:37",
+    "small": "images/las-vegas-grand-canyon/p-35fd66415565-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-35fd66415565-large.webp",
+    "mapCoordinates": [
+      36.112,
+      -115.176
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-4616df6c7f93",
+    "key": "20251114-las-vegas-grand-canyon-0146",
+    "stop": "lax-transit",
+    "caption": "洛杉矶机场的轨道交通接驳",
+    "date": "2025-11-16",
+    "time": "12:13",
+    "small": "images/las-vegas-grand-canyon/p-4616df6c7f93-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-4616df6c7f93-large.webp",
+    "mapCoordinates": [
+      33.951,
+      -118.378
+    ],
+    "mapLocationType": "area",
+    "width": 4096,
+    "height": 3072
+  },
+  {
+    "id": "las-vegas-grand-canyon-p-78b546b7cccd",
+    "key": "20251114-las-vegas-grand-canyon-0163",
+    "stop": "little-tokyo",
+    "caption": "小东京的街角与塔楼",
+    "date": "2025-11-16",
+    "time": "14:43",
+    "small": "images/las-vegas-grand-canyon/p-78b546b7cccd-small.webp",
+    "large": "images/las-vegas-grand-canyon/p-78b546b7cccd-large.webp",
+    "mapCoordinates": [
+      34.05,
+      -118.24
+    ],
+    "mapLocationType": "area",
+    "width": 3072,
+    "height": 4096
+  }
+]

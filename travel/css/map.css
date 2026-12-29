@@ -1,0 +1,304 @@
+.map-canvas {
+  background: #dcebf0;
+  isolation: isolate;
+}
+
+.map-toolbar {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  display: flex;
+  gap: 5px;
+  z-index: 410;
+}
+
+.map-toolbar button {
+  font-size: .73rem;
+  border: 1px solid #d4dede;
+  background: #fffffff5;
+  border-radius: 3px;
+  padding: 6px 11px;
+  box-shadow: 0 2px 6px #1b3a4910;
+}
+
+.map-message {
+  font-size: .72rem;
+  background: #f7f5efe8;
+  padding: 6px 12px;
+  color: #687d87;
+  margin: 0;
+}
+
+.map-message:empty {
+  display: none;
+}
+
+.map-legend {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  background: #fafbf9;
+  border-top: 1px solid #d9e2df;
+  min-height: 40px;
+}
+
+.map-legend > span {
+  font-size: .68rem;
+  color: #607a87;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.legend-line {
+  display: inline-block;
+  width: 22px;
+  height: 0;
+  border-top: 3px dashed #235e79;
+}
+
+.legend-line.bike {
+  border-color: #a97842;
+}
+
+.legend-line.ferry {
+  border-color: #318eae;
+  border-top-style: solid;
+}
+
+.legend-line.flight {
+  border-color: #866b9a;
+}
+
+.legend-line.train {
+  border-color: #47726e;
+}
+
+.legend-line.bus {
+  border-color: #738b9b;
+}
+
+.legend-line.taxi {
+  border-color: #ac7848;
+}
+
+.map-number {
+  border: 0!important;
+  background: none!important;
+}
+
+.map-number > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  height: 25px;
+  width: 25px;
+  background: #154a67;
+  color: #fff;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 8px #183d5244;
+  font: 600 10px 'Segoe UI',sans-serif;
+}
+
+.map-number.active > span {
+  background: #a47543;
+  width: 29px;
+  height: 29px;
+}
+
+.basemap-control {
+  background: #fffffff5;
+  border: 1px solid #d4dede;
+  border-radius: 3px;
+  padding: 6px 8px;
+  box-shadow: 0 2px 6px #1b3a4910;
+  color: #536e7b;
+}
+
+.basemap-control label {
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.basemap-control select {
+  font: inherit;
+  border: 0;
+  background: transparent;
+  color: #264f65;
+  max-width: 145px;
+  cursor: pointer;
+  padding: 2px;
+}
+
+.basemap-city-label {
+  background: none!important;
+  border: 0!important;
+  color: #647c83;
+  font: 11px 'Segoe UI','Microsoft YaHei',sans-serif;
+  white-space: nowrap;
+  text-shadow: 0 1px #f7f5ef,1px 0 #f7f5ef,-1px 0 #f7f5ef;
+}
+
+.basemap-city-label span {
+  background: #f7f5efaa;
+  padding: 1px 3px;
+  border-radius: 2px;
+}
+
+.overview-pin {
+  background: none!important;
+  border: 0!important;
+}
+
+.overview-pin span {
+  display: block;
+  width: max-content;
+  transform: translateX(-45%);
+  padding: 7px 13px;
+  background: #123f5e;
+  color: white;
+  border: 2px solid white;
+  box-shadow: 0 3px 12px #19364633;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.leaflet-popup-content {
+  font-family: 'Segoe UI','Microsoft YaHei',sans-serif;
+  line-height: 1.8;
+}
+
+.leaflet-popup-content strong {
+  font-size: 13px;
+  color: #153f5c;
+}
+
+.leaflet-popup-content p {
+  font-size: 12px;
+  margin: 5px 0;
+}
+
+.popup-photo-link {
+  border: 0;
+  background: transparent;
+  padding: 5px 0;
+  color: #136c91!important;
+  font-size: 12px!important;
+  text-decoration: underline;
+}
+
+.leaflet-control-attribution {
+  font-size: 9px!important;
+}
+
+.ferry-direction {
+  background: none!important;
+  border: 0!important;
+  color: #2787a6;
+  font-size: 21px;
+  text-shadow: 0 1px white;
+}
+
+.map-photo-control {
+  position: absolute;
+  left: 12px;
+  top: 54px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  z-index: 410;
+  font-size: .68rem;
+}
+
+.map-photo-control button {
+  border: 1px solid #ccdce1;
+  background: #fffffff5;
+  padding: 5px 10px;
+  border-radius: 3px;
+  font-size: .71rem;
+  box-shadow: 0 2px 6px #1b3a4910;
+}
+
+.map-photo-control button[aria-pressed=true] {
+  color: #185c7d;
+  border-color: #82b2c7;
+  background: #edf6fa;
+}
+
+#map-photo-hint {
+  background: #fffffff0;
+  padding: 3px 6px;
+  border-radius: 3px;
+  color: #597783;
+}
+
+.map-photo-marker {
+  border: 0!important;
+  background: none!important;
+}
+
+.travel-page .map-photo-marker img {
+  width: 96px;
+  height: 72px;
+  object-fit: cover;
+  border: 2px solid white;
+  border-radius: 3px;
+  box-shadow: 0 2px 8px #16374c55;
+}
+
+.map-photo-marker .map-photo-count {
+  position: absolute;
+  right: -6px;
+  top: -7px;
+  border: 1px solid white;
+  border-radius: 10px;
+  background: #185470;
+  color: white;
+  padding: 0 5px;
+  font-size: 10px;
+  line-height: 17px;
+  min-width: 18px;
+  text-align: center;
+}
+
+.map-photo-popup .leaflet-popup-content {
+  width: 250px!important;
+  max-width: 65vw;
+  margin: 12px;
+}
+
+.map-photo-popup-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 7px;
+  max-height: 230px;
+  overflow: auto;
+  padding: 2px;
+}
+
+.map-photo-popup-grid button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.map-photo-popup-grid img {
+  width: 100%;
+  height: 57px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.map-photo-popup p {
+  font-size: 11px;
+  color: #637e8b;
+  margin: 8px 0 0;
+}
+
+.map-unavailable {
+  padding: 90px 35px 35px;
+  color: #526d7c;
+}

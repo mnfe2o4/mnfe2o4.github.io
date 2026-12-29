@@ -1,0 +1,89 @@
+[
+  {
+    "flight": "2024-07-02-9c6825",
+    "from": "airport-pvg",
+    "to": "airport-kix"
+  },
+  {
+    "id": "kix-kanku-rapid",
+    "date": "2024-07-02",
+    "from": "kix-jr",
+    "to": "osaka-jr",
+    "mode": "train",
+    "service": "JR 关空快速",
+    "note": ""
+  },
+  {
+    "id": "nozomi-yokohama",
+    "date": "2024-07-08",
+    "from": "kyoto-station",
+    "to": "shin-yokohama",
+    "mode": "train",
+    "service": "Nozomi · 自由席",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "shin-yokohama-transfer",
+    "date": "2024-07-08",
+    "from": "shin-yokohama",
+    "to": "yokohama-station",
+    "mode": "train",
+    "service": "JR 横滨线快速 · 樱木町方向",
+    "note": "经东神奈川，横滨站下车。",
+    "inferred": false
+  },
+  {
+    "id": "yokohama-haneda-pickup",
+    "date": "2024-07-08",
+    "from": "yokohama-station",
+    "to": "haneda-t2",
+    "mode": "train",
+    "service": "京急本线、机场线",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "hnd-daimon",
+    "date": "2024-07-08",
+    "from": "haneda-t2",
+    "to": "daimon",
+    "mode": "train",
+    "service": "机场快特",
+    "note": ""
+  },
+  {
+    "id": "daimon-tochomae",
+    "date": "2024-07-08",
+    "from": "daimon",
+    "to": "tochomae",
+    "mode": "train",
+    "service": "都营大江户线",
+    "note": ""
+  },
+  {
+    "id": "fuji-excursion15",
+    "date": "2024-07-09",
+    "from": "shinjuku-station",
+    "to": "kawaguchiko-station",
+    "mode": "train",
+    "service": "富士回游 15",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "id": "fuji-excursion36",
+    "date": "2024-07-10",
+    "from": "kawaguchiko-station",
+    "to": "shinjuku-station",
+    "mode": "train",
+    "service": "富士回游 36",
+    "note": "",
+    "inferred": false
+  },
+  {
+    "flight": "2024-07-14-mu8634",
+    "from": "hnd",
+    "to": "airport-pvg"
+  }
+]
